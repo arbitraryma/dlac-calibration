@@ -1,0 +1,18 @@
+# Local environment that reproduces every table and figure from the stored result CSVs
+# (steps 8-11 of README.md). Versions are those used to build the submitted PDFs.
+name: dlac-tables
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.1.4
+  - scipy=1.17.1
+  - matplotlib=3.7.1
+  - scikit-learn=1.3.0
+  - pyarrow
+  - lightgbm>=4.5        # stage-1 backbones only (not needed for tables/figures)
+  - pyyaml
+  - tabulate
+# Upstream steps (forecasting, calibration, extraction) ran on the KAUST IBEX cluster with the environments listed in
+# applied_energy_revision/REPRODUCIBILITY.md (env_fm126 for pyarrow/FM inference; env_dl with torch 2.11 + cu128 and
+# neuralforecast for N-HiTS/PatchTST; pilots/ibex_run/environment.yml for the stage-1 models).

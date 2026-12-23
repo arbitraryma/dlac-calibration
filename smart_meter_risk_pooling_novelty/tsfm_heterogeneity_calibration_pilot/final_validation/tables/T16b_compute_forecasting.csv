@@ -1,0 +1,5 @@
+model,hardware,series (households),origins,context (half-hours),seconds,peak GPU GB,note
+Chronos-2 (amazon/chronos-2 @29ec376),A100-80GB,300,56,4032.0,65.2,2.97,"SSEN, per window (16,800 series)"
+TimesFM-2.5 (google/timesfm-2.5-200m-pytorch @1d95242),A100-80GB,300,56,4032.0,63.6,13.0,"SSEN, per window (16,800 series)"
+Ridge + LightGBM stage-1 (6 models incl. pools),8 CPU cores,300,56,,35.0,,"SSEN, per window wall time (28-43 s)"
+N-HiTS Global (fit + predict),A100-80GB,299,56,,270.0,,"per window and seed, 59 s-5.9 min"

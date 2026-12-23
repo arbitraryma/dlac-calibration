@@ -1,0 +1,13 @@
+ds,family,Global-CP,Global-CP + L1,Global-CP + L2,DLAC
+ausgrid,d,6.87,2.33,6.59,1.02
+ausgrid,slot,0.36,0.72,0.51,0.48
+ausgrid,weekend,2.2,0.94,2.49,1.08
+full_london,d,5.7,2.71,5.98,1.15
+full_london,slot,0.06,0.57,0.25,0.27
+full_london,weekend,1.69,0.82,2.11,1.12
+london,d,4.29,1.8,4.25,1.19
+london,slot,0.32,0.81,0.45,0.37
+london,weekend,1.6,1.12,2.15,1.29
+ssen,d,1.52,1.11,1.69,0.83
+ssen,slot,0.43,0.35,0.34,0.31
+ssen,weekend,0.95,0.42,1.12,0.4

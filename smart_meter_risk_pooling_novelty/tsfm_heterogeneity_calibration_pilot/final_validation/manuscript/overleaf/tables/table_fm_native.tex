@@ -1,0 +1,74 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Interface II: post-processing native foundation-model intervals at matched nominal levels.}
+\label{tab:fmnative}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcccccc}
+\toprule
+Data & Method & Coverage & RMSCE & SCE$_{\max}$ & IS & Width & Dec.\ loss \\
+\midrule
+\multicolumn{8}{l}{\emph{Chronos-2, 90\% (native 0.05--0.95)}} \\
+\quad London & Native FM interval & 86.47 & 4.89 & 4.58 & 3.015 & 1.890 & 0.414 \\
+\quad London & Native FM + Layer B & 89.79 & 1.30 & 1.56 & 3.014 & 1.933 & 0.414 \\
+\quad London & Global conformal + Layer B & 89.95 & 1.58 & 0.41 & 3.010 & 1.942 & 0.414 \\
+\quad London & Dual-layer (M12) & 89.98 & 1.75 & 0.25 & 3.008 & 1.947 & 0.413 \\
+\quad Ausgrid & Native FM interval & 86.40 & 4.83 & 4.33 & 3.178 & 1.850 & 0.791 \\
+\quad Ausgrid & Native FM + Layer B & 89.51 & 1.48 & 1.01 & 3.363 & 2.173 & 0.807 \\
+\quad Ausgrid & Global conformal + Layer B & 89.76 & 1.71 & 0.71 & 3.193 & 2.006 & 0.797 \\
+\quad Ausgrid & Dual-layer (M12) & 89.87 & 1.88 & 0.50 & 3.165 & 2.006 & 0.789 \\
+\quad SSEN & Native FM interval & 88.53 & 2.32 & 2.89 & 2.238 & 1.656 & 0.124 \\
+\quad SSEN & Native FM + Layer B & 89.74 & 1.33 & 1.07 & 2.242 & 1.706 & 0.125 \\
+\quad SSEN & Global conformal + Layer B & 89.89 & 1.45 & 0.40 & 2.218 & 1.686 & 0.123 \\
+\quad SSEN & Dual-layer (M12) & 89.83 & 1.48 & 0.32 & 2.217 & 1.685 & 0.123 \\
+\multicolumn{8}{l}{\emph{Chronos-2, 80\% (native 0.1--0.9)}} \\
+\quad London & Native FM interval & 75.04 & 6.62 & 7.79 & 2.307 & 1.291 & 0.300 \\
+\quad London & Native FM + Layer B & 79.79 & 1.41 & 3.55 & 2.311 & 1.346 & 0.300 \\
+\quad London & Global conformal + Layer B & 80.01 & 2.31 & 1.34 & 2.304 & 1.341 & 0.300 \\
+\quad London & Dual-layer (M12) & 79.98 & 2.71 & 0.86 & 2.303 & 1.344 & 0.300 \\
+\quad Ausgrid & Native FM interval & 75.36 & 6.01 & 5.98 & 2.401 & 1.243 & 0.565 \\
+\quad Ausgrid & Native FM + Layer B & 79.51 & 1.61 & 1.60 & 2.487 & 1.430 & 0.572 \\
+\quad Ausgrid & Global conformal + Layer B & 79.75 & 2.27 & 1.08 & 2.404 & 1.346 & 0.567 \\
+\quad Ausgrid & Dual-layer (M12) & 79.79 & 2.46 & 0.70 & 2.395 & 1.352 & 0.564 \\
+\quad SSEN & Native FM interval & 78.04 & 2.89 & 3.57 & 1.853 & 1.255 & 0.099 \\
+\quad SSEN & Native FM + Layer B & 79.79 & 1.46 & 1.23 & 1.858 & 1.296 & 0.099 \\
+\quad SSEN & Global conformal + Layer B & 80.02 & 1.81 & 0.38 & 1.848 & 1.290 & 0.098 \\
+\quad SSEN & Dual-layer (M12) & 79.93 & 1.87 & 0.26 & 1.844 & 1.287 & 0.098 \\
+\multicolumn{8}{l}{\emph{TimesFM-2.5, 80\% (native 0.1--0.9)}} \\
+\quad London & Native FM interval & 81.39 & 3.41 & 4.01 & 2.494 & 1.245 & 0.327 \\
+\quad London & Native FM + Layer B & 79.80 & 1.68 & 5.53 & 2.483 & 1.262 & 0.324 \\
+\quad London & Global conformal + Layer B & 80.12 & 2.11 & 4.82 & 2.464 & 1.326 & 0.321 \\
+\quad London & Dual-layer (M12) & 80.17 & 2.30 & 1.43 & 2.434 & 1.366 & 0.317 \\
+\quad Ausgrid & Native FM interval & 81.48 & 3.54 & 7.29 & 2.645 & 1.213 & 0.624 \\
+\quad Ausgrid & Native FM + Layer B & 79.18 & 2.08 & 9.05 & 2.614 & 1.238 & 0.614 \\
+\quad Ausgrid & Global conformal + Layer B & 79.98 & 2.82 & 7.65 & 2.589 & 1.347 & 0.608 \\
+\quad Ausgrid & Dual-layer (M12) & 80.09 & 2.40 & 1.62 & 2.526 & 1.408 & 0.591 \\
+\quad SSEN & Native FM interval & 80.98 & 2.49 & 4.28 & 1.914 & 1.286 & 0.102 \\
+\quad SSEN & Native FM + Layer B & 79.96 & 1.72 & 4.36 & 1.920 & 1.285 & 0.102 \\
+\quad SSEN & Global conformal + Layer B & 79.97 & 1.94 & 3.19 & 1.902 & 1.290 & 0.101 \\
+\quad SSEN & Dual-layer (M12) & 79.89 & 2.11 & 1.01 & 1.887 & 1.297 & 0.100 \\
+\multicolumn{8}{l}{\emph{Chronos-2, 60\% (native 0.2--0.8)}} \\
+\quad London & Native FM interval & 55.70 & 6.47 & 8.08 & 1.669 & 0.772 & 0.199 \\
+\quad London & Native FM + Layer B & 59.58 & 1.71 & 4.89 & 1.671 & 0.800 & 0.199 \\
+\quad London & Global conformal + Layer B & 60.04 & 3.62 & 2.43 & 1.668 & 0.798 & 0.199 \\
+\quad London & Dual-layer (M12) & 59.87 & 3.61 & 1.22 & 1.667 & 0.795 & 0.198 \\
+\quad Ausgrid & Native FM interval & 56.25 & 5.70 & 5.70 & 1.704 & 0.720 & 0.366 \\
+\quad Ausgrid & Native FM + Layer B & 59.50 & 1.87 & 2.29 & 1.732 & 0.787 & 0.369 \\
+\quad Ausgrid & Global conformal + Layer B & 59.82 & 2.99 & 1.49 & 1.706 & 0.764 & 0.367 \\
+\quad Ausgrid & Dual-layer (M12) & 59.82 & 3.24 & 0.58 & 1.706 & 0.772 & 0.367 \\
+\multicolumn{8}{l}{\emph{TimesFM-2.5, 60\% (native 0.2--0.8)}} \\
+\quad London & Native FM interval & 62.67 & 5.06 & 4.68 & 1.752 & 0.756 & 0.209 \\
+\quad London & Native FM + Layer B & 60.05 & 1.75 & 5.30 & 1.752 & 0.743 & 0.209 \\
+\quad London & Global conformal + Layer B & 60.18 & 2.70 & 5.08 & 1.746 & 0.757 & 0.208 \\
+\quad London & Dual-layer (M12) & 60.06 & 3.20 & 0.93 & 1.735 & 0.790 & 0.207 \\
+\quad Ausgrid & Native FM interval & 64.27 & 6.07 & 9.98 & 1.817 & 0.727 & 0.391 \\
+\quad Ausgrid & Native FM + Layer B & 59.69 & 1.68 & 8.68 & 1.816 & 0.702 & 0.391 \\
+\quad Ausgrid & Global conformal + Layer B & 59.97 & 2.66 & 8.25 & 1.806 & 0.720 & 0.388 \\
+\quad Ausgrid & Dual-layer (M12) & 60.07 & 2.81 & 1.39 & 1.782 & 0.785 & 0.382 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Coverage, RMSCE and SCE$_{\max}$ in \%. IS and width on the per-series standardised scale. Dec.\ loss: provisioning loss (Section~\ref{sec:decision}) at $\tau=1-\alpha/2$ in kWh per half-hour (SSEN: per meter). The 60\% level was evaluated on the confirmatory datasets only. TimesFM-2.5 has no native 90\% interval; it is therefore compared at 80\% and 60\% only.\end{minipage}
+\end{table}

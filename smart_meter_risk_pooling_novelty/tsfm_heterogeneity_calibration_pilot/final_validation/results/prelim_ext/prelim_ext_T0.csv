@@ -1,0 +1,29 @@
+backbone,set,level,cells (core methods),missing cells,disagreement ablation,status
+F01,primary,0.9,5/5,,not in design,complete
+F01,primary,0.8,5/5,,not in design,complete
+F03,primary,0.9,5/5,,5/5,complete
+F03,primary,0.8,5/5,,not in design,complete
+F05,primary,0.9,5/5,,not in design,complete
+F05,primary,0.8,5/5,,not in design,complete
+F06,primary,0.9,5/5,,not in design,complete
+F06,primary,0.8,5/5,,not in design,complete
+F07a,primary,0.9,4/5,ssen_w1,4/5,INCOMPLETE (4/5)
+F07a,primary,0.8,5/5,,not in design,complete
+F08,primary,0.9,5/5,,not in design,complete
+F08,primary,0.8,5/5,,not in design,complete
+AV-P0,primary,0.9,5/5,,not in design,complete
+AV-P0,primary,0.8,5/5,,not in design,complete
+AV-P6,primary,0.9,4/5,ssen_w3,4/5,INCOMPLETE (4/5)
+AV-P6,primary,0.8,5/5,,not in design,complete
+F07m,secondary,0.9,5/5,,not in design,complete
+F07m,secondary,0.8,5/5,,not in design,complete
+AV-P3,secondary,0.9,5/5,,not in design,complete
+AV-P3,secondary,0.8,5/5,,not in design,complete
+AV-P2,secondary,0.9,5/5,,not in design,complete
+AV-P2,secondary,0.8,5/5,,not in design,complete
+AV-P7,secondary,0.9,5/5,,not in design,complete
+AV-P7,secondary,0.8,5/5,,not in design,complete
+C2N,Track II,0.9,4/5,ssen_w0,4/5,INCOMPLETE (4/5)
+C2N,Track II,0.8,5/5,,not in design,complete
+TFN,Track II,0.9,4/5,ssen_w0,4/5,INCOMPLETE (4/5)
+TFN,Track II,0.8,5/5,,not in design,complete

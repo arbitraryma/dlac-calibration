@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Data sets and evaluation protocol. Every window: 56 days (burn-in 0--7, calibration 8--27 with tuning on
+14--27, test 28--55), day-ahead forecasts for 48 half-hours.}
+\label{tab:data}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llllll}
+\toprule
+Data set & Units & Windows & Target & Role & Foundation-model pretraining overlap \\
+\midrule
+London (Low Carbon London) & 200 households & 6 (2013) & kWh per half-hour & confirmatory & documented (London data in corpora) \\
+Ausgrid (Solar Home) & 298--299 households & 6 (2012--13) & kWh per half-hour & confirmatory & unknown \\
+SSEN LV feeders & 300 feeders & 5 (2025--26) & kWh per active meter & external (frozen) & none (data postdate checkpoints) \\
+Full London & 3,957--3,965 households & 6 (2013) & kWh per half-hour & scalability & documented \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

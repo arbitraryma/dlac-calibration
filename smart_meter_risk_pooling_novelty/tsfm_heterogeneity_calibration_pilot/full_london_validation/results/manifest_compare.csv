@@ -1,0 +1,12 @@
+role_pre,files,unchanged
+code: frozen method code,38,38
+preserved: 200-hh FM caches,12,12
+preserved: 200-hh calibration outputs,1290,1290
+preserved: 200-hh singles / pools,80,80
+preserved: Ausgrid / SSEN outputs,990,990
+preserved: final-validation tables / figures / reports,3,3
+reused: FM full-panel dev windows,4,4
+reused: LightGBM quantiles (CQR base),8,8
+reused: N-HiTS 200-hh caches + G models,36,36
+reused: stage-1 oracle candidates (config B),8,8
+reused: stage-1 persistence candidates (config A),6,6

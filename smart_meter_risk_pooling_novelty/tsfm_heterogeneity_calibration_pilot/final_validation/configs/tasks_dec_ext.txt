@@ -1,0 +1,5 @@
+python final_validation/scripts/fv_decision_point.py --cell ssen_w0
+python final_validation/scripts/fv_decision_point.py --cell ssen_w1
+python final_validation/scripts/fv_decision_point.py --cell ssen_w3
+python final_validation/scripts/fv_decision_point.py --cell ssen_w4
+python final_validation/scripts/fv_decision_point.py --cell ssen_w5

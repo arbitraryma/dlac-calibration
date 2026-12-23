@@ -1,0 +1,42 @@
+\begin{table}[!htbp]
+\centering
+\caption{Full London, 90\%: IS ratios with all households (primary) and two post-hoc sensitivity analyses without re-tuning: excluding the diagnosed household-window, and excluding the 33 household-windows with a training standard deviation below 0.01 kWh.}
+\label{tab:s-exclusion}
+\scriptsize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llrrr}
+\toprule
+Backbone & Contrast & all units & excl. 1 & excl. 33 \\
+\midrule
+Combination P6 & Global-CP + L2 / Global-CP & 0.9972 & 0.9972 & 0.9973 \\
+Combination P6 & Global-CP + L1 / Global-CP & 0.9867 & 0.9707 & 0.9704 \\
+Combination P6 & DLAC / Global-CP & 0.9714 & 0.9649 & 0.9649 \\
+Combination P6 & DLAC / Global-CP + L2 & 0.9741 & 0.9676 & 0.9675 \\
+Chronos-2 (native) & Global-CP + L2 / Global-CP & 0.9999 & 0.9999 & 0.9999 \\
+Chronos-2 (native) & Global-CP + L1 / Global-CP & 0.9979 & 0.9980 & 0.9980 \\
+Chronos-2 (native) & DLAC / Global-CP & 0.9980 & 0.9981 & 0.9981 \\
+Chronos-2 (native) & DLAC / Global-CP + L2 & 0.9981 & 0.9982 & 0.9982 \\
+Global Ridge & Global-CP + L2 / Global-CP & 0.9954 & 0.9960 & 0.9962 \\
+Global Ridge & Global-CP + L1 / Global-CP & 0.9747 & 0.9478 & 0.9463 \\
+Global Ridge & DLAC / Global-CP & 0.9454 & 0.9346 & 0.9344 \\
+Global Ridge & DLAC / Global-CP + L2 & 0.9498 & 0.9384 & 0.9380 \\
+Global LightGBM & Global-CP + L2 / Global-CP & 0.9930 & 0.9954 & 0.9962 \\
+Global LightGBM & Global-CP + L1 / Global-CP & 0.9980 & 0.9708 & 0.9659 \\
+Global LightGBM & DLAC / Global-CP & 0.9599 & 0.9514 & 0.9510 \\
+Global LightGBM & DLAC / Global-CP + L2 & 0.9666 & 0.9558 & 0.9546 \\
+Local LightGBM & Global-CP + L2 / Global-CP & 0.9845 & 0.9873 & 0.9886 \\
+Local LightGBM & Global-CP + L1 / Global-CP & 1.1782 & 0.9815 & 0.9722 \\
+Local LightGBM & DLAC / Global-CP & 1.1485 & 0.9515 & 0.9488 \\
+Local LightGBM & DLAC / Global-CP + L2 & 1.1666 & 0.9637 & 0.9597 \\
+Chronos-2 & Global-CP + L2 / Global-CP & 0.9965 & 0.9964 & 0.9965 \\
+Chronos-2 & Global-CP + L1 / Global-CP & 0.8954 & 0.8951 & 0.8952 \\
+Chronos-2 & DLAC / Global-CP & 0.8891 & 0.8892 & 0.8895 \\
+Chronos-2 & DLAC / Global-CP + L2 & 0.8922 & 0.8924 & 0.8926 \\
+TimesFM-2.5 & Global-CP + L2 / Global-CP & 0.9974 & 0.9973 & 0.9973 \\
+TimesFM-2.5 & Global-CP + L1 / Global-CP & 0.9440 & 0.9269 & 0.9267 \\
+TimesFM-2.5 & DLAC / Global-CP & 0.9265 & 0.9195 & 0.9195 \\
+TimesFM-2.5 & DLAC / Global-CP + L2 & 0.9290 & 0.9220 & 0.9220 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

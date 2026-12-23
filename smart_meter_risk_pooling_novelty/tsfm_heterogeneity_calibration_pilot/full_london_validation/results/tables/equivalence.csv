@@ -1,0 +1,7 @@
+stage,cell,task,keys_new,keys_ref,keys_only_new,keys_only_ref,max_rel_diff,worst_key,n_keys_not_bitwise,choice_diffs,seconds_new,seconds_ref
+raw,london_w0,C2N_0.8,715,715,,,0.0,,0,,602.0,2105.9
+raw,london_w0,F07a_0.9,384,384,,,0.0,,0,,204.3,517.7
+raw,london_w3,AV-P6_0.9,494,494,,,0.0,,0,W;fit_coef,295.3,3201.2
+fv,london_w0,C2N_0.8,996,996,,,0.0,,0,,1063.5,1520.3
+fv,london_w0,F07a_0.9,2156,2156,,,0.0,,0,,1467.5,5275.7
+fv,london_w3,AV-P6_0.9,1413,1413,,,0.0,,0,,1179.7,6799.0

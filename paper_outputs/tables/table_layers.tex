@@ -1,0 +1,23 @@
+\begin{table}[!t]
+\centering
+\caption{From Global-CP to DLAC in three steps, Global LightGBM at 90\%. Each row adds one component to the row above. IS: change of
+the interval score against the common baseline Global-CP (\%). Step: change against the row above (\%); the steps compound and do
+not add up exactly. SCE and RMSCE: state and individual calibration error (pp). Other backbones, with intervals: Supplementary Table~\Sx{tab:s-layer1}.}
+\label{tab:layers}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccccccccc}
+\toprule
+ & \multicolumn{4}{c}{London} & \multicolumn{4}{c}{Ausgrid} & \multicolumn{4}{c}{SSEN} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+Method & IS & Step & SCE & RMSCE & IS & Step & SCE & RMSCE & IS & Step & SCE & RMSCE \\
+\midrule
+Global-CP & -- & -- & 6.1 & 2.26 & -- & -- & 8.7 & 2.12 & -- & -- & 4.7 & 1.86 \\
++ state-dependent scale & $-$2.2 & $-$2.2 & 3.4 & 2.92 & $-$4.7 & $-$4.7 & 2.6 & 2.86 & $-$1.8 & $-$1.8 & 2.0 & 2.41 \\
++ localised quantiles (= Global-CP + L1) & $-$3.8 & $-$1.7 & 3.3 & 3.14 & $-$7.7 & $-$3.2 & 2.9 & 3.14 & $-$3.4 & $-$1.6 & 1.5 & 2.32 \\
++ individual online layer (= DLAC) & $-$4.8 & $-$1.0 & 2.0 & 1.27 & $-$8.9 & $-$1.3 & 1.6 & 1.36 & $-$4.0 & $-$0.7 & 1.2 & 1.26 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

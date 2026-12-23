@@ -1,0 +1,225 @@
+source,backbone,contrast,meaning,dRMSCE pp,dSCE_max pp,IS ratio,IS CI,met,IS harm
+"full London, Config A (primary)",C2N,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",0.02775535462654,0.008140640955123235,0.9999033382442768,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.022797266521840002,-1.36409720167661,0.9955221816803816,"[0.995, 0.996]",yes,no
+"full London, Config A (primary)",F03,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.01887978926313,-2.2371089748907997,0.998700949498125,"[0.998, 0.999]",yes,no
+"full London, Config A (primary)",F07a,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.025974585116179998,-1.458046021094,0.9981755159607428,"[0.998, 0.999]",yes,no
+"full London, Config A (primary)",AV-P6,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.0618377077188,-2.02815699079922,0.9969702987027628,"[0.997, 0.997]",yes,no
+"full London, Config A (primary)",C2N,L-yd+B vs A1+B,"adds d to level, with B",0.0010675228730949032,-0.27594390011776,0.9996043384326396,"[1.000, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yd+B vs A1+B,"adds d to level, with B",-0.009480012026219682,-1.16104147784285,0.995208811119411,"[0.995, 0.996]",yes,no
+"full London, Config A (primary)",F03,L-yd+B vs A1+B,"adds d to level, with B",0.014756970869849999,-2.36351331537322,0.99188690630092,"[0.991, 0.993]",yes,no
+"full London, Config A (primary)",F07a,L-yd+B vs A1+B,"adds d to level, with B",-0.012288267866399999,-0.84767872582337,0.998826479296351,"[0.998, 1.000]",no,no
+"full London, Config A (primary)",AV-P6,L-yd+B vs A1+B,"adds d to level, with B",-0.01225909616555,-0.69455858665076,1.0010818456947903,"[1.001, 1.001]",no,yes
+"full London, Config A (primary)",C2N,L-d+B vs L-u+B,"d vs scale alone, with B",-0.01990214882125,-0.01983981833476,1.0001334744233106,"[1.000, 1.001]",no,no
+"full London, Config A (primary)",TFN,L-d+B vs L-u+B,"d vs scale alone, with B",0.012455047274450001,-2.15453524163448,0.9970310377250556,"[0.996, 0.998]",yes,no
+"full London, Config A (primary)",F03,L-d+B vs L-u+B,"d vs scale alone, with B",-0.10996821192901,-4.98836662633207,1.005576612550409,"[1.004, 1.007]",yes,yes
+"full London, Config A (primary)",F07a,L-d+B vs L-u+B,"d vs scale alone, with B",-0.014694745054529999,-2.95433946492221,1.0004794741593743,"[1.000, 1.002]",yes,no
+"full London, Config A (primary)",AV-P6,L-d+B vs L-u+B,"d vs scale alone, with B",-0.05552601422966,-2.92731059046611,1.0061346171519148,"[1.005, 1.008]",yes,yes
+"full London, Config A (primary)",C2N,L-nud+B vs L-nu+B,"adds d to native width, with B",-0.004984704283539712,-0.16810505113654,0.9994584259045024,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-nud+B vs L-nu+B,"adds d to native width, with B",0.04048104380347,-1.93303413725972,0.9953917395480536,"[0.994, 0.997]",yes,no
+"full London, Config A (primary)",F07a,L-nud+B vs L-nu+B,"adds d to native width, with B",-0.0012928437260417702,-0.53040252673014,1.0002983715587854,"[1.000, 1.001]",no,no
+"full London, Config A (primary)",C2N,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.0014292953991874163,-0.07701663841157,0.9999158643485796,"[1.000, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.02284413889899,-1.3455996418413199,0.996771229625486,"[0.996, 0.997]",yes,no
+"full London, Config A (primary)",F07a,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.00746426911754014,-0.84898320818128,0.9927208054998952,"[0.992, 0.993]",no,no
+"full London, Config A (primary)",C2N,L-yud vs L-yu,"adds d, without B",0.013567278324820001,-0.07151092881219001,0.9999261981517188,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yud vs L-yu,"adds d, without B",-0.029746693193079998,-1.32980972242225,0.99542939367501,"[0.995, 0.996]",yes,no
+"full London, Config A (primary)",F03,L-yud vs L-yu,"adds d, without B",-0.34669735582968997,-1.9078056385925801,0.9992074421025584,"[0.999, 1.000]",yes,no
+"full London, Config A (primary)",F07a,L-yud vs L-yu,"adds d, without B",-0.14164321281332,-1.3136822478091998,0.9972836501437136,"[0.997, 0.998]",yes,no
+"full London, Config A (primary)",AV-P6,L-yud vs L-yu,"adds d, without B",-0.15450421145636,-1.64125527282743,0.9971286018474254,"[0.997, 0.998]",yes,no
+"full London, Config A (primary)",C2N,L-yd vs A1,"adds d to level, without B",-0.00423664519704596,-0.28876289624558,0.9995593254539172,"[1.000, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yd vs A1,"adds d to level, without B",0.0006319642949424026,-1.1421073384908,0.9950984167496422,"[0.995, 0.996]",yes,no
+"full London, Config A (primary)",F03,L-yd vs A1,"adds d to level, without B",-0.07053500400321999,-2.24388934699045,0.9940596735588196,"[0.994, 0.995]",yes,no
+"full London, Config A (primary)",F07a,L-yd vs A1,"adds d to level, without B",-0.01806838030203,-0.8167784061714801,0.9993723786065706,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",AV-P6,L-yd vs A1,"adds d to level, without B",-0.12643472437058,-0.68847969886286,1.0008652347008358,"[1.000, 1.002]",no,yes
+"full London, Config A (primary)",C2N,L-nud vs L-nu,"adds d to native width, without B",-0.0176758791189,-0.21975926419668,0.999423577875922,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-nud vs L-nu,"adds d to native width, without B",-0.004790731860908684,-2.0285483355066,0.995167775379212,"[0.994, 0.997]",yes,no
+"full London, Config A (primary)",F07a,L-nud vs L-nu,"adds d to native width, without B",-0.05701898094615,-0.53627269734078,1.0001538246193122,"[1.000, 1.001]",no,no
+"full London, Config A (primary)",C2N,L-yunud vs L-yunu,"adds d to all, without B",0.029642279005840003,-0.027611891886499998,0.9999053109531384,"[1.000, 1.000]",no,no
+"full London, Config A (primary)",TFN,L-yunud vs L-yunu,"adds d to all, without B",-0.051642541314,-1.14409609111686,0.9965244269534662,"[0.996, 0.997]",yes,no
+"full London, Config A (primary)",F07a,L-yunud vs L-yunu,"adds d to all, without B",1.3458617882655677e-05,-0.8242649824224201,0.9924855081625364,"[0.992, 0.993]",no,no
+"full London, Config A (primary)",C2N,M12 vs L-yunu+B,M12 vs full state without d,0.12690504170892,-0.03431751199473,0.9997208221473792,"[0.999, 1.000]",no,no
+"full London, Config A (primary)",TFN,M12 vs L-yunu+B,M12 vs full state without d,0.01475440942437,-1.66052777269029,1.000763657646469,"[1.000, 1.003]",yes,no
+"full London, Config A (primary)",F07a,M12 vs L-yunu+B,M12 vs full state without d,-0.25350647286358,-1.32999045336523,0.9356755398279704,"[0.935, 0.937]",yes,no
+"full London, Config A (primary)",C2N,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.1225622893198,0.027509636318360002,0.998912862800492,"[0.999, 0.999]",no,no
+"full London, Config A (primary)",TFN,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.0037734423080750326,-1.47816113905311,0.9981518392275748,"[0.997, 1.000]",yes,no
+"full London, Config A (primary)",F03,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.16089609741037,-3.42072843338452,1.0038380534319653,"[1.002, 1.008]",yes,yes
+"full London, Config A (primary)",F07a,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.34927192088806,-1.9880757132885702,0.9310407757325716,"[0.930, 0.932]",yes,no
+"full London, Config A (primary)",AV-P6,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.13267819086909,-2.1390484270812498,1.0166921550411043,"[1.015, 1.020]",no,yes
+"full London, Config A (primary)",C2N,M12 vs A1+B,kernel state vs level-only + B,0.14384627129231,-0.33152819737722,0.9984098050564806,"[0.998, 0.999]",no,no
+"full London, Config A (primary)",TFN,M12 vs A1+B,kernel state vs level-only + B,0.029356095574100002,-1.34510393854531,0.992129981215024,"[0.991, 0.994]",yes,no
+"full London, Config A (primary)",F01,M12 vs A1+B,kernel state vs level-only + B,-0.01753059318405,-3.1942442064025003,0.9714166113560212,"[0.968, 0.977]",yes,no
+"full London, Config A (primary)",F03,M12 vs A1+B,kernel state vs level-only + B,-0.11823593881826999,-2.1799048145313,0.9825470351062188,"[0.981, 0.986]",yes,no
+"full London, Config A (primary)",F05,M12 vs A1+B,kernel state vs level-only + B,0.5193966390483801,-0.7402780843311301,1.20861878128505,"[1.156, 1.282]",no,yes
+"full London, Config A (primary)",F07a,M12 vs A1+B,kernel state vs level-only + B,-0.45788632163356,-1.39944109410088,0.9082015495974388,"[0.907, 0.910]",yes,no
+"full London, Config A (primary)",F07m,M12 vs A1+B,kernel state vs level-only + B,-0.36976777519356,-0.08402462412823,0.9040751604694856,"[0.903, 0.907]",yes,no
+"full London, Config A (primary)",F08,M12 vs A1+B,kernel state vs level-only + B,-0.33652857706625,-1.32513543514847,0.9410661395834522,"[0.939, 0.943]",yes,no
+"full London, Config A (primary)",AV-P0,M12 vs A1+B,kernel state vs level-only + B,-0.23792483766587,-2.5297930725725197,0.9975951525149178,"[0.995, 1.004]",yes,no
+"full London, Config A (primary)",AV-P3,M12 vs A1+B,kernel state vs level-only + B,-0.22032620482121001,-0.6374587848799,0.9832074002794836,"[0.982, 0.985]",yes,no
+"full London, Config A (primary)",AV-P6,M12 vs A1+B,kernel state vs level-only + B,-0.22334761712905,-1.43107976179108,0.9858482664078528,"[0.984, 0.989]",yes,no
+"full London, Config A (primary)",C2N,M12 vs CC+B,kernel vs linear conditional + B,0.0882072998311,-0.21504049786090998,0.9972397414383766,"[0.997, 0.998]",no,no
+"full London, Config A (primary)",TFN,M12 vs CC+B,kernel vs linear conditional + B,0.03794766623684,-0.9638901530046601,0.9917089594569732,"[0.990, 0.993]",no,no
+"full London, Config A (primary)",F01,M12 vs CC+B,kernel vs linear conditional + B,-0.04047927787175,-1.16637420172203,0.9666776148901276,"[0.963, 0.971]",yes,no
+"full London, Config A (primary)",F03,M12 vs CC+B,kernel vs linear conditional + B,-0.12694137033981,-0.012227126025769999,0.9838367229843604,"[0.982, 0.987]",yes,no
+"full London, Config A (primary)",F05,M12 vs CC+B,kernel vs linear conditional + B,0.52031697707055,0.84032640988706,1.2120095421664547,"[1.158, 1.286]",no,yes
+"full London, Config A (primary)",F07a,M12 vs CC+B,kernel vs linear conditional + B,-0.4623181848937,0.10362060099105,0.9120366979837956,"[0.909, 0.914]",yes,no
+"full London, Config A (primary)",F07m,M12 vs CC+B,kernel vs linear conditional + B,-0.21264465806741,0.39066616327539,0.9056691317382474,"[0.902, 0.909]",yes,no
+"full London, Config A (primary)",F08,M12 vs CC+B,kernel vs linear conditional + B,-0.40120661068027,-0.74129292855301,0.937437847388413,"[0.934, 0.940]",yes,no
+"full London, Config A (primary)",AV-P0,M12 vs CC+B,kernel vs linear conditional + B,-0.20895431489583,0.03607154616118,0.9997026515961662,"[0.997, 1.005]",no,no
+"full London, Config A (primary)",AV-P3,M12 vs CC+B,kernel vs linear conditional + B,-0.21560372591958002,-0.37531906897206996,0.9808316900758104,"[0.980, 0.982]",yes,no
+"full London, Config A (primary)",AV-P6,M12 vs CC+B,kernel vs linear conditional + B,-0.22944581895652,-0.31957855255652,0.9833111258244438,"[0.982, 0.986]",yes,no
+"full London, Config A (primary)",C2N,S-fitd+B vs M03,scale fit on d + B vs global + B,0.002881940722274101,0.16834202352974,1.000401138405841,"[1.000, 1.001]",no,yes
+"full London, Config A (primary)",TFN,S-fitd+B vs M03,scale fit on d + B vs global + B,0.04841292624129,-0.81355346734018,0.9978849003980648,"[0.997, 0.999]",no,no
+"full London, Config A (primary)",F03,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.15876540171521,-3.7683468921229597,0.9869936684559064,"[0.985, 0.992]",yes,no
+"full London, Config A (primary)",F07a,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.06240846918861,-3.5597038163600403,0.9928119071434623,"[0.992, 0.995]",yes,no
+"full London, Config A (primary)",AV-P6,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.10207069371901,-3.5299136067424,0.9902724793909582,"[0.989, 0.993]",yes,no
+"full London, Config B (oracle temperature)",C2N,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",0.0323389265324,-0.01039238060046,0.9997335107691202,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.01961636165848,-1.39969095789406,0.9950672210280834,"[0.995, 0.996]",yes,no
+"full London, Config B (oracle temperature)",F03,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.0204278410347,-1.98783146707871,0.9985650057271488,"[0.998, 0.999]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.025909107351730003,-1.48952206596327,0.998273940786042,"[0.998, 0.999]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.058855364341280005,-2.01580691586685,0.9969591554491134,"[0.997, 0.997]",yes,no
+"full London, Config B (oracle temperature)",C2N,L-yd+B vs A1+B,"adds d to level, with B",0.0014601384857121367,-0.26210485176393,0.9995786815275276,"[1.000, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yd+B vs A1+B,"adds d to level, with B",0.0009419940026398829,-1.4733298971994,0.9989523804696258,"[0.998, 1.000]",yes,no
+"full London, Config B (oracle temperature)",F03,L-yd+B vs A1+B,"adds d to level, with B",-0.026255669281640002,-2.36555251248922,0.992455087549338,"[0.992, 0.993]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yd+B vs A1+B,"adds d to level, with B",-0.01211611150354,-0.85283129387238,0.998961547203492,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",AV-P6,L-yd+B vs A1+B,"adds d to level, with B",-0.01337085414471,-0.80698409965768,0.9998573890542116,"[1.000, 1.000]",no,no
+"full London, Config B (oracle temperature)",C2N,L-d+B vs L-u+B,"d vs scale alone, with B",-0.01969474886245,-0.08551192590937,1.0000915289651129,"[1.000, 1.001]",no,no
+"full London, Config B (oracle temperature)",TFN,L-d+B vs L-u+B,"d vs scale alone, with B",0.012598127975180002,-2.19339590456225,0.9969294413586022,"[0.996, 0.998]",yes,no
+"full London, Config B (oracle temperature)",F03,L-d+B vs L-u+B,"d vs scale alone, with B",-0.05837176911983,-4.92173697619515,1.005122289099661,"[1.004, 1.007]",yes,yes
+"full London, Config B (oracle temperature)",F07a,L-d+B vs L-u+B,"d vs scale alone, with B",-0.03243229681307,-2.98221958155446,1.0003692484766404,"[1.000, 1.002]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,L-d+B vs L-u+B,"d vs scale alone, with B",-0.05689741226443,-2.95319439735214,1.0060943940158769,"[1.005, 1.007]",yes,yes
+"full London, Config B (oracle temperature)",C2N,L-nud+B vs L-nu+B,"adds d to native width, with B",-0.0041491669874393206,-0.16766150268771,0.9994436069207135,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-nud+B vs L-nu+B,"adds d to native width, with B",0.03951615441308,-1.98334384818306,0.995259751256978,"[0.994, 0.996]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-nud+B vs L-nu+B,"adds d to native width, with B",-0.03274467636768,-0.69589584945114,0.9994236931904852,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",C2N,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",0.028287080174150003,-0.06190814605179,0.9999483846312632,"[1.000, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.02562377783446,-1.26430133284904,0.9976719589616646,"[0.997, 0.998]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.0014506752913302084,-0.8612029338005299,0.9936316990696586,"[0.993, 0.994]",no,no
+"full London, Config B (oracle temperature)",C2N,L-yud vs L-yu,"adds d, without B",0.03654602850201,-0.02224260152835,0.9998430682229354,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yud vs L-yu,"adds d, without B",-0.0275073192546,-1.3808422040994,0.994997171696198,"[0.995, 0.996]",yes,no
+"full London, Config B (oracle temperature)",F03,L-yud vs L-yu,"adds d, without B",-0.25999554278147,-1.7857247268489003,0.9985737358067578,"[0.998, 0.999]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yud vs L-yu,"adds d, without B",-0.14370134462316,-1.32139997880988,0.99741971775962,"[0.997, 0.998]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,L-yud vs L-yu,"adds d, without B",-0.14807796261136,-1.63795359646026,0.9970118011964978,"[0.997, 0.998]",yes,no
+"full London, Config B (oracle temperature)",C2N,L-yd vs A1,"adds d to level, without B",-0.0021644147563087968,-0.27013885136960003,0.9995396466018682,"[1.000, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yd vs A1,"adds d to level, without B",0.06606482069657,-1.31925517639116,0.9989861853433396,"[0.998, 1.000]",yes,no
+"full London, Config B (oracle temperature)",F03,L-yd vs A1,"adds d to level, without B",-0.07532833061974,-2.1989302501485697,0.9940102168896632,"[0.994, 0.995]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yd vs A1,"adds d to level, without B",-0.02137926752995,-0.80522427488768,0.9994724943038044,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",AV-P6,L-yd vs A1,"adds d to level, without B",-0.08284360664416,-0.85647912443668,1.0001346660880444,"[1.000, 1.001]",no,no
+"full London, Config B (oracle temperature)",C2N,L-nud vs L-nu,"adds d to native width, without B",-0.01959351933608,-0.20825249632857,0.9994058721395328,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-nud vs L-nu,"adds d to native width, without B",-0.005156790107205614,-2.0756155910902603,0.995094619501113,"[0.994, 0.996]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-nud vs L-nu,"adds d to native width, without B",-0.012472043629810001,-0.74045711778346,0.9998687054827649,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",C2N,L-yunud vs L-yunu,"adds d to all, without B",-0.0030570475314177503,-0.08555343625639,0.9999698141281708,"[1.000, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,L-yunud vs L-yunu,"adds d to all, without B",-0.07240545822858,-1.16600780804607,0.9975098924337642,"[0.997, 0.998]",yes,no
+"full London, Config B (oracle temperature)",F07a,L-yunud vs L-yunu,"adds d to all, without B",0.006004390397206308,-0.8463415130441999,0.9933782088678847,"[0.993, 0.994]",no,no
+"full London, Config B (oracle temperature)",C2N,M12 vs L-yunu+B,M12 vs full state without d,0.09415971174092,-0.04948910708014,0.9996767615770598,"[0.999, 1.000]",no,no
+"full London, Config B (oracle temperature)",TFN,M12 vs L-yunu+B,M12 vs full state without d,0.01577949999045,-1.68632121273832,1.0010238906085225,"[1.000, 1.003]",yes,no
+"full London, Config B (oracle temperature)",F07a,M12 vs L-yunu+B,M12 vs full state without d,-0.25475861807363004,-1.3657641327364098,0.9357120937271356,"[0.935, 0.937]",yes,no
+"full London, Config B (oracle temperature)",C2N,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.08981695935180001,0.03548697469843,0.9988688378392632,"[0.998, 0.999]",no,no
+"full London, Config B (oracle temperature)",TFN,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.004798532874153091,-1.5066065098291999,0.9984113930270326,"[0.997, 1.000]",yes,no
+"full London, Config B (oracle temperature)",F03,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.18193291505715,-3.76952639087317,0.9968176724117168,"[0.995, 1.001]",yes,no
+"full London, Config B (oracle temperature)",F07a,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.35052406609811,-2.01400199438338,0.931077148566087,"[0.930, 0.932]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.12917972369021,-2.13472094358617,1.016727159515966,"[1.015, 1.020]",no,yes
+"full London, Config B (oracle temperature)",C2N,M12 vs A1+B,kernel state vs level-only + B,0.11110094132430999,-0.31508013300655,0.9983658022664528,"[0.998, 0.998]",no,no
+"full London, Config B (oracle temperature)",TFN,M12 vs A1+B,kernel state vs level-only + B,0.03038118614018,-1.38530958271967,0.992387969124338,"[0.991, 0.994]",yes,no
+"full London, Config B (oracle temperature)",F01,M12 vs A1+B,kernel state vs level-only + B,-0.04960674284977,-2.89656642043374,0.9712196538014628,"[0.968, 0.977]",yes,no
+"full London, Config B (oracle temperature)",F03,M12 vs A1+B,kernel state vs level-only + B,-0.17960627941502,-2.38125130560842,0.980189616961106,"[0.979, 0.984]",yes,no
+"full London, Config B (oracle temperature)",F05,M12 vs A1+B,kernel state vs level-only + B,0.43354207476358997,-1.2110587526414,1.1682135411868944,"[1.138, 1.222]",no,yes
+"full London, Config B (oracle temperature)",F06,M12 vs A1+B,kernel state vs level-only + B,0.08555151442674,-1.2444403388126,0.9738570189650264,"[0.972, 0.976]",yes,no
+"full London, Config B (oracle temperature)",F07a,M12 vs A1+B,kernel state vs level-only + B,-0.45913846684361004,-1.43835333662757,0.9082370301742548,"[0.907, 0.910]",yes,no
+"full London, Config B (oracle temperature)",F08,M12 vs A1+B,kernel state vs level-only + B,-0.334935970242,-1.32850234965313,0.9420759739714089,"[0.940, 0.944]",yes,no
+"full London, Config B (oracle temperature)",AV-P0,M12 vs A1+B,kernel state vs level-only + B,-0.23820593978666002,-2.56067733127864,0.997405271439758,"[0.995, 1.003]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,M12 vs A1+B,kernel state vs level-only + B,-0.22191258959545,-1.42725176119359,0.9859549790909272,"[0.985, 0.989]",yes,no
+"full London, Config B (oracle temperature)",AV-P2,M12 vs A1+B,kernel state vs level-only + B,0.039438348446600005,-2.82904218991604,1.0001197011118692,"[0.996, 1.008]",yes,no
+"full London, Config B (oracle temperature)",AV-P7,M12 vs A1+B,kernel state vs level-only + B,-0.22361908396503002,-1.38888393180498,0.9859813092021898,"[0.985, 0.989]",yes,no
+"full London, Config B (oracle temperature)",C2N,M12 vs CC+B,kernel vs linear conditional + B,0.05628530898575,-0.22902010629179,0.9972199096648472,"[0.997, 0.997]",no,no
+"full London, Config B (oracle temperature)",TFN,M12 vs CC+B,kernel vs linear conditional + B,0.03952403207693,-0.9663054567681301,0.9920881328152706,"[0.990, 0.993]",no,no
+"full London, Config B (oracle temperature)",F01,M12 vs CC+B,kernel vs linear conditional + B,-0.002929032774820484,-1.15799462745416,0.9659165050738654,"[0.963, 0.971]",yes,no
+"full London, Config B (oracle temperature)",F03,M12 vs CC+B,kernel vs linear conditional + B,-0.08841072759520001,-0.13277459995562,0.9807366134320838,"[0.979, 0.984]",yes,no
+"full London, Config B (oracle temperature)",F05,M12 vs CC+B,kernel vs linear conditional + B,0.42586131485316997,0.45565714720988,1.170928834153221,"[1.140, 1.225]",no,yes
+"full London, Config B (oracle temperature)",F06,M12 vs CC+B,kernel vs linear conditional + B,0.15637878835639002,-0.54653784349034,0.9796357162495744,"[0.978, 0.982]",yes,no
+"full London, Config B (oracle temperature)",F07a,M12 vs CC+B,kernel vs linear conditional + B,-0.46425855763433,0.0904098779461,0.9120378988626522,"[0.909, 0.914]",yes,no
+"full London, Config B (oracle temperature)",F08,M12 vs CC+B,kernel vs linear conditional + B,-0.39896345401982003,-0.72980486879603,0.9384714090222648,"[0.936, 0.941]",yes,no
+"full London, Config B (oracle temperature)",AV-P0,M12 vs CC+B,kernel vs linear conditional + B,-0.24696733511782,0.02366628491288,0.9991029969570177,"[0.996, 1.004]",no,no
+"full London, Config B (oracle temperature)",AV-P6,M12 vs CC+B,kernel vs linear conditional + B,-0.26055768097695,-0.31119931221336,0.983389552877686,"[0.982, 0.986]",yes,no
+"full London, Config B (oracle temperature)",AV-P2,M12 vs CC+B,kernel vs linear conditional + B,0.057505682788080006,-0.66099739560644,1.0010120549986508,"[0.997, 1.008]",no,no
+"full London, Config B (oracle temperature)",AV-P7,M12 vs CC+B,kernel vs linear conditional + B,-0.26419360310767,-0.27611190599409,0.9834533340200604,"[0.982, 0.986]",yes,no
+"full London, Config B (oracle temperature)",C2N,S-fitd+B vs M03,scale fit on d + B vs global + B,0.0034083691080270123,0.17537975558397,1.0004532614698185,"[1.000, 1.001]",no,yes
+"full London, Config B (oracle temperature)",TFN,S-fitd+B vs M03,scale fit on d + B vs global + B,0.05044247272094,-0.82217901977805,0.9979751372766136,"[0.997, 0.999]",no,no
+"full London, Config B (oracle temperature)",F03,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.16175036157042,-3.8921354872504303,0.9855517376171664,"[0.984, 0.990]",yes,no
+"full London, Config B (oracle temperature)",F07a,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.02316275316697,-3.6446011844885704,0.9947138317921356,"[0.993, 0.998]",yes,no
+"full London, Config B (oracle temperature)",AV-P6,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.07245659521572,-3.4775162420311903,0.9924112406281136,"[0.991, 0.996]",yes,no
+original 200 (Config B),C2N,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",0.00541664406155315,-0.05213610770955,0.9999268525129934,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.01407458118054,-1.01602695560527,0.9985004062130426,"[0.998, 1.000]",yes,no
+original 200 (Config B),F03,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.03843015532814,-2.1281014261758098,0.9966811185371132,"[0.996, 0.997]",yes,no
+original 200 (Config B),F07a,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.0465263334608,-1.34622273678307,1.0033881843034502,"[1.003, 1.004]",yes,yes
+original 200 (Config B),AV-P6,L-yud+B vs L-yu+B,"adds d to (level, scale), with B",-0.07321596370419,-1.86228343881253,1.001586554053378,"[1.001, 1.002]",yes,yes
+original 200 (Config B),C2N,L-yd+B vs A1+B,"adds d to level, with B",0.0969599161531,-0.19222402140584002,0.99994002824025,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yd+B vs A1+B,"adds d to level, with B",-0.01382997589525,-0.96514773146153,0.9964175250973736,"[0.996, 0.998]",no,no
+original 200 (Config B),F03,L-yd+B vs A1+B,"adds d to level, with B",-0.02566369699526,-1.04354327070342,0.9991984181500672,"[0.999, 1.000]",yes,no
+original 200 (Config B),F07a,L-yd+B vs A1+B,"adds d to level, with B",-0.008760597079145171,-0.25854952677129,1.0026136402632293,"[1.002, 1.003]",no,yes
+original 200 (Config B),AV-P6,L-yd+B vs A1+B,"adds d to level, with B",-0.03512315235578,-0.60587810791588,1.0006739988233215,"[1.000, 1.001]",no,yes
+original 200 (Config B),C2N,L-d+B vs L-u+B,"d vs scale alone, with B",-0.12103214977327,0.046221977925869996,1.000370161521603,"[1.000, 1.001]",no,yes
+original 200 (Config B),TFN,L-d+B vs L-u+B,"d vs scale alone, with B",0.06542587896082999,-1.79998234802427,0.9969585960993118,"[0.996, 0.998]",yes,no
+original 200 (Config B),F03,L-d+B vs L-u+B,"d vs scale alone, with B",-0.09027061270143999,-4.87869458447768,1.0006388294335675,"[0.999, 1.003]",yes,no
+original 200 (Config B),F07a,L-d+B vs L-u+B,"d vs scale alone, with B",-0.01263657467862,-2.55382554656228,0.998680824304732,"[0.998, 1.000]",yes,no
+original 200 (Config B),AV-P6,L-d+B vs L-u+B,"d vs scale alone, with B",-0.0401692672455,-2.91413352162107,1.0047822006528018,"[1.003, 1.007]",yes,yes
+original 200 (Config B),C2N,L-nud+B vs L-nu+B,"adds d to native width, with B",0.05792637853128001,-0.012492426466450001,0.9998508350172188,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-nud+B vs L-nu+B,"adds d to native width, with B",0.01453445658686,-1.4926303001355101,0.9967951280652676,"[0.996, 0.998]",yes,no
+original 200 (Config B),F07a,L-nud+B vs L-nu+B,"adds d to native width, with B",0.0006147722653931237,-0.52125245959514,1.0009404952153838,"[1.001, 1.001]",no,yes
+original 200 (Config B),C2N,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.01488703413065,0.03185568748945,1.0000720588657646,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.01730864104763,-0.8971357073509999,0.9987250846130172,"[0.998, 0.999]",no,no
+original 200 (Config B),F07a,L-yunud+B vs L-yunu+B,"adds d to (level, scale, native width), with B",-0.05808556179109999,-1.2034494037266399,0.991346057655756,"[0.991, 0.992]",yes,no
+original 200 (Config B),C2N,L-yud vs L-yu,"adds d, without B",0.01773757917102,0.0025958787828406216,0.9999322420163772,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yud vs L-yu,"adds d, without B",-0.1494638319798,-1.18475907649016,0.9981157252950515,"[0.998, 0.999]",yes,no
+original 200 (Config B),F03,L-yud vs L-yu,"adds d, without B",-0.23108001326539002,-1.70142087485692,0.9970956896826834,"[0.997, 0.998]",yes,no
+original 200 (Config B),F07a,L-yud vs L-yu,"adds d, without B",-0.26826493274404,-1.07682215336516,1.0020550041864311,"[1.002, 1.003]",yes,yes
+original 200 (Config B),AV-P6,L-yud vs L-yu,"adds d, without B",-0.19069790568591,-1.40691734360606,1.0009057012055278,"[1.000, 1.002]",yes,yes
+original 200 (Config B),C2N,L-yd vs A1,"adds d to level, without B",0.009117832104823044,-0.11421866644515,0.9998926488505948,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yd vs A1,"adds d to level, without B",-0.30466143888388997,-1.37321987612466,0.9958248685441764,"[0.995, 0.998]",yes,no
+original 200 (Config B),F03,L-yd vs A1,"adds d to level, without B",-0.41004166266222003,-1.4048237166066502,0.9981890732431028,"[0.998, 0.999]",yes,no
+original 200 (Config B),F07a,L-yd vs A1,"adds d to level, without B",-0.20341300860039,-0.51991737152109,1.0011296113552888,"[1.001, 1.002]",no,yes
+original 200 (Config B),AV-P6,L-yd vs A1,"adds d to level, without B",-0.16651245862122,-0.6176199648270599,1.0002870834293285,"[1.000, 1.001]",no,no
+original 200 (Config B),C2N,L-nud vs L-nu,"adds d to native width, without B",0.0002469218133127616,0.08877905437327,0.9997818222107608,"[0.999, 1.000]",no,no
+original 200 (Config B),TFN,L-nud vs L-nu,"adds d to native width, without B",-0.014011401604080001,-1.56739160908142,0.9961017730459064,"[0.996, 0.997]",yes,no
+original 200 (Config B),F07a,L-nud vs L-nu,"adds d to native width, without B",-0.06010661519967,-0.46933488393825,1.0008312689856216,"[1.000, 1.001]",no,yes
+original 200 (Config B),C2N,L-yunud vs L-yunu,"adds d to all, without B",0.0108279249952,-0.009864339374809903,1.0000641653901898,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,L-yunud vs L-yunu,"adds d to all, without B",-0.11612214007235,-0.8779262043579501,0.9984096296300892,"[0.998, 0.999]",no,no
+original 200 (Config B),F07a,L-yunud vs L-yunu,"adds d to all, without B",-0.031144466354850003,-0.86223448487059,0.9917955798159448,"[0.991, 0.992]",no,no
+original 200 (Config B),C2N,M12 vs L-yunu+B,M12 vs full state without d,0.12995795208549998,0.08270712077891,1.000270099648472,"[1.000, 1.000]",no,yes
+original 200 (Config B),TFN,M12 vs L-yunu+B,M12 vs full state without d,-0.005086051577156935,-1.4215032214855599,0.996424624687432,"[0.994, 0.997]",yes,no
+original 200 (Config B),F07a,M12 vs L-yunu+B,M12 vs full state without d,-0.44954041771828,-2.09015113924536,0.9199206965404398,"[0.918, 0.923]",yes,no
+original 200 (Config B),C2N,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.08029846420452,0.013081616016310001,0.9999889953096486,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,M12 vs L-yu+B,"M12 vs (level, scale) + B",0.008302951038104134,-1.19618094313467,0.9957910555979508,"[0.995, 0.997]",yes,no
+original 200 (Config B),F03,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.21239358099404,-3.61107505723913,0.9856921854053022,"[0.981, 0.989]",yes,no
+original 200 (Config B),F07a,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.42548807325388005,-2.15712481184274,0.93063997697494,"[0.929, 0.934]",yes,no
+original 200 (Config B),AV-P6,M12 vs L-yu+B,"M12 vs (level, scale) + B",-0.14502605308015,-1.9543852180278602,1.003878882354057,"[1.001, 1.006]",yes,yes
+original 200 (Config B),C2N,M12 vs A1+B,kernel state vs level-only + B,0.19274310980596,-0.13137864694322002,0.9995697538209292,"[0.999, 1.000]",no,no
+original 200 (Config B),TFN,M12 vs A1+B,kernel state vs level-only + B,0.008998645124269795,-0.89038642251561,0.9930351459891908,"[0.991, 0.994]",no,no
+original 200 (Config B),F01,M12 vs A1+B,kernel state vs level-only + B,-0.04231110461743,-2.74612824679539,0.9630176630374424,"[0.958, 0.966]",yes,no
+original 200 (Config B),F03,M12 vs A1+B,kernel state vs level-only + B,-0.25229277116284005,-1.8988334120749801,0.9738742095821878,"[0.970, 0.977]",yes,no
+original 200 (Config B),F05,M12 vs A1+B,kernel state vs level-only + B,0.04000663297171,-0.78260553545191,0.9928254198955344,"[0.988, 0.996]",no,no
+original 200 (Config B),F06,M12 vs A1+B,kernel state vs level-only + B,-0.23398648771273,-0.48252194815510996,0.9670183403023128,"[0.965, 0.969]",yes,no
+original 200 (Config B),F07a,M12 vs A1+B,kernel state vs level-only + B,-0.47677180962082,-1.14265538350717,0.911374869617011,"[0.910, 0.915]",yes,no
+original 200 (Config B),F07m,M12 vs A1+B,kernel state vs level-only + B,-0.28412760887488003,0.18779940598163,0.9052807725717932,"[0.902, 0.911]",yes,no
+original 200 (Config B),F08,M12 vs A1+B,kernel state vs level-only + B,-0.43338068951429,-1.17510240741798,0.9397314083506312,"[0.937, 0.942]",yes,no
+original 200 (Config B),AV-P0,M12 vs A1+B,kernel state vs level-only + B,-0.21262013367899002,-1.84483913339182,0.9767629723069206,"[0.972, 0.979]",yes,no
+original 200 (Config B),AV-P3,M12 vs A1+B,kernel state vs level-only + B,-0.21048291416658998,0.04669287956844,0.9796689170407976,"[0.978, 0.981]",yes,no
+original 200 (Config B),AV-P6,M12 vs A1+B,kernel state vs level-only + B,-0.23442096924373002,-1.14395186202386,0.9786022224291464,"[0.976, 0.980]",yes,no
+original 200 (Config B),AV-P2,M12 vs A1+B,kernel state vs level-only + B,-0.30590736859539,-2.72068863472352,0.9796567959916426,"[0.977, 0.982]",yes,no
+original 200 (Config B),AV-P7,M12 vs A1+B,kernel state vs level-only + B,-0.26841850123995,-1.09618769241951,0.9790002850102576,"[0.977, 0.980]",yes,no
+original 200 (Config B),C2N,M12 vs CC+B,kernel vs linear conditional + B,0.07677572076651,-0.09625518526787,0.9989429402350972,"[0.999, 0.999]",no,no
+original 200 (Config B),TFN,M12 vs CC+B,kernel vs linear conditional + B,-0.01790153365569,-0.6518065302124599,0.9951588007957516,"[0.993, 0.996]",no,no
+original 200 (Config B),F01,M12 vs CC+B,kernel vs linear conditional + B,-0.11893828771694999,-0.8547709656149901,0.9629921098476424,"[0.959, 0.965]",yes,no
+original 200 (Config B),F03,M12 vs CC+B,kernel vs linear conditional + B,-0.13995079942166,0.12924219943499,0.97703476067547,"[0.973, 0.980]",yes,no
+original 200 (Config B),F05,M12 vs CC+B,kernel vs linear conditional + B,0.06924466347915,0.94000740005562,0.9987738620867284,"[0.994, 1.002]",no,no
+original 200 (Config B),F06,M12 vs CC+B,kernel vs linear conditional + B,-0.20544316222409,-0.19065156061933,0.9675244382330314,"[0.965, 0.969]",yes,no
+original 200 (Config B),F07a,M12 vs CC+B,kernel vs linear conditional + B,-0.36404886372203,-0.10291992822104999,0.9200005835645012,"[0.918, 0.923]",yes,no
+original 200 (Config B),F07m,M12 vs CC+B,kernel vs linear conditional + B,-0.2781010290921,0.11169767994001999,0.912048011249404,"[0.907, 0.919]",yes,no
+original 200 (Config B),F08,M12 vs CC+B,kernel vs linear conditional + B,-0.45857647499275,-0.29359612926154,0.9445274390110896,"[0.940, 0.947]",yes,no
+original 200 (Config B),AV-P0,M12 vs CC+B,kernel vs linear conditional + B,-0.19614374172512,-0.01630211875626,0.9769603710547156,"[0.973, 0.979]",yes,no
+original 200 (Config B),AV-P3,M12 vs CC+B,kernel vs linear conditional + B,-0.27430512694008996,0.24037849204497,0.980736688315596,"[0.979, 0.982]",yes,no
+original 200 (Config B),AV-P6,M12 vs CC+B,kernel vs linear conditional + B,-0.17879404389592,-0.15065356873993,0.9792853366873202,"[0.978, 0.981]",yes,no
+original 200 (Config B),AV-P2,M12 vs CC+B,kernel vs linear conditional + B,-0.30738264844863,-0.7649535597285799,0.9833485545926368,"[0.980, 0.985]",yes,no
+original 200 (Config B),AV-P7,M12 vs CC+B,kernel vs linear conditional + B,-0.30498143071613,-0.16147096769427,0.9799274198076112,"[0.978, 0.981]",yes,no
+original 200 (Config B),C2N,S-fitd+B vs M03,scale fit on d + B vs global + B,0.004845640107512331,0.28896755217303,0.9999077889658344,"[1.000, 1.000]",no,no
+original 200 (Config B),TFN,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.036346001638339995,-0.8914247740287399,0.9959589277833296,"[0.995, 0.996]",no,no
+original 200 (Config B),F03,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.19834598498589,-4.0850825229865,0.9729982021702238,"[0.967, 0.977]",yes,no
+original 200 (Config B),F07a,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.17218465796778,-3.69652339630792,0.9860879668301268,"[0.984, 0.988]",yes,no
+original 200 (Config B),AV-P6,S-fitd+B vs M03,scale fit on d + B vs global + B,-0.0887226431046,-2.9247247070550797,0.9845540098185994,"[0.982, 0.986]",yes,no

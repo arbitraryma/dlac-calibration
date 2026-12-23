@@ -1,0 +1,48 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{M12 against advanced conformal baselines at 90\% (Interface I, primary backbones).}
+\label{tab:baselines}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+M12 vs & Met & IS harm & RMSCE harm & IS ratio & IS range & $\Delta$RMSCE (pp) & $\Delta$SCE$_{\max}$ (pp) \\
+\midrule
+ACI, confirmatory & 14/14 & 0 & 0 & 0.932 & 0.871--0.962 & -0.73 & -5.45 \\
+ACI, N-HiTS & 6/6 & 0 & 0 & 0.947 & 0.922--0.962 & -0.83 & -4.06 \\
+ACI, SSEN & 8/8 & 0 & 0 & 0.964 & 0.941--0.982 & -0.29 & -1.79 \\
+\addlinespace[1pt]
+AgACI, confirmatory & 14/14 & 0 & 0 & 0.932 & 0.866--0.966 & -0.49 & -5.20 \\
+AgACI, N-HiTS & 6/6 & 0 & 0 & 0.949 & 0.923--0.966 & -0.54 & -3.96 \\
+AgACI, SSEN & 8/8 & 0 & 0 & 0.965 & 0.943--0.982 & -0.24 & -1.69 \\
+\addlinespace[1pt]
+Conformal PID (P+I), confirmatory & 14/14 & 0 & 0 & 0.927 & 0.792--0.963 & -0.27 & -4.42 \\
+Conformal PID (P+I), N-HiTS & 6/6 & 0 & 0 & 0.947 & 0.927--0.962 & -0.22 & -3.33 \\
+Conformal PID (P+I), SSEN & 8/8 & 0 & 0 & 0.963 & 0.938--0.979 & -0.32 & -1.64 \\
+\addlinespace[1pt]
+Conformal PID + scorecaster, confirmatory & 14/14 & 0 & 3 & 0.844 & 0.735--0.921 & -0.14 & -4.63 \\
+Conformal PID + scorecaster, N-HiTS & 6/6 & 0 & 2 & 0.842 & 0.792--0.908 & -0.14 & -3.85 \\
+Conformal PID + scorecaster, SSEN & 8/8 & 0 & 0 & 0.919 & 0.904--0.926 & -0.18 & -1.74 \\
+\addlinespace[1pt]
+CQR, confirmatory & 11/14 & 2 & 0 & 0.972 & 0.876--1.039 & -4.46 & -4.05 \\
+CQR, N-HiTS & 6/6 & 0 & 0 & 0.962 & 0.950--0.975 & -4.36 & -4.35 \\
+CQR, SSEN & 8/8 & 0 & 0 & 0.912 & 0.860--0.948 & -4.67 & -8.44 \\
+\addlinespace[1pt]
+Conditional conformal (linear), confirmatory & 14/14 & 0 & 0 & 0.948 & 0.878--0.976 & -2.24 & -0.33 \\
+Conditional conformal (linear), N-HiTS & 6/6 & 0 & 0 & 0.952 & 0.929--0.972 & -2.23 & -0.35 \\
+Conditional conformal (linear), SSEN & 8/8 & 0 & 0 & 0.973 & 0.960--0.987 & -1.04 & -0.01 \\
+\addlinespace[1pt]
+Conditional conformal + Layer B, confirmatory & 13/14 & 0 & 2 & 0.956 & 0.885--0.999 & -0.14 & -0.57 \\
+Conditional conformal + Layer B, N-HiTS & 6/6 & 0 & 0 & 0.962 & 0.942--0.983 & -0.21 & -0.71 \\
+Conditional conformal + Layer B, SSEN & 7/8 & 0 & 2 & 0.978 & 0.969--0.991 & -0.05 & -0.14 \\
+\addlinespace[1pt]
+Level-only localisation + Layer B, confirmatory & 13/14 & 0 & 1 & 0.961 & 0.892--0.993 & -0.22 & -1.87 \\
+Level-only localisation + Layer B, N-HiTS & 6/6 & 0 & 0 & 0.965 & 0.948--0.980 & -0.26 & -1.85 \\
+Level-only localisation + Layer B, SSEN & 7/8 & 0 & 2 & 0.976 & 0.968--0.991 & -0.09 & -0.41 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize A backbone-group is one backbone in one dataset (London and Ausgrid: six test windows each; SSEN: five). ``Met'' counts groups meeting the preregistered rule: RMSCE reduction $\ge 0.5$ pp, SCE$_{\max}$ reduction $\ge 1$ pp or IS ratio $\le 0.99$, with the paired moving-block bootstrap CI ($L=7$, $B=2000$) excluding the null after Holm adjustment and with the guardrails (IS upper limit $<1.01$; coverage within $\pm1$ pp). ``Harm'' counts groups whose basic 95\% CI lies entirely on the unfavourable side. IS ratio: median over groups of the ratio of mean interval scores; $\Delta$: first minus second method, median over groups.\end{minipage}
+\end{table}

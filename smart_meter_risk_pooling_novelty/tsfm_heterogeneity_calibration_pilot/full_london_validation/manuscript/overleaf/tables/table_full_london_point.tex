@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Full-population London point accuracy: ratio of mean household nMSE (first vs second forecast; geometric
+mean over six windows; 95\% basic block-bootstrap interval) and household win rate. P0: five conventional candidates;
+P2: P0 + two N-HiTS; P3: Chronos-2 + TimesFM-2.5; P6: P0 + P3; P7: P6 + N-HiTS (N-HiTS in Config B only).}
+\label{tab:fulllondon_point}
+\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccc}
+\toprule
+Comparison & Config A & household win rate (A) & Config B \\
+\midrule
+AdaptV(P0) vs best conventional single (val-selected) & 0.8677 [0.8653, 0.8711] & 0.88 & 0.8642 [0.8615, 0.8686] \\
+AdaptV(P2) vs AdaptV(P0) & -- & -- & 0.9446 [0.9435, 0.9479] \\
+AdaptV(P6) vs AdaptV(P0) & 0.8993 [0.8977, 0.9022] & 0.91 & 0.9031 [0.9023, 0.9067] \\
+AdaptV(P7) vs AdaptV(P6) & -- & -- & 1.0007 [1.0006, 1.0008] \\
+AdaptV(P3) vs TimesFM-2.5 & 0.9987 [0.9980, 0.9995] & 0.35 & 0.9987 [0.9980, 0.9995] \\
+AdaptV(P6) vs Chronos-2 quantile-average & 1.0142 [1.0129, 1.0154] & 0.26 & 1.0134 [1.0122, 1.0148] \\
+AdaptV(P6) vs TimesFM-2.5 & 0.9965 [0.9956, 0.9981] & 0.51 & 0.9957 [0.9949, 0.9974] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

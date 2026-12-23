@@ -1,0 +1,60 @@
+# Full-scale experiment: time-of-day soft adaptive pooling (paths relative to ibex_run/)
+paths:  # smoke runs override with --config config_smoke.yaml
+  candidates: results_smoke/candidates   # stage 1 output: <dataset>_w<k>.npz
+  eval: results_smoke/eval               # stage 2 per-window output
+  tables: results_smoke/tables           # summary CSV / JSON / markdown
+  figures: results_smoke/figures
+
+datasets:
+  london:
+    npz: data/lcl2013.npz
+    temp: data/lcl2013_temp.npy
+    hol: data/uk_bank_holidays.csv
+  ausgrid:
+    npz: data/aus2012.npz
+    temp: data/aus2012_temp.npy
+    hol: data/nsw_holidays_2012_13.csv
+
+# Test windows: test day td = first_test_day + i*step. Training = 84 days ending 28 days before td,
+# validation = the 28 days before td, test = 28 days from td. first_test_day = 120 is the first day with
+# 84 + 28 days of history plus the 7 days needed for the weekly lag; the last window (td = 330) ends on day 358.
+windows:
+  first_test_day: 120
+  step: 30
+  n: 8
+  train_days: 84
+  val_days: 28
+  test_days: 28
+
+seed_offset: 0          # KMeans / LightGBM / random-neighbour seed = window index + seed_offset
+
+evaluation:
+  V_grid: [3, 7, 14, 28]
+  slots: 8              # 3-hour slots for slot-level weights
+  adaptive_lookback: 7  # adaptive-V: trailing days used to pick V
+  n_example_households: 6
+  candidate_sets:       # columns of [lin:Global,K2,K4,K8,Local, lgbm:Global,K2,K4,K8,Local]
+    linear: [0, 1, 2, 3, 4]
+    lgbm: [5, 6, 7, 8, 9]
+    linear+lgbm: [0, 4, 5, 7, 9]          # primary (pilot set: linG, linL, gbmG, gbmK4, gbmL)
+    linear+lgbm10: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # robustness
+
+lgbm:
+  pooled:               # Global and cluster models
+    n_estimators: 300
+    learning_rate: 0.05
+    num_leaves: 63
+    min_child_samples: 40
+    reg_lambda: 1.0
+  local:
+    n_estimators: 100
+    learning_rate: 0.1
+    num_leaves: 15
+    min_child_samples: 40
+    reg_lambda: 1.0
+  local_chunk: 256      # households per chunk for local models (bounded memory)
+
+smoke:                  # used with --smoke
+  n_households: 50
+  pooled: {n_estimators: 60, num_leaves: 31}
+  local: {n_estimators: 40, num_leaves: 7}

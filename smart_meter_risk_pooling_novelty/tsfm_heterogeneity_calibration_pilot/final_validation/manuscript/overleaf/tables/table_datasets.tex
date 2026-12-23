@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Datasets and roles. All series are half-hourly; forecasts are issued once per day for the next 48 half-hours.}
+\label{tab:datasets}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{p{2.3cm}p{2.3cm}p{2.0cm}p{2.2cm}p{5.2cm}}
+\toprule
+Dataset & Role & Units & Test windows & TSFM pretraining overlap \\
+\midrule
+London (LCL), 2013 & Confirmatory & 200 households & 6 + 2 development & Documented overlap with the TSFM pretraining corpora \\
+Ausgrid, 2012--13 & Confirmatory & 298--299 households & 6 + 2 development & No documented overlap (absence not verified) \\
+SSEN LV feeders, 2025--26 & External (frozen protocol) & 300 feeders & 5 & Observations after both checkpoints were published \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Each window spans 56 days: days 0--7 burn-in, 8--27 calibration (tuning on days 14--27), 28--55 test. London uses 200 and Ausgrid 298--299 households per window. SSEN data are LV-feeder energy per meter; SSEN window 2 was excluded under protocol amendment A1 before any result was inspected.\end{minipage}
+\end{table}

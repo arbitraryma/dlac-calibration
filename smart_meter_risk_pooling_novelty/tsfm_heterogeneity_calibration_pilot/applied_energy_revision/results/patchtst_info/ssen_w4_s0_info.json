@@ -1,0 +1,24 @@
+{
+ "dataset": "ssen",
+ "window": 4,
+ "seed": 0,
+ "N_eval": 300,
+ "stages": {
+  "G": [
+   {
+    "stage": "G",
+    "dataset": "ssen",
+    "window": 4,
+    "seed": 0,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "n_eval": 300,
+    "steps": 3000,
+    "n_train": 300,
+    "seconds": 241.4,
+    "val_mse": 0.43888479471206665,
+    "test_mse": 0.36803925037384033
+   }
+  ]
+ }
+}

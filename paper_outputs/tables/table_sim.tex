@@ -1,0 +1,20 @@
+\begin{table}[!htb]
+\centering
+\caption{Controlled simulation: means over 20 replications of 300 units at 90\%. Units differ in error scale and tail
+shape, and errors are 2.5 times larger in the high state. RMSCE and state error in pp; IS: interval score. Lowest value per column in bold. All
+scenarios: Supplementary Table~\Sx{tab:s-sim}.}
+\label{tab:sim}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Equal occupancy} & \multicolumn{3}{c}{Unequal occupancy} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & RMSCE & State error & IS & RMSCE & State error & IS \\
+\midrule
+Global-CP & 0.82 & 23.85 & 7.48 & 1.14 & 16.59 & 6.96 \\
+Global-CP + L1 & 1.07 & \textbf{0.06} & \textbf{6.36} & 3.77 & \textbf{0.05} & 6.39 \\
+Global-CP + L2 & \textbf{0.81} & 23.86 & 7.48 & 0.86 & 16.23 & 6.96 \\
+DLAC & 0.85 & 0.10 & \textbf{6.36} & \textbf{0.62} & 3.64 & \textbf{6.27} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,113 @@
+{
+ "status": "POST-CONFIRMATORY (added after the frozen SSEN protocol)",
+ "N": 300,
+ "T": 14304,
+ "npz_keys": [
+  "Y",
+  "ids",
+  "t0",
+  "devices",
+  "outage_days"
+ ],
+ "raw_columns": {
+  "lv_feeder_unique_id": "str",
+  "data_collection_log_timestamp": "datetime64[ms, UTC]",
+  "total_consumption_active_import": "float64",
+  "aggregated_device_count_active": "float64"
+ },
+ "reconstruction": {
+  "n_observed": 4241398,
+  "share_observed": 0.9883943885160328,
+  "devices_equal_raw": true,
+  "max_rel_err": 5.9544468455577006e-08,
+  "p99_rel_err": 5.2786160507160387e-08,
+  "max_abs_err_Wh": 0.004436492919921875,
+  "n_gap_filled": 49802
+ },
+ "device_count_feeders": {
+  "dmin": {
+   "count": 300.0,
+   "mean": 23.4967,
+   "std": 14.1921,
+   "min": 10.0,
+   "5%": 10.0,
+   "25%": 13.0,
+   "50%": 19.0,
+   "75%": 30.0,
+   "95%": 50.1,
+   "max": 93.0
+  },
+  "dmed": {
+   "count": 300.0,
+   "mean": 34.4067,
+   "std": 19.249,
+   "min": 12.0,
+   "5%": 14.0,
+   "25%": 19.75,
+   "50%": 28.5,
+   "75%": 44.0,
+   "95%": 71.05,
+   "max": 114.0
+  },
+  "dmax": {
+   "count": 300.0,
+   "mean": 41.0133,
+   "std": 23.2419,
+   "min": 13.0,
+   "5%": 16.0,
+   "25%": 24.0,
+   "50%": 34.0,
+   "75%": 53.0,
+   "95%": 83.15,
+   "max": 158.0
+  },
+  "ratio": {
+   "count": 300.0,
+   "mean": 1.8763,
+   "std": 0.8435,
+   "min": 1.1333,
+   "5%": 1.2811,
+   "25%": 1.4167,
+   "50%": 1.5774,
+   "75%": 1.9427,
+   "95%": 3.5042,
+   "max": 7.3636
+  },
+  "cv": {
+   "count": 300.0,
+   "mean": 0.1118,
+   "std": 0.1111,
+   "min": 0.0253,
+   "5%": 0.0372,
+   "25%": 0.0537,
+   "50%": 0.0758,
+   "75%": 0.1137,
+   "95%": 0.3462,
+   "max": 0.7647
+  },
+  "n_changes": {
+   "count": 300.0,
+   "mean": 194.16,
+   "std": 93.7314,
+   "min": 19.0,
+   "5%": 90.95,
+   "25%": 131.75,
+   "50%": 180.0,
+   "75%": 235.25,
+   "95%": 351.5,
+   "max": 776.0
+  }
+ },
+ "forecast_time_count": {
+  "rule": "last observed count at or before 23:30 UTC of day k-1 (forward-filled)",
+  "share_exact_all_days": 0.526486422296228,
+  "mean_abs_rel": 0.026924863258661724,
+  "p99_abs_rel": 0.21052631578947367,
+  "max_abs_rel": 4.230769230769231
+ },
+ "total_kW": {
+  "median_feeder_mean": 12.00547984105972,
+  "median_feeder_max": 42.77000045776367,
+  "max": 333.5119934082031
+ }
+}

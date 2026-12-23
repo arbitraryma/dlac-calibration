@@ -1,0 +1,24 @@
+{
+ "dataset": "london",
+ "window": 0,
+ "seed": 0,
+ "N_eval": 50,
+ "stages": {
+  "G": [
+   {
+    "stage": "G",
+    "dataset": "london",
+    "window": 0,
+    "seed": 0,
+    "device": "cuda",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "n_eval": 50,
+    "steps": 200,
+    "n_train": 3965,
+    "seconds": 40.4,
+    "val_mse": 0.6104069948196411,
+    "test_mse": 0.5513209104537964
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\caption{DLAC against each comparator at 90\%, Interface-I backbones. $\Delta$IS: median relative change of the
+interval score of DLAC (\%; negative favours DLAC); $\Delta$SCE: median change of the worst-decile calibration error
+(pp); B/W/n: backbones with the paired 95\% interval of the IS ratio entirely below / above one, out of $n$. Changes in
+RMSCE and the 80\% results are in Supplementary Table S4. CQR rows compare DLAC with a separate quantile-LightGBM pipeline whose intervals do not depend on the backbone.
+$^{\dagger}$Post hoc: CQR with the same online Layer~2, $\eta$ selected on tuning days by the paper's rule.}
+\label{tab:baselines}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{3}{c}{London} & \multicolumn{3}{c}{Ausgrid} & \multicolumn{3}{c}{SSEN} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Comparator & $\Delta$IS & $\Delta$SCE & B/W/n & $\Delta$IS & $\Delta$SCE & B/W/n & $\Delta$IS & $\Delta$SCE & B/W/n \\
+\midrule
+Global-CP & -5.8 & -3.7 & 7/0/7 & -7.7 & -5.9 & 7/0/7 & -4.0 & -0.9 & 7/0/7 \\
+Global-CP + L2 & -4.6 & -3.7 & 7/0/7 & -7.4 & -5.6 & 7/0/7 & -3.8 & -1.1 & 7/0/7 \\
+Global-CP + L1 & -1.0 & -0.8 & 7/0/7 & -1.0 & -1.2 & 7/0/7 & -0.6 & -0.2 & 7/0/7 \\
+ACI & -5.8 & -3.5 & 7/0/7 & -8.0 & -5.6 & 7/0/7 & -3.9 & -1.0 & 7/0/7 \\
+AgACI & -5.2 & -3.4 & 7/0/7 & -7.9 & -5.4 & 7/0/7 & -3.8 & -0.9 & 7/0/7 \\
+Conformal PID & -5.5 & -2.8 & 7/0/7 & -11.3 & -4.2 & 7/0/7 & -4.1 & -1.2 & 7/0/7 \\
+PID with scorecaster & -12.8 & -3.6 & 7/0/7 & -22.5 & -4.1 & 7/0/7 & -8.1 & -1.4 & 7/0/7 \\
+CQR & -0.9 & -3.8 & 4/1/7 & -2.2 & -4.7 & 4/1/7 & -8.3 & -8.3 & 7/0/7 \\
+CQR + L2$^{\dagger}$ & +0.9 & -3.2 & 3/3/7 & +1.3 & -3.2 & 2/4/7 & -5.8 & -4.8 & 7/0/7 \\
+Conditional Conformal & -4.5 & -0.2 & 7/0/7 & -7.1 & -0.6 & 7/0/7 & -2.9 & +0.0 & 7/0/7 \\
+Conditional Conformal + L2 & -3.2 & -0.2 & 6/0/7 & -5.8 & -1.1 & 7/0/7 & -2.3 & -0.1 & 7/0/7 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,14 @@
+# Focused novelty pilot (pre-registered in docs/02_PREREGISTERED_EXPERIMENTAL_DESIGN.md)
+candidates_dir: ../ibex_run/results/candidates     # completed stage-1 output (read-only)
+cache_dir: results/cache
+out_dir: results/pilot
+sample_seed: 20261203
+candidate_cols: [0, 4, 5, 7, 9]                    # lin:Global, lin:Local, lgbm:Global, lgbm:K4, lgbm:Local
+datasets:
+  london:
+    windows: [2, 6, 7]       # stable mid-summer (Jun 30-Jul 27) / autumn transition (Oct 28-Nov 24) / winter onset (Nov 27-Dec 24)
+    n_households: 400        # stratified by the K=4 profile cluster of window 2
+  ausgrid:
+    windows: [3, 6, 7]       # stable mid-summer (Jan 27-Feb 23) / autumn transition (Apr 27-May 24) / window 7 diagnostic (May 27-Jun 23)
+V_grid: [3, 7, 14, 28]
+family_chunk: 12

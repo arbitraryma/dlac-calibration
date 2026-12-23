@@ -1,0 +1,153 @@
+# External validation (frozen protocol): SSEN LV feeders 2025-11-01..2026-08-31, td = 119 + 30 k
+paths:
+  candidates: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/candidates
+  eval: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/eval
+  tables: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/tables
+  figures: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/figures
+  extra: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/extra
+  candidates_dl: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/candidates_dl
+datasets:
+  ssen:
+    npz: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/ssen_raw/ssen2526.npz
+    temp: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/results/external/ssen_raw/ssen2526_temp.npy
+    hol: /ibex/user/USER/ra_ms_sap/smart_meter_risk_pooling_novelty/tsfm_heterogeneity_calibration_pilot/final_validation/data/uk_bank_holidays_2025_26.csv
+windows:
+  first_test_day: 119
+  step: 30
+  n: 6
+  train_days: 84
+  val_days: 28
+  test_days: 28
+seed_offset: 0
+evaluation:
+  V_grid:
+  - 3
+  - 7
+  - 14
+  - 28
+  slots: 8
+  adaptive_lookback: 7
+  n_example_households: 6
+  candidate_sets:
+    linear:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    lgbm:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    linear+lgbm:
+    - 0
+    - 4
+    - 5
+    - 7
+    - 9
+    linear+lgbm10:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+lgbm:
+  pooled:
+    n_estimators: 300
+    learning_rate: 0.05
+    num_leaves: 63
+    min_child_samples: 40
+    reg_lambda: 1.0
+  local:
+    n_estimators: 100
+    learning_rate: 0.1
+    num_leaves: 15
+    min_child_samples: 40
+    reg_lambda: 1.0
+  local_chunk: 256
+smoke:
+  n_households: 50
+  pooled:
+    n_estimators: 60
+    num_leaves: 31
+  local:
+    n_estimators: 40
+    num_leaves: 7
+extra:
+  candidate_sets:
+    lgbm:
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    linear+lgbm:
+    - 0
+    - 4
+    - 5
+    - 7
+    - 9
+    linear+lgbm10:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+  dl_candidate_sets:
+    linear+lgbm+dl:
+    - 0
+    - 4
+    - 5
+    - 7
+    - 9
+    - 10
+  online_grid:
+    eta:
+    - 0.03
+    - 0.1
+    - 0.3
+    - 1
+    - 3
+    - 10
+    - 30
+    alpha:
+    - 0.001
+    - 0.01
+    - 0.05
+    - 0.1
+    - 0.2
+  stack_lambdas:
+  - 0.001
+  - 0.01
+  - 0.03
+  - 0.1
+  - 0.3
+  - 1
+  - 3
+  - 10
+  - 30
+  - 100
+dl:
+  use_temperature:
+    ssen: false
+  max_steps: 3000
+  smoke_max_steps: 60
+  val_check_steps: 100
+  patience: 5
+  learning_rate: 0.001
+  batch_size: 256
+  windows_batch_size: 1024
+  nhits: {}
+  patchtst: {}

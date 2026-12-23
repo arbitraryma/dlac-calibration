@@ -1,0 +1,50 @@
+\begin{table}[!htbp]
+\centering
+\caption{Forecast combinations (adaptive-weight pools of the single backbones; P0 conventional, P6 conventional + foundation models, P2/P3/P7 variants) as backbones, 90\%: DLAC vs Global-CP + L2 and Global-CP.}
+\label{tab:s-comb}
+\scriptsize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llllrr}
+\toprule
+Data & Pool & Reference & IS ratio [95\% CI] & $\Delta$RMSCE & $\Delta$SCE \\
+\midrule
+Ausgrid & Combination P0 & Global-CP + L2 & 0.941 [0.934, 0.947] & -0.33 & -7.07 \\
+Ausgrid & Combination P0 & Global-CP & 0.938 [0.931, 0.943] & -0.85 & -6.86 \\
+Ausgrid & Combination P2 & Global-CP + L2 & 0.945 [0.939, 0.950] & -0.42 & -7.03 \\
+Ausgrid & Combination P2 & Global-CP & 0.942 [0.936, 0.946] & -0.93 & -6.65 \\
+Ausgrid & Combination P3 & Global-CP + L2 & 0.945 [0.938, 0.951] & -0.38 & -4.55 \\
+Ausgrid & Combination P3 & Global-CP & 0.942 [0.936, 0.948] & -0.89 & -4.52 \\
+Ausgrid & Combination P6 & Global-CP + L2 & 0.948 [0.943, 0.954] & -0.39 & -5.84 \\
+Ausgrid & Combination P6 & Global-CP & 0.946 [0.941, 0.951] & -0.88 & -5.65 \\
+Ausgrid & Combination P7 & Global-CP + L2 & 0.949 [0.943, 0.954] & -0.36 & -5.81 \\
+Ausgrid & Combination P7 & Global-CP & 0.947 [0.941, 0.951] & -0.87 & -5.61 \\
+London & Combination P0 & Global-CP + L2 & 0.962 [0.956, 0.965] & -0.24 & -4.68 \\
+London & Combination P0 & Global-CP & 0.958 [0.952, 0.962] & -1.18 & -4.36 \\
+London & Combination P2 & Global-CP + L2 & 0.965 [0.962, 0.968] & -0.36 & -5.27 \\
+London & Combination P2 & Global-CP & 0.958 [0.955, 0.963] & -1.50 & -4.68 \\
+London & Combination P3 & Global-CP + L2 & 0.969 [0.966, 0.971] & -0.26 & -1.70 \\
+London & Combination P3 & Global-CP & 0.966 [0.963, 0.969] & -1.18 & -1.68 \\
+London & Combination P6 & Global-CP + L2 & 0.967 [0.964, 0.969] & -0.22 & -3.07 \\
+London & Combination P6 & Global-CP & 0.964 [0.960, 0.966] & -1.34 & -2.76 \\
+London & Combination P7 & Global-CP + L2 & 0.967 [0.964, 0.969] & -0.26 & -3.03 \\
+London & Combination P7 & Global-CP & 0.964 [0.960, 0.966] & -1.37 & -2.73 \\
+SSEN & Combination P0 & Global-CP + L2 & 0.974 [0.972, 0.974] & -0.31 & -2.65 \\
+SSEN & Combination P0 & Global-CP & 0.971 [0.969, 0.972] & -0.67 & -2.27 \\
+SSEN & Combination P2 & Global-CP + L2 & 0.981 [0.980, 0.982] & -0.19 & -0.89 \\
+SSEN & Combination P2 & Global-CP & 0.979 [0.977, 0.980] & -0.51 & -0.83 \\
+SSEN & Combination P3 & Global-CP + L2 & 0.981 [0.980, 0.982] & -0.11 & -0.10 \\
+SSEN & Combination P3 & Global-CP & 0.979 [0.977, 0.980] & -0.52 & -0.37 \\
+SSEN & Combination P6 & Global-CP + L2 & 0.983 [0.982, 0.984] & -0.02 & -0.45 \\
+SSEN & Combination P6 & Global-CP & 0.982 [0.980, 0.982] & -0.38 & -0.28 \\
+SSEN & Combination P7 & Global-CP + L2 & 0.984 [0.983, 0.984] & -0.07 & -0.24 \\
+SSEN & Combination P7 & Global-CP & 0.982 [0.980, 0.982] & -0.48 & -0.41 \\
+Full London & Combination P0 & Global-CP + L2 & 0.984 [0.982, 0.990] & -0.31 & -4.73 \\
+Full London & Combination P0 & Global-CP & 0.979 [0.976, 0.986] & -1.17 & -4.52 \\
+Full London & Combination P3 & Global-CP + L2 & 0.971 [0.970, 0.972] & -0.26 & -2.52 \\
+Full London & Combination P3 & Global-CP & 0.968 [0.967, 0.971] & -1.08 & -2.58 \\
+Full London & Combination P6 & Global-CP + L2 & 0.974 [0.972, 0.977] & -0.27 & -3.29 \\
+Full London & Combination P6 & Global-CP & 0.971 [0.970, 0.975] & -1.11 & -3.19 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

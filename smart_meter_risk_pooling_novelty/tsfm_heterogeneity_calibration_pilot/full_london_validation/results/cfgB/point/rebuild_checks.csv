@@ -1,0 +1,931 @@
+pool,dataset,window,method,rel_diff
+P0,london,0,single:lin:Global,0.0
+P0,london,0,single:lin:Local,0.0
+P0,london,0,single:lgbm:Global,0.0
+P0,london,0,single:lgbm:K4,0.0
+P0,london,0,single:lgbm:Local,0.0
+P0,london,0,EW,0.0
+P0,london,0,Qin-static,0.0
+P0,london,0,MLPoly-hh,0.0
+P0,london,0,MLPoly-slot,0.0
+P0,london,0,BOA-hh,0.0
+P0,london,0,BOA-slot,0.0
+P0,london,0,SAP@V3,3.611333549420548e-05
+P0,london,0,Slot-SAP@V3,6.067773821754038e-05
+P0,london,0,shrink->diag@V3,6.067773821754038e-05
+P0,london,0,two-way global@V3,3.611333549420548e-05
+P0,london,0,SAP@V7,5.8076215241725354e-05
+P0,london,0,Slot-SAP@V7,4.0500170707856916e-05
+P0,london,0,shrink->diag@V7,4.0500170707856916e-05
+P0,london,0,two-way global@V7,5.8076215241725354e-05
+P0,london,0,SAP@V14,2.9534971380853354e-05
+P0,london,0,Slot-SAP@V14,3.7726977603395416e-05
+P0,london,0,shrink->diag@V14,3.7726977603395416e-05
+P0,london,0,two-way global@V14,2.9534971380853354e-05
+P0,london,0,SAP@V28,1.8000397525775163e-05
+P0,london,0,Slot-SAP@V28,3.354391951866118e-05
+P0,london,0,shrink->diag@V28,3.354391951866118e-05
+P0,london,0,two-way global@V28,1.8000397525775163e-05
+P0,london,0,AdaptV,3.39993566810275e-05
+P0,london,0,AdaptV-unreg (Slot-SAP),3.5336624038310625e-05
+P0,london,0,AdaptV shrink->diag,3.5336624038310625e-05
+P2,london,0,single:lin:Global,0.0
+P2,london,0,single:lin:Local,0.0
+P2,london,0,single:lgbm:Global,0.0
+P2,london,0,single:lgbm:K4,0.0
+P2,london,0,single:lgbm:Local,0.0
+P2,london,0,single:nhits:Global#s0,0.0
+P2,london,0,single:nhits:L-ft#s0,0.0
+P2,london,0,EW,0.0
+P2,london,0,Qin-static,0.0
+P2,london,0,MLPoly-hh,0.0
+P2,london,0,MLPoly-slot,0.0
+P2,london,0,BOA-hh,0.0
+P2,london,0,BOA-slot,0.0
+P2,london,0,SAP@V3,0.00011408531437180486
+P2,london,0,Slot-SAP@V3,9.30543330249398e-05
+P2,london,0,shrink->diag@V3,9.30543330249398e-05
+P2,london,0,two-way global@V3,9.526227033824862e-05
+P2,london,0,SAP@V7,0.0002979008374681235
+P2,london,0,Slot-SAP@V7,0.00010700251900280417
+P2,london,0,shrink->diag@V7,0.00010700251900280417
+P2,london,0,two-way global@V7,0.00015222277535997724
+P2,london,0,SAP@V14,0.00011132785170400095
+P2,london,0,Slot-SAP@V14,0.00011529330032963388
+P2,london,0,shrink->diag@V14,0.00011529330032963388
+P2,london,0,two-way global@V14,0.00012171920271214749
+P2,london,0,SAP@V28,0.0001399091352743776
+P2,london,0,Slot-SAP@V28,8.498658537383201e-05
+P2,london,0,shrink->diag@V28,8.498658537383201e-05
+P2,london,0,two-way global@V28,9.534944211552653e-05
+P2,london,0,AdaptV,0.00011758119816113394
+P2,london,0,AdaptV-unreg (Slot-SAP),8.47911383726211e-05
+P2,london,0,AdaptV shrink->diag,8.47911383726211e-05
+P3,london,0,single:fm:Chronos-2,0.0
+P3,london,0,single:fm:TimesFM-2.5,0.0
+P3,london,0,EW,0.0
+P3,london,0,Qin-static,0.0
+P3,london,0,MLPoly-hh,0.0
+P3,london,0,MLPoly-slot,0.0
+P3,london,0,BOA-hh,0.0
+P3,london,0,BOA-slot,0.0
+P3,london,0,SAP@V3,4.908072919538547e-05
+P3,london,0,Slot-SAP@V3,3.828567774352829e-05
+P3,london,0,shrink->diag@V3,3.828567774352829e-05
+P3,london,0,two-way global@V3,4.908072919538547e-05
+P3,london,0,SAP@V7,9.78797904378777e-05
+P3,london,0,Slot-SAP@V7,5.870575494772844e-05
+P3,london,0,shrink->diag@V7,5.870575494772844e-05
+P3,london,0,two-way global@V7,9.78797904378777e-05
+P3,london,0,SAP@V14,0.00012306164948876214
+P3,london,0,Slot-SAP@V14,4.5164871076742804e-05
+P3,london,0,shrink->diag@V14,4.5164871076742804e-05
+P3,london,0,two-way global@V14,0.00012306164948876214
+P3,london,0,SAP@V28,0.0001066498971702985
+P3,london,0,Slot-SAP@V28,8.92937056601043e-05
+P3,london,0,shrink->diag@V28,8.92937056601043e-05
+P3,london,0,two-way global@V28,0.0001066498971702985
+P3,london,0,AdaptV,9.334528640887494e-05
+P3,london,0,AdaptV-unreg (Slot-SAP),8.688625094359584e-05
+P3,london,0,AdaptV shrink->diag,8.688625094359584e-05
+P6,london,0,single:lin:Global,0.0
+P6,london,0,single:lin:Local,0.0
+P6,london,0,single:lgbm:Global,0.0
+P6,london,0,single:lgbm:K4,0.0
+P6,london,0,single:lgbm:Local,0.0
+P6,london,0,single:fm:Chronos-2,0.0
+P6,london,0,single:fm:TimesFM-2.5,0.0
+P6,london,0,EW,0.0
+P6,london,0,Qin-static,0.0
+P6,london,0,MLPoly-hh,0.0
+P6,london,0,MLPoly-slot,0.0
+P6,london,0,BOA-hh,0.0
+P6,london,0,BOA-slot,0.0
+P6,london,0,SAP@V3,7.924256063274717e-05
+P6,london,0,Slot-SAP@V3,9.630995002418812e-05
+P6,london,0,shrink->diag@V3,9.630995002418812e-05
+P6,london,0,two-way global@V3,0.00011543600732104817
+P6,london,0,SAP@V7,9.475483653794674e-05
+P6,london,0,Slot-SAP@V7,9.015986464710701e-05
+P6,london,0,shrink->diag@V7,9.015986464710701e-05
+P6,london,0,two-way global@V7,9.724991457040884e-05
+P6,london,0,SAP@V14,0.00019029366540726958
+P6,london,0,Slot-SAP@V14,8.220446712138453e-05
+P6,london,0,shrink->diag@V14,8.220446712138453e-05
+P6,london,0,two-way global@V14,0.00012091366740522791
+P6,london,0,SAP@V28,0.0002559173389948756
+P6,london,0,Slot-SAP@V28,0.0001117620582945624
+P6,london,0,shrink->diag@V28,0.0001117620582945624
+P6,london,0,two-way global@V28,8.442382379501596e-05
+P6,london,0,AdaptV,0.00011142417404431174
+P6,london,0,AdaptV-unreg (Slot-SAP),7.928583927246295e-05
+P6,london,0,AdaptV shrink->diag,7.928583927246295e-05
+P7,london,0,single:lin:Global,0.0
+P7,london,0,single:lin:Local,0.0
+P7,london,0,single:lgbm:Global,0.0
+P7,london,0,single:lgbm:K4,0.0
+P7,london,0,single:lgbm:Local,0.0
+P7,london,0,single:nhits:Global#s0,0.0
+P7,london,0,single:nhits:L-ft#s0,0.0
+P7,london,0,single:fm:Chronos-2,0.0
+P7,london,0,single:fm:TimesFM-2.5,0.0
+P7,london,0,EW,0.0
+P7,london,0,Qin-static,0.0
+P7,london,0,MLPoly-hh,0.0
+P7,london,0,MLPoly-slot,0.0
+P7,london,0,BOA-hh,0.0
+P7,london,0,BOA-slot,0.0
+P7,london,0,SAP@V3,7.13317012158114e-05
+P7,london,0,Slot-SAP@V3,9.56446691774345e-05
+P7,london,0,shrink->diag@V3,9.56446691774345e-05
+P7,london,0,two-way global@V3,7.559527724757972e-05
+P7,london,0,SAP@V7,0.00010370118487876098
+P7,london,0,Slot-SAP@V7,0.0001068951940171918
+P7,london,0,shrink->diag@V7,0.0001068951940171918
+P7,london,0,two-way global@V7,0.00011067829929885495
+P7,london,0,SAP@V14,0.0001772379277110468
+P7,london,0,Slot-SAP@V14,8.507042667923045e-05
+P7,london,0,shrink->diag@V14,8.507042667923045e-05
+P7,london,0,two-way global@V14,0.00010481386433126937
+P7,london,0,SAP@V28,0.0002302370742403338
+P7,london,0,Slot-SAP@V28,9.740522424836465e-05
+P7,london,0,shrink->diag@V28,9.740522424836465e-05
+P7,london,0,two-way global@V28,0.00013525833897206277
+P7,london,0,AdaptV,8.056886346468325e-05
+P7,london,0,AdaptV-unreg (Slot-SAP),6.964605339623446e-05
+P7,london,0,AdaptV shrink->diag,6.964605339623446e-05
+P0,london,1,single:lin:Global,0.0
+P0,london,1,single:lin:Local,0.0
+P0,london,1,single:lgbm:Global,0.0
+P0,london,1,single:lgbm:K4,0.0
+P0,london,1,single:lgbm:Local,0.0
+P0,london,1,EW,0.0
+P0,london,1,Qin-static,0.0
+P0,london,1,MLPoly-hh,0.0
+P0,london,1,MLPoly-slot,0.0
+P0,london,1,BOA-hh,0.0
+P0,london,1,BOA-slot,0.0
+P0,london,1,SAP@V3,0.00019695056519372458
+P0,london,1,Slot-SAP@V3,0.00010422651482251443
+P0,london,1,shrink->diag@V3,0.00011012747969123255
+P0,london,1,two-way global@V3,0.000134188266959418
+P0,london,1,SAP@V7,0.00020903904896495015
+P0,london,1,Slot-SAP@V7,0.00011752627206909597
+P0,london,1,shrink->diag@V7,0.00011228798351976805
+P0,london,1,two-way global@V7,0.00013381472359372102
+P0,london,1,SAP@V14,0.00021034206646133394
+P0,london,1,Slot-SAP@V14,0.00013266327839491277
+P0,london,1,shrink->diag@V14,0.00012582684253328036
+P0,london,1,two-way global@V14,0.0001369073038932836
+P0,london,1,SAP@V28,0.0002130315768951288
+P0,london,1,Slot-SAP@V28,0.00013754404533341405
+P0,london,1,shrink->diag@V28,0.00011481924042638547
+P0,london,1,two-way global@V28,0.00014220208597664276
+P0,london,1,AdaptV,0.00014240256984462366
+P0,london,1,AdaptV-unreg (Slot-SAP),0.00012480484232330635
+P0,london,1,AdaptV shrink->diag,0.00011826297090815096
+P2,london,1,single:lin:Global,0.0
+P2,london,1,single:lin:Local,0.0
+P2,london,1,single:lgbm:Global,0.0
+P2,london,1,single:lgbm:K4,0.0
+P2,london,1,single:lgbm:Local,0.0
+P2,london,1,single:nhits:Global#s0,0.0
+P2,london,1,single:nhits:L-ft#s0,0.0
+P2,london,1,EW,0.0
+P2,london,1,Qin-static,0.0
+P2,london,1,MLPoly-hh,0.0
+P2,london,1,MLPoly-slot,0.0
+P2,london,1,BOA-hh,0.0
+P2,london,1,BOA-slot,0.0
+P2,london,1,SAP@V3,0.00020056369900104876
+P2,london,1,Slot-SAP@V3,0.0001221141144371375
+P2,london,1,shrink->diag@V3,8.827689664869565e-05
+P2,london,1,two-way global@V3,0.00011215261032040938
+P2,london,1,SAP@V7,0.00021577679238832842
+P2,london,1,Slot-SAP@V7,0.0001313553019465131
+P2,london,1,shrink->diag@V7,9.269585662777874e-05
+P2,london,1,two-way global@V7,0.00011585049628576995
+P2,london,1,SAP@V14,0.00020823186958177523
+P2,london,1,Slot-SAP@V14,0.00013904464589503297
+P2,london,1,shrink->diag@V14,0.00010910735092407285
+P2,london,1,two-way global@V14,0.0001232847423343768
+P2,london,1,SAP@V28,0.00020454128294370867
+P2,london,1,Slot-SAP@V28,0.0001433426233914673
+P2,london,1,shrink->diag@V28,0.0001002066679973551
+P2,london,1,two-way global@V28,0.00012043897841857493
+P2,london,1,AdaptV,0.0001204395979937095
+P2,london,1,AdaptV-unreg (Slot-SAP),0.00013381041282611462
+P2,london,1,AdaptV shrink->diag,0.0001024125692352177
+P3,london,1,single:fm:Chronos-2,0.0
+P3,london,1,single:fm:TimesFM-2.5,0.0
+P3,london,1,EW,0.0
+P3,london,1,Qin-static,0.0
+P3,london,1,MLPoly-hh,0.0
+P3,london,1,MLPoly-slot,0.0
+P3,london,1,BOA-hh,0.0
+P3,london,1,BOA-slot,0.0
+P3,london,1,SAP@V3,0.00010847191726994888
+P3,london,1,Slot-SAP@V3,6.605161279805329e-05
+P3,london,1,shrink->diag@V3,0.00017861551917368448
+P3,london,1,two-way global@V3,0.00010847191726994888
+P3,london,1,SAP@V7,0.00012418764376056246
+P3,london,1,Slot-SAP@V7,7.1002767574265e-05
+P3,london,1,shrink->diag@V7,7.1002767574265e-05
+P3,london,1,two-way global@V7,0.00012418764376056246
+P3,london,1,SAP@V14,0.00013001286415699367
+P3,london,1,Slot-SAP@V14,7.716043986738805e-05
+P3,london,1,shrink->diag@V14,7.716043986738805e-05
+P3,london,1,two-way global@V14,0.00013537222578743037
+P3,london,1,SAP@V28,0.0001228956617281184
+P3,london,1,Slot-SAP@V28,8.022810711473965e-05
+P3,london,1,shrink->diag@V28,8.022810711473965e-05
+P3,london,1,two-way global@V28,8.503168961246741e-05
+P3,london,1,AdaptV,9.566942625767706e-05
+P3,london,1,AdaptV-unreg (Slot-SAP),7.091531803483381e-05
+P3,london,1,AdaptV shrink->diag,8.867225288811229e-05
+P6,london,1,single:lin:Global,0.0
+P6,london,1,single:lin:Local,0.0
+P6,london,1,single:lgbm:Global,0.0
+P6,london,1,single:lgbm:K4,0.0
+P6,london,1,single:lgbm:Local,0.0
+P6,london,1,single:fm:Chronos-2,0.0
+P6,london,1,single:fm:TimesFM-2.5,0.0
+P6,london,1,EW,0.0
+P6,london,1,Qin-static,0.0
+P6,london,1,MLPoly-hh,0.0
+P6,london,1,MLPoly-slot,0.0
+P6,london,1,BOA-hh,0.0
+P6,london,1,BOA-slot,0.0
+P6,london,1,SAP@V3,0.00020145387653056342
+P6,london,1,Slot-SAP@V3,0.00011684054033881243
+P6,london,1,shrink->diag@V3,9.788111138881658e-05
+P6,london,1,two-way global@V3,0.00015160959313691055
+P6,london,1,SAP@V7,0.0002210628855936074
+P6,london,1,Slot-SAP@V7,0.0001299140259893396
+P6,london,1,shrink->diag@V7,0.00010401125717738661
+P6,london,1,two-way global@V7,0.0001499077272480721
+P6,london,1,SAP@V14,0.00021396571332102886
+P6,london,1,Slot-SAP@V14,0.00014270373289018638
+P6,london,1,shrink->diag@V14,0.00010598783596629376
+P6,london,1,two-way global@V14,0.00015105438115804734
+P6,london,1,SAP@V28,0.0002114270000765956
+P6,london,1,Slot-SAP@V28,0.00014598058949891985
+P6,london,1,shrink->diag@V28,0.00011460656574206911
+P6,london,1,two-way global@V28,0.00015545629967430742
+P6,london,1,AdaptV,0.00015577448097740422
+P6,london,1,AdaptV-unreg (Slot-SAP),0.00013677816004160602
+P6,london,1,AdaptV shrink->diag,0.00011134647170793178
+P7,london,1,single:lin:Global,0.0
+P7,london,1,single:lin:Local,0.0
+P7,london,1,single:lgbm:Global,0.0
+P7,london,1,single:lgbm:K4,0.0
+P7,london,1,single:lgbm:Local,0.0
+P7,london,1,single:nhits:Global#s0,0.0
+P7,london,1,single:nhits:L-ft#s0,0.0
+P7,london,1,single:fm:Chronos-2,0.0
+P7,london,1,single:fm:TimesFM-2.5,0.0
+P7,london,1,EW,0.0
+P7,london,1,Qin-static,0.0
+P7,london,1,MLPoly-hh,0.0
+P7,london,1,MLPoly-slot,0.0
+P7,london,1,BOA-hh,0.0
+P7,london,1,BOA-slot,0.0
+P7,london,1,SAP@V3,0.00020320926267173553
+P7,london,1,Slot-SAP@V3,0.00012625523617901537
+P7,london,1,shrink->diag@V3,8.563439505209087e-05
+P7,london,1,two-way global@V3,0.00014982222684993196
+P7,london,1,SAP@V7,0.0002228120606197029
+P7,london,1,Slot-SAP@V7,0.00013437785324816212
+P7,london,1,shrink->diag@V7,8.744843968856279e-05
+P7,london,1,two-way global@V7,0.00014543582837874908
+P7,london,1,SAP@V14,0.00021162221090730154
+P7,london,1,Slot-SAP@V14,0.00014461724766093865
+P7,london,1,shrink->diag@V14,9.981163982736452e-05
+P7,london,1,two-way global@V14,0.00014774798341076837
+P7,london,1,SAP@V28,0.00021040441473880377
+P7,london,1,Slot-SAP@V28,0.00014552369603385978
+P7,london,1,shrink->diag@V28,9.430280976228009e-05
+P7,london,1,two-way global@V28,0.00014983381480714814
+P7,london,1,AdaptV,0.0001496436951557049
+P7,london,1,AdaptV-unreg (Slot-SAP),0.00014161716203541
+P7,london,1,AdaptV shrink->diag,9.628039699304965e-05
+P0,london,3,single:lin:Global,0.0
+P0,london,3,single:lin:Local,0.0
+P0,london,3,single:lgbm:Global,0.0
+P0,london,3,single:lgbm:K4,0.0
+P0,london,3,single:lgbm:Local,0.0
+P0,london,3,EW,0.0
+P0,london,3,Qin-static,0.0
+P0,london,3,MLPoly-hh,0.0
+P0,london,3,MLPoly-slot,0.0
+P0,london,3,BOA-hh,0.0
+P0,london,3,BOA-slot,0.0
+P0,london,3,SAP@V3,0.00019995413538176948
+P0,london,3,Slot-SAP@V3,0.00010811926440702877
+P0,london,3,shrink->diag@V3,0.00011711538077431603
+P0,london,3,two-way global@V3,0.00013247330093587955
+P0,london,3,SAP@V7,0.0002141670158086457
+P0,london,3,Slot-SAP@V7,0.00012421573462066438
+P0,london,3,shrink->diag@V7,0.00011753411310443239
+P0,london,3,two-way global@V7,0.00014218789065569652
+P0,london,3,SAP@V14,0.00021647663952202882
+P0,london,3,Slot-SAP@V14,0.00013482070494996316
+P0,london,3,shrink->diag@V14,0.00012264847520280334
+P0,london,3,two-way global@V14,0.00013520386397381542
+P0,london,3,SAP@V28,0.00021439137462394436
+P0,london,3,Slot-SAP@V28,0.00014230654108341232
+P0,london,3,shrink->diag@V28,0.00011585296925942924
+P0,london,3,two-way global@V28,0.00013804731978464283
+P0,london,3,AdaptV,0.00013999456890554054
+P0,london,3,AdaptV-unreg (Slot-SAP),0.0001299463855335874
+P0,london,3,AdaptV shrink->diag,0.00011931030816972518
+P2,london,3,single:lin:Global,0.0
+P2,london,3,single:lin:Local,0.0
+P2,london,3,single:lgbm:Global,0.0
+P2,london,3,single:lgbm:K4,0.0
+P2,london,3,single:lgbm:Local,0.0
+P2,london,3,single:nhits:Global#s0,0.0
+P2,london,3,single:nhits:L-ft#s0,0.0
+P2,london,3,EW,0.0
+P2,london,3,Qin-static,0.0
+P2,london,3,MLPoly-hh,0.0
+P2,london,3,MLPoly-slot,0.0
+P2,london,3,BOA-hh,0.0
+P2,london,3,BOA-slot,0.0
+P2,london,3,SAP@V3,0.00020982039054646623
+P2,london,3,Slot-SAP@V3,0.00012607689051225086
+P2,london,3,shrink->diag@V3,0.00010285462417709341
+P2,london,3,two-way global@V3,0.000135001954647593
+P2,london,3,SAP@V7,0.00021384253223408951
+P2,london,3,Slot-SAP@V7,0.00013561274804585525
+P2,london,3,shrink->diag@V7,0.00010338734689874025
+P2,london,3,two-way global@V7,0.00012902694256315022
+P2,london,3,SAP@V14,0.00020942727406105227
+P2,london,3,Slot-SAP@V14,0.00014191385163067204
+P2,london,3,shrink->diag@V14,0.00010411833728008226
+P2,london,3,two-way global@V14,0.00012578818280077023
+P2,london,3,SAP@V28,0.00020853299022964705
+P2,london,3,Slot-SAP@V28,0.00014253262386519118
+P2,london,3,shrink->diag@V28,0.00011326835680482305
+P2,london,3,two-way global@V28,0.0001267104368820093
+P2,london,3,AdaptV,0.0001297094155072976
+P2,london,3,AdaptV-unreg (Slot-SAP),0.0001376670916242534
+P2,london,3,AdaptV shrink->diag,0.00011000426303278476
+P3,london,3,single:fm:Chronos-2,0.0
+P3,london,3,single:fm:TimesFM-2.5,0.0
+P3,london,3,EW,0.0
+P3,london,3,Qin-static,0.0
+P3,london,3,MLPoly-hh,0.0
+P3,london,3,MLPoly-slot,0.0
+P3,london,3,BOA-hh,0.0
+P3,london,3,BOA-slot,0.0
+P3,london,3,SAP@V3,9.883333829033514e-05
+P3,london,3,Slot-SAP@V3,5.946445126772706e-05
+P3,london,3,shrink->diag@V3,0.00017770615674240423
+P3,london,3,two-way global@V3,9.883333829033514e-05
+P3,london,3,SAP@V7,0.00010175121830684254
+P3,london,3,Slot-SAP@V7,6.694422195490541e-05
+P3,london,3,shrink->diag@V7,6.694422195490541e-05
+P3,london,3,two-way global@V7,0.00010175121830684254
+P3,london,3,SAP@V14,0.00010754234255870579
+P3,london,3,Slot-SAP@V14,7.135736539041103e-05
+P3,london,3,shrink->diag@V14,7.135736539041103e-05
+P3,london,3,two-way global@V14,8.03816422011351e-05
+P3,london,3,SAP@V28,0.00011851242722298783
+P3,london,3,Slot-SAP@V28,7.465704911352384e-05
+P3,london,3,shrink->diag@V28,7.465704911352384e-05
+P3,london,3,two-way global@V28,8.208109457903593e-05
+P3,london,3,AdaptV,8.16569062536216e-05
+P3,london,3,AdaptV-unreg (Slot-SAP),6.51958896449937e-05
+P3,london,3,AdaptV shrink->diag,8.413121110488157e-05
+P6,london,3,single:lin:Global,0.0
+P6,london,3,single:lin:Local,0.0
+P6,london,3,single:lgbm:Global,0.0
+P6,london,3,single:lgbm:K4,0.0
+P6,london,3,single:lgbm:Local,0.0
+P6,london,3,single:fm:Chronos-2,0.0
+P6,london,3,single:fm:TimesFM-2.5,0.0
+P6,london,3,EW,0.0
+P6,london,3,Qin-static,0.0
+P6,london,3,MLPoly-hh,0.0
+P6,london,3,MLPoly-slot,0.0
+P6,london,3,BOA-hh,0.0
+P6,london,3,BOA-slot,0.0
+P6,london,3,SAP@V3,0.0002055909090794025
+P6,london,3,Slot-SAP@V3,0.00011923784865327309
+P6,london,3,shrink->diag@V3,0.00010135751181477113
+P6,london,3,two-way global@V3,0.00015132360036157954
+P6,london,3,SAP@V7,0.00021026638630655792
+P6,london,3,Slot-SAP@V7,0.00013186976262274377
+P6,london,3,shrink->diag@V7,0.00010298713995614037
+P6,london,3,two-way global@V7,0.0001521226415037683
+P6,london,3,SAP@V14,0.00021345679304138373
+P6,london,3,Slot-SAP@V14,0.00013960804875780253
+P6,london,3,shrink->diag@V14,0.00011988623605725867
+P6,london,3,two-way global@V14,0.00015171392355458176
+P6,london,3,SAP@V28,0.0002209575618771025
+P6,london,3,Slot-SAP@V28,0.00014398471466415942
+P6,london,3,shrink->diag@V28,0.00011277846937964611
+P6,london,3,two-way global@V28,0.00015187431658279126
+P6,london,3,AdaptV,0.00015192011310017028
+P6,london,3,AdaptV-unreg (Slot-SAP),0.0001342128642247032
+P6,london,3,AdaptV shrink->diag,0.00011564151584982664
+P7,london,3,single:lin:Global,0.0
+P7,london,3,single:lin:Local,0.0
+P7,london,3,single:lgbm:Global,0.0
+P7,london,3,single:lgbm:K4,0.0
+P7,london,3,single:lgbm:Local,0.0
+P7,london,3,single:nhits:Global#s0,0.0
+P7,london,3,single:nhits:L-ft#s0,0.0
+P7,london,3,single:fm:Chronos-2,0.0
+P7,london,3,single:fm:TimesFM-2.5,0.0
+P7,london,3,EW,0.0
+P7,london,3,Qin-static,0.0
+P7,london,3,MLPoly-hh,0.0
+P7,london,3,MLPoly-slot,0.0
+P7,london,3,BOA-hh,0.0
+P7,london,3,BOA-slot,0.0
+P7,london,3,SAP@V3,0.00020850927042691443
+P7,london,3,Slot-SAP@V3,0.00012515730039450534
+P7,london,3,shrink->diag@V3,9.463254268271349e-05
+P7,london,3,two-way global@V3,0.00014628361211619135
+P7,london,3,SAP@V7,0.00020908291544017817
+P7,london,3,Slot-SAP@V7,0.0001366253907318034
+P7,london,3,shrink->diag@V7,9.785923277994216e-05
+P7,london,3,two-way global@V7,0.00014765479555194647
+P7,london,3,SAP@V14,0.000210232146942125
+P7,london,3,Slot-SAP@V14,0.00014113103431104415
+P7,london,3,shrink->diag@V14,9.920348488885699e-05
+P7,london,3,two-way global@V14,0.00015080497945702513
+P7,london,3,SAP@V28,0.0002164760943755973
+P7,london,3,Slot-SAP@V28,0.00014296870427909063
+P7,london,3,shrink->diag@V28,0.00010799544211190617
+P7,london,3,two-way global@V28,0.00015305040895442954
+P7,london,3,AdaptV,0.00015210705373299008
+P7,london,3,AdaptV-unreg (Slot-SAP),0.00013808378186072942
+P7,london,3,AdaptV shrink->diag,0.00010671535590604175
+P0,london,4,single:lin:Global,0.0
+P0,london,4,single:lin:Local,0.0
+P0,london,4,single:lgbm:Global,0.0
+P0,london,4,single:lgbm:K4,0.0
+P0,london,4,single:lgbm:Local,0.0
+P0,london,4,EW,0.0
+P0,london,4,Qin-static,0.0
+P0,london,4,MLPoly-hh,0.0
+P0,london,4,MLPoly-slot,0.0
+P0,london,4,BOA-hh,0.0
+P0,london,4,BOA-slot,0.0
+P0,london,4,SAP@V3,0.0001873107283022243
+P0,london,4,Slot-SAP@V3,0.00010166880295898423
+P0,london,4,shrink->diag@V3,0.00010452907590185101
+P0,london,4,two-way global@V3,0.0001349649982426166
+P0,london,4,SAP@V7,0.00020244564702262465
+P0,london,4,Slot-SAP@V7,0.00011431256814284382
+P0,london,4,shrink->diag@V7,0.00011530084447234661
+P0,london,4,two-way global@V7,0.00013723809959467217
+P0,london,4,SAP@V14,0.00020988952612055453
+P0,london,4,Slot-SAP@V14,0.00012851768452742956
+P0,london,4,shrink->diag@V14,0.00012022034727560683
+P0,london,4,two-way global@V14,0.00013884159166262873
+P0,london,4,SAP@V28,0.00021439257456851472
+P0,london,4,Slot-SAP@V28,0.00013681923347233705
+P0,london,4,shrink->diag@V28,0.00011639046461303113
+P0,london,4,two-way global@V28,0.00013601502021419197
+P0,london,4,AdaptV,0.00013735791373985373
+P0,london,4,AdaptV-unreg (Slot-SAP),0.00012116855548169976
+P0,london,4,AdaptV shrink->diag,0.00011545608800858398
+P2,london,4,single:lin:Global,0.0
+P2,london,4,single:lin:Local,0.0
+P2,london,4,single:lgbm:Global,0.0
+P2,london,4,single:lgbm:K4,0.0
+P2,london,4,single:lgbm:Local,0.0
+P2,london,4,single:nhits:Global#s0,0.0
+P2,london,4,single:nhits:L-ft#s0,0.0
+P2,london,4,EW,0.0
+P2,london,4,Qin-static,0.0
+P2,london,4,MLPoly-hh,0.0
+P2,london,4,MLPoly-slot,0.0
+P2,london,4,BOA-hh,0.0
+P2,london,4,BOA-slot,0.0
+P2,london,4,SAP@V3,0.00020249847271256805
+P2,london,4,Slot-SAP@V3,0.0001166072031162577
+P2,london,4,shrink->diag@V3,9.526285391997786e-05
+P2,london,4,two-way global@V3,0.00014105895547145275
+P2,london,4,SAP@V7,0.00021040078022236964
+P2,london,4,Slot-SAP@V7,0.0001293176225551577
+P2,london,4,shrink->diag@V7,0.00010210025622355668
+P2,london,4,two-way global@V7,0.00013284708786656077
+P2,london,4,SAP@V14,0.00021177076170633436
+P2,london,4,Slot-SAP@V14,0.00013706624947170429
+P2,london,4,shrink->diag@V14,0.00010513994778165039
+P2,london,4,two-way global@V14,0.0001338870821532433
+P2,london,4,SAP@V28,0.00020810911126737918
+P2,london,4,Slot-SAP@V28,0.00014196398352434673
+P2,london,4,shrink->diag@V28,0.00011371524450651899
+P2,london,4,two-way global@V28,0.00012785017617788352
+P2,london,4,AdaptV,0.00013428881271145544
+P2,london,4,AdaptV-unreg (Slot-SAP),0.00013247282924523223
+P2,london,4,AdaptV shrink->diag,0.00011134949889177972
+P3,london,4,single:fm:Chronos-2,0.0
+P3,london,4,single:fm:TimesFM-2.5,0.0
+P3,london,4,EW,0.0
+P3,london,4,Qin-static,0.0
+P3,london,4,MLPoly-hh,0.0
+P3,london,4,MLPoly-slot,0.0
+P3,london,4,BOA-hh,0.0
+P3,london,4,BOA-slot,0.0
+P3,london,4,SAP@V3,9.317155777529755e-05
+P3,london,4,Slot-SAP@V3,5.515730114095017e-05
+P3,london,4,shrink->diag@V3,5.515730114095017e-05
+P3,london,4,two-way global@V3,9.317155777529755e-05
+P3,london,4,SAP@V7,9.208214677906619e-05
+P3,london,4,Slot-SAP@V7,6.223199405853131e-05
+P3,london,4,shrink->diag@V7,6.223199405853131e-05
+P3,london,4,two-way global@V7,9.208214677906619e-05
+P3,london,4,SAP@V14,9.131210631747487e-05
+P3,london,4,Slot-SAP@V14,6.564845944487505e-05
+P3,london,4,shrink->diag@V14,6.564845944487505e-05
+P3,london,4,two-way global@V14,7.048716553943401e-05
+P3,london,4,SAP@V28,9.330659815295885e-05
+P3,london,4,Slot-SAP@V28,6.72082821619767e-05
+P3,london,4,shrink->diag@V28,6.72082821619767e-05
+P3,london,4,two-way global@V28,9.316192346444104e-05
+P3,london,4,AdaptV,8.040062500710044e-05
+P3,london,4,AdaptV-unreg (Slot-SAP),5.9941153502393394e-05
+P3,london,4,AdaptV shrink->diag,5.9941153502393394e-05
+P6,london,4,single:lin:Global,0.0
+P6,london,4,single:lin:Local,0.0
+P6,london,4,single:lgbm:Global,0.0
+P6,london,4,single:lgbm:K4,0.0
+P6,london,4,single:lgbm:Local,0.0
+P6,london,4,single:fm:Chronos-2,0.0
+P6,london,4,single:fm:TimesFM-2.5,0.0
+P6,london,4,EW,0.0
+P6,london,4,Qin-static,0.0
+P6,london,4,MLPoly-hh,0.0
+P6,london,4,MLPoly-slot,0.0
+P6,london,4,BOA-hh,0.0
+P6,london,4,BOA-slot,0.0
+P6,london,4,SAP@V3,0.00019923657834611938
+P6,london,4,Slot-SAP@V3,0.00011343229837061663
+P6,london,4,shrink->diag@V3,9.509678797927547e-05
+P6,london,4,two-way global@V3,0.00014778718946553682
+P6,london,4,SAP@V7,0.00020910246404002615
+P6,london,4,Slot-SAP@V7,0.0001270283015498134
+P6,london,4,shrink->diag@V7,0.00010377800453160771
+P6,london,4,two-way global@V7,0.00014694213036392184
+P6,london,4,SAP@V14,0.00021036383920818158
+P6,london,4,Slot-SAP@V14,0.00013655919409594254
+P6,london,4,shrink->diag@V14,0.00010336658638617441
+P6,london,4,two-way global@V14,0.00014816965853971332
+P6,london,4,SAP@V28,0.00021220129926863713
+P6,london,4,Slot-SAP@V28,0.00014329181148339004
+P6,london,4,shrink->diag@V28,0.00011340133000489279
+P6,london,4,two-way global@V28,0.00015238157056026672
+P6,london,4,AdaptV,0.0001526322954253558
+P6,london,4,AdaptV-unreg (Slot-SAP),0.00013355617281107882
+P6,london,4,AdaptV shrink->diag,0.00010782210166461344
+P7,london,4,single:lin:Global,0.0
+P7,london,4,single:lin:Local,0.0
+P7,london,4,single:lgbm:Global,0.0
+P7,london,4,single:lgbm:K4,0.0
+P7,london,4,single:lgbm:Local,0.0
+P7,london,4,single:nhits:Global#s0,0.0
+P7,london,4,single:nhits:L-ft#s0,0.0
+P7,london,4,single:fm:Chronos-2,0.0
+P7,london,4,single:fm:TimesFM-2.5,0.0
+P7,london,4,EW,0.0
+P7,london,4,Qin-static,0.0
+P7,london,4,MLPoly-hh,0.0
+P7,london,4,MLPoly-slot,0.0
+P7,london,4,BOA-hh,0.0
+P7,london,4,BOA-slot,0.0
+P7,london,4,SAP@V3,0.00020173751437943695
+P7,london,4,Slot-SAP@V3,0.00011971730984796125
+P7,london,4,shrink->diag@V3,8.386258414951931e-05
+P7,london,4,two-way global@V3,0.00014405507796964295
+P7,london,4,SAP@V7,0.0002092886243404911
+P7,london,4,Slot-SAP@V7,0.0001310480117577748
+P7,london,4,shrink->diag@V7,9.698427784916881e-05
+P7,london,4,two-way global@V7,0.00014345437094039363
+P7,london,4,SAP@V14,0.0002092254336227907
+P7,london,4,Slot-SAP@V14,0.00013737540927606895
+P7,london,4,shrink->diag@V14,0.00011504388774459328
+P7,london,4,two-way global@V14,0.00014843126455247067
+P7,london,4,SAP@V28,0.0002088301970182248
+P7,london,4,Slot-SAP@V28,0.00014179579815136998
+P7,london,4,shrink->diag@V28,0.0001085983668284854
+P7,london,4,two-way global@V28,0.00015124923619776786
+P7,london,4,AdaptV,0.00014830231627545846
+P7,london,4,AdaptV-unreg (Slot-SAP),0.00013369765607898566
+P7,london,4,AdaptV shrink->diag,0.00010574157851273066
+P0,london,5,single:lin:Global,0.0
+P0,london,5,single:lin:Local,0.0
+P0,london,5,single:lgbm:Global,0.0
+P0,london,5,single:lgbm:K4,0.0
+P0,london,5,single:lgbm:Local,0.0
+P0,london,5,EW,0.0
+P0,london,5,Qin-static,0.0
+P0,london,5,MLPoly-hh,0.0
+P0,london,5,MLPoly-slot,0.0
+P0,london,5,BOA-hh,0.0
+P0,london,5,BOA-slot,0.0
+P0,london,5,SAP@V3,0.0002154980498143422
+P0,london,5,Slot-SAP@V3,0.00013099768907466226
+P0,london,5,shrink->diag@V3,0.0001622562800811056
+P0,london,5,two-way global@V3,0.00014890085583475586
+P0,london,5,SAP@V7,0.00020812347246697665
+P0,london,5,Slot-SAP@V7,0.00012152813258685775
+P0,london,5,shrink->diag@V7,0.00012495512940736877
+P0,london,5,two-way global@V7,0.00015771155750058717
+P0,london,5,SAP@V14,0.00019417499952877572
+P0,london,5,Slot-SAP@V14,0.000131632967075101
+P0,london,5,shrink->diag@V14,0.0001343994751746011
+P0,london,5,two-way global@V14,0.00015169003698190192
+P0,london,5,SAP@V28,0.00023033995602194152
+P0,london,5,Slot-SAP@V28,0.00014900934697285596
+P0,london,5,shrink->diag@V28,0.0001291382370708712
+P0,london,5,two-way global@V28,0.0001241246410458463
+P0,london,5,AdaptV,0.00014363687614258583
+P0,london,5,AdaptV-unreg (Slot-SAP),0.00012474537226705163
+P0,london,5,AdaptV shrink->diag,0.0001328914567694802
+P2,london,5,single:lin:Global,0.0
+P2,london,5,single:lin:Local,0.0
+P2,london,5,single:lgbm:Global,0.0
+P2,london,5,single:lgbm:K4,0.0
+P2,london,5,single:lgbm:Local,0.0
+P2,london,5,single:nhits:Global#s0,0.0
+P2,london,5,single:nhits:L-ft#s0,0.0
+P2,london,5,EW,0.0
+P2,london,5,Qin-static,0.0
+P2,london,5,MLPoly-hh,0.0
+P2,london,5,MLPoly-slot,0.0
+P2,london,5,BOA-hh,0.0
+P2,london,5,BOA-slot,0.0
+P2,london,5,SAP@V3,0.00022989618544365798
+P2,london,5,Slot-SAP@V3,0.0001511747371660899
+P2,london,5,shrink->diag@V3,0.00010026782039001869
+P2,london,5,two-way global@V3,0.00012703347023594648
+P2,london,5,SAP@V7,0.00018099813970774548
+P2,london,5,Slot-SAP@V7,0.00011716973076499527
+P2,london,5,shrink->diag@V7,0.00010629607708683141
+P2,london,5,two-way global@V7,0.0001346232561319177
+P2,london,5,SAP@V14,0.00018854527915065353
+P2,london,5,Slot-SAP@V14,0.00011929640571263672
+P2,london,5,shrink->diag@V14,0.00010971560119239883
+P2,london,5,two-way global@V14,0.00013676704232360237
+P2,london,5,SAP@V28,0.00017958866916444616
+P2,london,5,Slot-SAP@V28,0.00011904433208275635
+P2,london,5,shrink->diag@V28,0.00012823284544643548
+P2,london,5,two-way global@V28,0.0001406898573558439
+P2,london,5,AdaptV,0.00012906979872402813
+P2,london,5,AdaptV-unreg (Slot-SAP),0.00011206569758123036
+P2,london,5,AdaptV shrink->diag,0.00010263184250697192
+P3,london,5,single:fm:Chronos-2,0.0
+P3,london,5,single:fm:TimesFM-2.5,0.0
+P3,london,5,EW,0.0
+P3,london,5,Qin-static,0.0
+P3,london,5,MLPoly-hh,0.0
+P3,london,5,MLPoly-slot,0.0
+P3,london,5,BOA-hh,0.0
+P3,london,5,BOA-slot,0.0
+P3,london,5,SAP@V3,8.04499578808717e-05
+P3,london,5,Slot-SAP@V3,4.986344191021752e-05
+P3,london,5,shrink->diag@V3,4.986344191021752e-05
+P3,london,5,two-way global@V3,8.04499578808717e-05
+P3,london,5,SAP@V7,9.926106187656565e-05
+P3,london,5,Slot-SAP@V7,5.4294148239382336e-05
+P3,london,5,shrink->diag@V7,5.4294148239382336e-05
+P3,london,5,two-way global@V7,0.00010894524286377196
+P3,london,5,SAP@V14,8.581923155090764e-05
+P3,london,5,Slot-SAP@V14,5.765626576861005e-05
+P3,london,5,shrink->diag@V14,5.765626576861005e-05
+P3,london,5,two-way global@V14,0.0001126143207603092
+P3,london,5,SAP@V28,8.393185830301181e-05
+P3,london,5,Slot-SAP@V28,5.568427645549325e-05
+P3,london,5,shrink->diag@V28,5.568427645549325e-05
+P3,london,5,two-way global@V28,9.620956741279699e-05
+P3,london,5,AdaptV,9.538186647317358e-05
+P3,london,5,AdaptV-unreg (Slot-SAP),5.129290394681091e-05
+P3,london,5,AdaptV shrink->diag,5.129290394681091e-05
+P6,london,5,single:lin:Global,0.0
+P6,london,5,single:lin:Local,0.0
+P6,london,5,single:lgbm:Global,0.0
+P6,london,5,single:lgbm:K4,0.0
+P6,london,5,single:lgbm:Local,0.0
+P6,london,5,single:fm:Chronos-2,0.0
+P6,london,5,single:fm:TimesFM-2.5,0.0
+P6,london,5,EW,0.0
+P6,london,5,Qin-static,0.0
+P6,london,5,MLPoly-hh,0.0
+P6,london,5,MLPoly-slot,0.0
+P6,london,5,BOA-hh,0.0
+P6,london,5,BOA-slot,0.0
+P6,london,5,SAP@V3,0.0001602173330229214
+P6,london,5,Slot-SAP@V3,0.00010118696214518642
+P6,london,5,shrink->diag@V3,0.00012645296637506817
+P6,london,5,two-way global@V3,0.00017571598661662418
+P6,london,5,SAP@V7,0.00023248787905286666
+P6,london,5,Slot-SAP@V7,0.00014662223387282324
+P6,london,5,shrink->diag@V7,0.00013624857849285009
+P6,london,5,two-way global@V7,0.00013835190372774963
+P6,london,5,SAP@V14,0.00020718800020569068
+P6,london,5,Slot-SAP@V14,0.00013862333017430678
+P6,london,5,shrink->diag@V14,0.00013051083924851134
+P6,london,5,two-way global@V14,0.0001514873874587919
+P6,london,5,SAP@V28,0.00022476686785079968
+P6,london,5,Slot-SAP@V28,0.00014249477478451897
+P6,london,5,shrink->diag@V28,0.00011413699351929162
+P6,london,5,two-way global@V28,0.0001293295475634329
+P6,london,5,AdaptV,0.00015432643264541194
+P6,london,5,AdaptV-unreg (Slot-SAP),0.00014205643442626658
+P6,london,5,AdaptV shrink->diag,0.0001296073758368944
+P7,london,5,single:lin:Global,0.0
+P7,london,5,single:lin:Local,0.0
+P7,london,5,single:lgbm:Global,0.0
+P7,london,5,single:lgbm:K4,0.0
+P7,london,5,single:lgbm:Local,0.0
+P7,london,5,single:nhits:Global#s0,0.0
+P7,london,5,single:nhits:L-ft#s0,0.0
+P7,london,5,single:fm:Chronos-2,0.0
+P7,london,5,single:fm:TimesFM-2.5,0.0
+P7,london,5,EW,0.0
+P7,london,5,Qin-static,0.0
+P7,london,5,MLPoly-hh,0.0
+P7,london,5,MLPoly-slot,0.0
+P7,london,5,BOA-hh,0.0
+P7,london,5,BOA-slot,0.0
+P7,london,5,SAP@V3,0.0001650460721086357
+P7,london,5,Slot-SAP@V3,0.00010833965928160344
+P7,london,5,shrink->diag@V3,0.00011884498133482677
+P7,london,5,two-way global@V3,0.00015088510595474548
+P7,london,5,SAP@V7,0.0001733060974117868
+P7,london,5,Slot-SAP@V7,0.00012084002818222014
+P7,london,5,shrink->diag@V7,0.00010622440920607235
+P7,london,5,two-way global@V7,0.0001710653048098874
+P7,london,5,SAP@V14,0.00017571144060717837
+P7,london,5,Slot-SAP@V14,0.00011944123668373194
+P7,london,5,shrink->diag@V14,0.00013300093402730128
+P7,london,5,two-way global@V14,0.00015514145994780234
+P7,london,5,SAP@V28,0.0001864004123266283
+P7,london,5,Slot-SAP@V28,0.00011719529127354645
+P7,london,5,shrink->diag@V28,0.00010473948874599807
+P7,london,5,two-way global@V28,0.0001365463682663887
+P7,london,5,AdaptV,0.00015428795115585806
+P7,london,5,AdaptV-unreg (Slot-SAP),0.00011583533571441908
+P7,london,5,AdaptV shrink->diag,0.00012424071957127422
+P0,london,7,single:lin:Global,0.0
+P0,london,7,single:lin:Local,0.0
+P0,london,7,single:lgbm:Global,0.0
+P0,london,7,single:lgbm:K4,0.0
+P0,london,7,single:lgbm:Local,0.0
+P0,london,7,EW,0.0
+P0,london,7,Qin-static,0.0
+P0,london,7,MLPoly-hh,0.0
+P0,london,7,MLPoly-slot,0.0
+P0,london,7,BOA-hh,0.0
+P0,london,7,BOA-slot,0.0
+P0,london,7,SAP@V3,0.00016963526225302993
+P0,london,7,Slot-SAP@V3,9.415132351338294e-05
+P0,london,7,shrink->diag@V3,0.00012219846622413445
+P0,london,7,two-way global@V3,0.00012767658131749036
+P0,london,7,SAP@V7,0.0001843785153363246
+P0,london,7,Slot-SAP@V7,0.00010546321287871915
+P0,london,7,shrink->diag@V7,0.00012086091923254206
+P0,london,7,two-way global@V7,0.00012814246987806127
+P0,london,7,SAP@V14,0.0001916709931769461
+P0,london,7,Slot-SAP@V14,0.00011319466847525147
+P0,london,7,shrink->diag@V14,0.0001144757065963072
+P0,london,7,two-way global@V14,0.00012603887977409144
+P0,london,7,SAP@V28,0.00018928335667484048
+P0,london,7,Slot-SAP@V28,0.00011888406097577058
+P0,london,7,shrink->diag@V28,0.00010977467059841783
+P0,london,7,two-way global@V28,0.00012448506112780946
+P0,london,7,AdaptV,0.00012477087425809106
+P0,london,7,AdaptV-unreg (Slot-SAP),0.00011083919504584852
+P0,london,7,AdaptV shrink->diag,0.00011415888905632253
+P2,london,7,single:lin:Global,0.0
+P2,london,7,single:lin:Local,0.0
+P2,london,7,single:lgbm:Global,0.0
+P2,london,7,single:lgbm:K4,0.0
+P2,london,7,single:lgbm:Local,0.0
+P2,london,7,single:nhits:Global#s0,0.0
+P2,london,7,single:nhits:L-ft#s0,0.0
+P2,london,7,EW,0.0
+P2,london,7,Qin-static,0.0
+P2,london,7,MLPoly-hh,0.0
+P2,london,7,MLPoly-slot,0.0
+P2,london,7,BOA-hh,0.0
+P2,london,7,BOA-slot,0.0
+P2,london,7,SAP@V3,0.00018716863251906144
+P2,london,7,Slot-SAP@V3,0.0001083376967151102
+P2,london,7,shrink->diag@V3,0.00011781351681003268
+P2,london,7,two-way global@V3,0.00013450699059668032
+P2,london,7,SAP@V7,0.00019234162113133184
+P2,london,7,Slot-SAP@V7,0.00011879817467739258
+P2,london,7,shrink->diag@V7,0.00011937410773841422
+P2,london,7,two-way global@V7,0.00012998583562226298
+P2,london,7,SAP@V14,0.00019471194444876616
+P2,london,7,Slot-SAP@V14,0.00012129066888591471
+P2,london,7,shrink->diag@V14,0.00011072506680271567
+P2,london,7,two-way global@V14,0.0001255584621674204
+P2,london,7,SAP@V28,0.00018799544713146577
+P2,london,7,Slot-SAP@V28,0.00012718110551764413
+P2,london,7,shrink->diag@V28,0.00010864511991976098
+P2,london,7,two-way global@V28,0.00012332790407764443
+P2,london,7,AdaptV,0.00012642786910933252
+P2,london,7,AdaptV-unreg (Slot-SAP),0.0001211391960258328
+P2,london,7,AdaptV shrink->diag,0.00011366063816568606
+P3,london,7,single:fm:Chronos-2,0.0
+P3,london,7,single:fm:TimesFM-2.5,0.0
+P3,london,7,EW,0.0
+P3,london,7,Qin-static,0.0
+P3,london,7,MLPoly-hh,0.0
+P3,london,7,MLPoly-slot,0.0
+P3,london,7,BOA-hh,0.0
+P3,london,7,BOA-slot,0.0
+P3,london,7,SAP@V3,0.00010369864292336316
+P3,london,7,Slot-SAP@V3,5.7798011243212e-05
+P3,london,7,shrink->diag@V3,5.7798011243212e-05
+P3,london,7,two-way global@V3,0.00010369864292336316
+P3,london,7,SAP@V7,0.00011349975290434138
+P3,london,7,Slot-SAP@V7,6.885919968182676e-05
+P3,london,7,shrink->diag@V7,6.885919968182676e-05
+P3,london,7,two-way global@V7,0.00011349975290434138
+P3,london,7,SAP@V14,0.00011020077124123572
+P3,london,7,Slot-SAP@V14,7.078066932054839e-05
+P3,london,7,shrink->diag@V14,7.078066932054839e-05
+P3,london,7,two-way global@V14,8.135743961282105e-05
+P3,london,7,SAP@V28,0.00011505349954574982
+P3,london,7,Slot-SAP@V28,6.852496805382136e-05
+P3,london,7,shrink->diag@V28,6.852496805382136e-05
+P3,london,7,two-way global@V28,7.619295067212544e-05
+P3,london,7,AdaptV,8.330778581958882e-05
+P3,london,7,AdaptV-unreg (Slot-SAP),6.225530203857496e-05
+P3,london,7,AdaptV shrink->diag,6.225530203857496e-05
+P6,london,7,single:lin:Global,0.0
+P6,london,7,single:lin:Local,0.0
+P6,london,7,single:lgbm:Global,0.0
+P6,london,7,single:lgbm:K4,0.0
+P6,london,7,single:lgbm:Local,0.0
+P6,london,7,single:fm:Chronos-2,0.0
+P6,london,7,single:fm:TimesFM-2.5,0.0
+P6,london,7,EW,0.0
+P6,london,7,Qin-static,0.0
+P6,london,7,MLPoly-hh,0.0
+P6,london,7,MLPoly-slot,0.0
+P6,london,7,BOA-hh,0.0
+P6,london,7,BOA-slot,0.0
+P6,london,7,SAP@V3,0.00019180955468610036
+P6,london,7,Slot-SAP@V3,0.00010998757537054283
+P6,london,7,shrink->diag@V3,0.00011082801173120934
+P6,london,7,two-way global@V3,0.00014745143535314613
+P6,london,7,SAP@V7,0.00020025484586514065
+P6,london,7,Slot-SAP@V7,0.00012235592497179416
+P6,london,7,shrink->diag@V7,0.00011293237479694033
+P6,london,7,two-way global@V7,0.00014378981206767644
+P6,london,7,SAP@V14,0.00020399661604354042
+P6,london,7,Slot-SAP@V14,0.00012787812249089533
+P6,london,7,shrink->diag@V14,0.00011844536242900164
+P6,london,7,two-way global@V14,0.00014595441927227633
+P6,london,7,SAP@V28,0.0002107853872658137
+P6,london,7,Slot-SAP@V28,0.00013372997435782082
+P6,london,7,shrink->diag@V28,0.00011178773664683624
+P6,london,7,two-way global@V28,0.00014694769746344754
+P6,london,7,AdaptV,0.00014545188757185456
+P6,london,7,AdaptV-unreg (Slot-SAP),0.00012414031192096726
+P6,london,7,AdaptV shrink->diag,0.00011474442661118782
+P7,london,7,single:lin:Global,0.0
+P7,london,7,single:lin:Local,0.0
+P7,london,7,single:lgbm:Global,0.0
+P7,london,7,single:lgbm:K4,0.0
+P7,london,7,single:lgbm:Local,0.0
+P7,london,7,single:nhits:Global#s0,0.0
+P7,london,7,single:nhits:L-ft#s0,0.0
+P7,london,7,single:fm:Chronos-2,0.0
+P7,london,7,single:fm:TimesFM-2.5,0.0
+P7,london,7,EW,0.0
+P7,london,7,Qin-static,0.0
+P7,london,7,MLPoly-hh,0.0
+P7,london,7,MLPoly-slot,0.0
+P7,london,7,BOA-hh,0.0
+P7,london,7,BOA-slot,0.0
+P7,london,7,SAP@V3,0.00019523493371207998
+P7,london,7,Slot-SAP@V3,0.00011512119881363256
+P7,london,7,shrink->diag@V3,0.00010859767660434172
+P7,london,7,two-way global@V3,0.00014284679767325405
+P7,london,7,SAP@V7,0.00020310960057377028
+P7,london,7,Slot-SAP@V7,0.00012506273957054627
+P7,london,7,shrink->diag@V7,0.00010730849250145845
+P7,london,7,two-way global@V7,0.00014422414148747636
+P7,london,7,SAP@V14,0.00020275018503796663
+P7,london,7,Slot-SAP@V14,0.0001304000941784573
+P7,london,7,shrink->diag@V14,0.00011578569428079788
+P7,london,7,two-way global@V14,0.00014227940634417612
+P7,london,7,SAP@V28,0.00021117151365027128
+P7,london,7,Slot-SAP@V28,0.00013368730990090543
+P7,london,7,shrink->diag@V28,0.00010831878328655499
+P7,london,7,two-way global@V28,0.00014362297722017074
+P7,london,7,AdaptV,0.00014599152067017187
+P7,london,7,AdaptV-unreg (Slot-SAP),0.0001263264675641805
+P7,london,7,AdaptV shrink->diag,0.00011200476290392312

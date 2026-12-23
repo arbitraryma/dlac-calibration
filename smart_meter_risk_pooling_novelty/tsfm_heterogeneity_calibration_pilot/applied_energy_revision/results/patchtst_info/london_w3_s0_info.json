@@ -1,0 +1,24 @@
+{
+ "dataset": "london",
+ "window": 3,
+ "seed": 0,
+ "N_eval": 200,
+ "stages": {
+  "G": [
+   {
+    "stage": "G",
+    "dataset": "london",
+    "window": 3,
+    "seed": 0,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "n_eval": 200,
+    "steps": 1000,
+    "n_train": 3959,
+    "seconds": 287.9,
+    "val_mse": 0.6935659646987915,
+    "test_mse": 0.7619510293006897
+   }
+  ]
+ }
+}

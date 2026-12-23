@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Component ablations: localisation state, function class, partial pooling and feedback latency.}
+\label{tab:components}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+Contrast & Met & IS harm & RMSCE harm & IS ratio & IS range & $\Delta$RMSCE (pp) & $\Delta$SCE$_{\max}$ (pp) \\
+\midrule
+\multicolumn{8}{l}{\emph{Localisation state and function class (90\%)}} \\
+\quad full state vs level only (M12 vs A1+B), conf. & 17/18 & 0 & 1 & 0.959 & 0.891--0.993 & -0.22 & -1.65 \\
+\quad full state vs level only, SSEN & 8/10 & 0 & 2 & 0.976 & 0.968--0.991 & -0.09 & -0.08 \\
+\quad kernel vs linear CC (M12 vs CC+B), conf. & 17/18 & 0 & 2 & 0.955 & 0.883--0.999 & -0.16 & -0.56 \\
+\quad kernel vs linear CC, SSEN & 8/10 & 0 & 2 & 0.978 & 0.969--0.992 & -0.06 & -0.09 \\
+\multicolumn{8}{l}{\emph{Adaptive partial pooling (M14 vs M12)}} \\
+\quad 90\%, conf. Interface I & 0/18 & 7 & 0 & 1.000 & 0.992--1.030 & -0.15 & +0.27 \\
+\quad 90\%, N-HiTS held-out & 0/6 & 2 & 0 & 1.000 & 0.996--1.014 & -0.22 & +0.29 \\
+\quad 90\%, SSEN (all 12) & 0/12 & 7 & 2 & 1.001 & 0.995--1.011 & -0.11 & +0.36 \\
+\quad 80\%, conf. Interface I & 0/18 & 0 & 0 & 0.998 & 0.990--1.000 & -0.24 & +0.23 \\
+\quad 80\%, N-HiTS held-out & 0/6 & 0 & 0 & 0.999 & 0.996--1.001 & -0.27 & +0.22 \\
+\quad 80\%, SSEN (all 12) & 2/12 & 10 & 0 & 1.002 & 0.995--1.006 & -0.28 & +0.38 \\
+\quad 60\%, conf. Interface I & 5/10 & 0 & 0 & 0.998 & 0.991--1.001 & -0.56 & +0.01 \\
+\multicolumn{8}{l}{\emph{Feedback latency (confirmatory, 90\%; lag 2 = one extra day of delay)}} \\
+\quad M12-lag2 vs M12-lag1 & 0/8 & 7 & 1 & 1.001 & 1.000--1.003 & +0.04 & -0.03 \\
+\quad M03-lag2 vs M03-lag1 & 0/8 & 8 & 0 & 1.002 & 1.000--1.003 & +0.06 & +0.06 \\
+\quad M12-lag2 vs M03-lag2 & 6/8 & 0 & 2 & 0.952 & 0.871--1.000 & -0.26 & -4.22 \\
+\quad M12-lag2sel vs M03-lag2sel & 6/8 & 0 & 2 & 0.952 & 0.873--1.000 & -0.31 & -4.18 \\
+\quad M04-lag2 vs M04-lag1 & 0/2 & 2 & 0 & 1.034 & 1.001--1.067 & +0.11 & -0.03 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize A backbone-group is one backbone in one dataset (London and Ausgrid: six test windows each; SSEN: five). ``Met'' counts groups meeting the preregistered rule: RMSCE reduction $\ge 0.5$ pp, SCE$_{\max}$ reduction $\ge 1$ pp or IS ratio $\le 0.99$, with the paired moving-block bootstrap CI ($L=7$, $B=2000$) excluding the null after Holm adjustment and with the guardrails (IS upper limit $<1.01$; coverage within $\pm1$ pp). ``Harm'' counts groups whose basic 95\% CI lies entirely on the unfavourable side. IS ratio: median over groups of the ratio of mean interval scores; $\Delta$: first minus second method, median over groups. ``lag2sel'': learning rate re-selected under lag 2 on tuning days. The SSEN pooling row covers all 12 backbones (Interfaces I and II), as in external rule E5.\end{minipage}
+\end{table}

@@ -1,0 +1,12 @@
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w0
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w1
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w3
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w4
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w5
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w7
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w0
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w1
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w3
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w4
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w5
+FLV_MODE=B FLV_N=all python full_london_validation/scripts/flv_run.py fv_decision_point --cell london_w7

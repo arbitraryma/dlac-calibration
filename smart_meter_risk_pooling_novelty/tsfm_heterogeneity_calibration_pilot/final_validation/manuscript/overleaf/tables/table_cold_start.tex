@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Cold start: tests meeting the preregistered rule over the first $h$ test days (harm counts in parentheses), pooled over datasets, levels and own-history lengths $D$.}
+\label{tab:cold}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcccc}
+\toprule
+ & & \multicolumn{2}{c}{$h=7$} & \multicolumn{2}{c}{$h=28$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Backbone & Contrast & seen & unseen & seen & unseen \\
+\midrule
+C2N & Dual-layer (M12) vs M03 & 0/12 (6) & 0/2 (0) & 0/12 (12) & 0/2 (0) \\
+C2N & Dual-layer (M12) vs M01 & 0/12 (0) & 0/2 (0) & 0/12 (0) & 0/2 (0) \\
+C2N & Layer A + pooling + Layer B (M14) vs M12 & 0/12 (0) & 0/2 (0) & 0/12 (0) & 0/2 (0) \\
+C2N & Layer A + pooling + Layer B (M14) vs M03 & 0/12 (0) & 0/2 (0) & 0/12 (0) & 0/2 (0) \\
+C2N & Global conformal + Layer B vs M01 & 0/12 (0) & 0/2 (0) & 12/12 (0) & 0/2 (0) \\
+C2N & Individual conformal vs M01 & 0/8 (0) & -- & 0/8 (0) & -- \\
+AV-P6 & Dual-layer (M12) vs M03 & 9/12 (0) & 2/2 (0) & 0/12 (0) & 2/2 (0) \\
+AV-P6 & Dual-layer (M12) vs M01 & 12/12 (0) & 2/2 (0) & 12/12 (0) & 2/2 (0) \\
+AV-P6 & Layer A + pooling + Layer B (M14) vs M12 & 2/12 (0) & 0/2 (0) & 0/12 (0) & 0/2 (0) \\
+AV-P6 & Layer A + pooling + Layer B (M14) vs M03 & 10/12 (0) & 2/2 (0) & 4/12 (0) & 2/2 (0) \\
+AV-P6 & Global conformal + Layer B vs M01 & 6/12 (0) & 0/2 (0) & 11/12 (0) & 0/2 (0) \\
+AV-P6 & Individual conformal vs M01 & 0/8 (0) & -- & 0/8 (0) & -- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Seen: households with $D\in\{0,1,3,7,14,28\}$ days of own history before the test period. Unseen ($D$ = none): households absent during calibration (their own scores are absent, so Layer B starts at zero and the arms reduce to their population-level components).\end{minipage}
+\end{table}

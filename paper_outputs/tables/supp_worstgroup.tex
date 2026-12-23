@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Worst-group coverage error (pp) at 90\% over partitions that Layer~1 does not use: the eight time-of-day
+slots and weekday versus weekend. Entry: median over Interface-I backbones of $\max_g|\text{coverage}_g-90|$, with the
+maximum over backbones in parentheses. Test days, pooled over unit-windows. Exploratory analysis added after the
+pre-specified analysis; temperature deciles are not available in the stored outputs.}
+\label{tab:s-worstgroup}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llcccc}
+\toprule
+Data & Partition & Global-CP & Global-CP + L1 & Global-CP + L2 & DLAC \\
+\midrule
+London & 8 slots & 0.32 (0.50) & 0.81 (0.88) & 0.45 (0.57) & 0.37 (0.52) \\
+London & weekday/weekend & 1.60 (1.88) & 1.12 (1.19) & 2.15 (2.55) & 1.29 (1.85) \\
+Full London & 8 slots & 0.06 (0.23) & 0.57 (0.69) & 0.25 (0.35) & 0.27 (0.42) \\
+Full London & weekday/weekend & 1.69 (2.15) & 0.82 (1.03) & 2.11 (2.44) & 1.12 (1.80) \\
+Ausgrid & 8 slots & 0.36 (0.50) & 0.72 (0.93) & 0.51 (0.76) & 0.48 (0.64) \\
+Ausgrid & weekday/weekend & 2.20 (2.91) & 0.94 (1.29) & 2.49 (3.00) & 1.08 (1.65) \\
+SSEN & 8 slots & 0.43 (0.69) & 0.35 (0.90) & 0.34 (0.53) & 0.31 (0.52) \\
+SSEN & weekday/weekend & 0.95 (1.61) & 0.42 (0.71) & 1.12 (1.86) & 0.40 (1.03) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

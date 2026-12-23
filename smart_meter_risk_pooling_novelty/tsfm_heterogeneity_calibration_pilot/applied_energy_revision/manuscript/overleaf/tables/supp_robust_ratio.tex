@@ -1,0 +1,44 @@
+\begin{table}[!htbp]
+\centering
+\caption{Pooled and robust IS ratio of DLAC to Global-CP + L2 at 90\%. Pooled: ratio of interval scores summed over
+all unit-windows (Table~4 of the main text), with 95\% interval. Median: median over unit-windows of the unit-window
+ratio. Win: share of unit-windows with a lower interval score under DLAC (\%). Exploratory analysis added after the
+pre-specified analysis (review).}
+\label{tab:s-robustratio}
+\small
+\begin{tabular}{llccc}
+\toprule
+Data & Backbone & Pooled & Median & Win \\
+\midrule
+London & Global Ridge & 0.942 [0.936, 0.946] & 0.942 & 95 \\
+ & Global LightGBM & 0.955 [0.950, 0.958] & 0.955 & 92 \\
+ & Local LightGBM & 0.954 [0.950, 0.958] & 0.959 & 83 \\
+ & N-HiTS & 0.960 [0.958, 0.961] & 0.965 & 91 \\
+ & PatchTST & 0.958 [0.956, 0.960] & 0.967 & 89 \\
+ & Chronos-2 & 0.892 [0.890, 0.896] & 0.909 & 98 \\
+ & TimesFM-2.5 & 0.927 [0.924, 0.929] & 0.941 & 94 \\
+\addlinespace
+Ausgrid & Global Ridge & 0.926 [0.920, 0.938] & 0.923 & 90 \\
+ & Global LightGBM & 0.916 [0.909, 0.922] & 0.923 & 95 \\
+ & Local LightGBM & 0.938 [0.929, 0.943] & 0.931 & 88 \\
+ & N-HiTS & 0.930 [0.923, 0.939] & 0.938 & 94 \\
+ & PatchTST & 0.928 [0.918, 0.938] & 0.940 & 93 \\
+ & Chronos-2 & 0.873 [0.861, 0.889] & 0.882 & 98 \\
+ & TimesFM-2.5 & 0.908 [0.898, 0.921] & 0.920 & 95 \\
+\addlinespace
+SSEN & Global Ridge & 0.961 [0.959, 0.961] & 0.964 & 95 \\
+ & Global LightGBM & 0.962 [0.960, 0.963] & 0.965 & 97 \\
+ & Local LightGBM & 0.949 [0.946, 0.950] & 0.956 & 98 \\
+ & N-HiTS & 0.977 [0.976, 0.977] & 0.979 & 95 \\
+ & PatchTST & 0.980 [0.979, 0.980] & 0.981 & 94 \\
+ & Chronos-2 & 0.958 [0.957, 0.959] & 0.963 & 96 \\
+ & TimesFM-2.5 & 0.969 [0.968, 0.970] & 0.973 & 94 \\
+\addlinespace
+Full London & Global Ridge & 0.950 [0.946, 0.955] & 0.941 & 96 \\
+ & Global LightGBM & 0.967 [0.965, 0.970] & 0.955 & 94 \\
+ & Local LightGBM & 1.167 [1.115, 1.240] & 0.947 & 87 \\
+ & Chronos-2 & 0.892 [0.891, 0.894] & 0.908 & 98 \\
+ & TimesFM-2.5 & 0.929 [0.927, 0.931] & 0.935 & 97 \\
+\bottomrule
+\end{tabular}
+\end{table}

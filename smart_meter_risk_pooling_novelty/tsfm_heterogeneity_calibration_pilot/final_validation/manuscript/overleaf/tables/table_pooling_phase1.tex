@@ -1,0 +1,40 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Phase-one (confirmatory) comparison of pooling and shrinkage variants at 90\% (median over dataset $\times$ backbone groups).}
+\label{tab:pooling1}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccc}
+\toprule
+Method & Coverage (\%) & RMSCE (pp) & SCE$_{\max}$ (pp) & IS \\
+\midrule
+Empirical-Bayes quantile (EBq) & 90.80 & 2.21 & 1.92 & 3.44 \\
+Empirical-Bayes quantile + Layer B (EBq+B) & 90.08 & 1.46 & 1.32 & 3.44 \\
+Global conformal (M01) & 89.94 & 2.27 & 4.59 & 3.48 \\
+Global conformal + Layer B (M01+B) & 89.84 & 1.59 & 4.73 & 3.47 \\
+Individual conformal (M02) & 89.22 & 2.03 & 3.96 & 3.97 \\
+Individual conformal + Layer B (M02+B) & 89.47 & 1.48 & 3.62 & 4.00 \\
+Layer A (M09) & 90.36 & 2.84 & 1.44 & 3.37 \\
+Layer A + Layer B (M09+B) & 89.98 & 1.49 & 0.84 & 3.36 \\
+Adaptive pooling ($\kappa$) (M10) & 90.55 & 1.86 & 3.15 & 3.60 \\
+Adaptive pooling ($\kappa$) + Layer B (M10+B) & 90.17 & 1.52 & 3.63 & 3.60 \\
+Layer A + adaptive pooling (M11) & 91.61 & 2.79 & 2.69 & 3.40 \\
+Layer A + adaptive pooling + Layer B (M11+B) & 90.25 & 1.29 & 1.24 & 3.38 \\
+Heterogeneity-aware shrinkage (M15) & 91.77 & 2.56 & 2.63 & 3.54 \\
+Heterogeneity-aware shrinkage + Layer B (M15+B) & 90.22 & 1.33 & 1.34 & 3.54 \\
+HA shrinkage, individual (M15i) & 91.81 & 2.63 & 2.63 & 3.61 \\
+HA shrinkage, individual + Layer B (M15i+B) & 90.21 & 1.32 & 1.26 & 3.61 \\
+HA shrinkage, unlocalised (M15u) & 89.53 & 1.86 & 4.81 & 3.62 \\
+HA shrinkage, unlocalised + Layer B (M15u+B) & 89.66 & 1.58 & 4.70 & 3.63 \\
+Fixed pooling $\rho=0.25$ (PPfix0.25) & 91.14 & 1.84 & 3.15 & 3.87 \\
+Fixed pooling $\rho=0.5$ (PPfix0.5) & 91.29 & 2.04 & 3.54 & 3.64 \\
+Fixed pooling $\rho=0.75$ (PPfix0.75) & 90.89 & 2.02 & 3.35 & 3.49 \\
+Validated pooling (PPval) & 90.38 & 2.06 & 3.69 & 3.47 \\
+Validated pooling + Layer B (PPval+B) & 90.06 & 1.51 & 4.17 & 3.46 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Unchanged from the original confirmatory analysis. M09 + Layer B is M12; M11 + Layer B is M14.\end{minipage}
+\end{table}

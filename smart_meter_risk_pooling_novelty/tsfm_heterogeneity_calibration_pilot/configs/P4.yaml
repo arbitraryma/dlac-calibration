@@ -1,0 +1,41 @@
+V_grid:
+- 3
+- 7
+- 14
+- 28
+family_chunk: 12
+families_subset:
+- ew
+- sap
+- slot_sap
+- shr_diag
+- tw|global|cur
+save_weights: true
+vfree_opts:
+  fgc_static: false
+  ewa: false
+  online: true
+  orig_weights: true
+cache_dir: results/cache_pools/P4
+out_dir: results/eval_pools/P4
+datasets:
+  london:
+    windows:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+  ausgrid:
+    windows:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7

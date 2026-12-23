@@ -1,0 +1,48 @@
+\begin{table}[!t]
+\centering
+\caption{Absolute calibration at 90\% nominal coverage: Global-CP and DLAC (test days, pooled over windows). Cov:
+coverage (\%); RMSCE: individual calibration error (pp); SCE: state calibration error SCE$_{\max}$ (pp); IS:
+interval score (standardised units). Last column: IS of DLAC relative to Global-CP + L2 with paired day-block bootstrap
+95\% interval. 80\% results: Supplementary Table~\Sx{tab:s-main80}.}
+\label{tab:main}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{4}{c}{Global-CP} & \multicolumn{4}{c}{DLAC} & DLAC / Global-CP + L2 \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-10}
+Backbone & Cov & RMSCE & SCE & IS & Cov & RMSCE & SCE & IS & IS ratio [95\% CI] \\
+\midrule
+\multicolumn{10}{l}{\textit{London}} \\
+Global Ridge & 90.2 & 2.17 & 7.8 & 3.736 & 90.1 & 1.16 & 1.5 & 3.506 & 0.942 [0.936, 0.946] \\
+Global LightGBM & 90.2 & 2.26 & 6.1 & 3.694 & 90.0 & 1.27 & 2.0 & 3.517 & 0.955 [0.950, 0.958] \\
+Local LightGBM & 90.2 & 2.60 & 10.7 & 3.892 & 89.9 & 1.28 & 3.2 & 3.667 & 0.954 [0.950, 0.958] \\
+N-HiTS & 90.4 & 2.89 & 2.9 & 3.607 & 90.0 & 1.36 & 1.0 & 3.426 & 0.960 [0.958, 0.961] \\
+PatchTST & 90.1 & 3.33 & 4.3 & 3.680 & 90.0 & 1.74 & 1.2 & 3.496 & 0.958 [0.956, 0.960] \\
+Chronos-2 & 90.1 & 3.06 & 4.2 & 3.482 & 90.0 & 1.37 & 0.5 & 3.089 & 0.892 [0.890, 0.896] \\
+TimesFM-2.5 & 90.2 & 2.98 & 3.7 & 3.488 & 90.0 & 1.27 & 0.6 & 3.215 & 0.927 [0.924, 0.929] \\
+Chronos-2 (native) & 90.1 & 2.22 & 0.5 & 3.010 & 90.0 & 1.75 & 0.3 & 3.008 & 1.000 [0.999, 1.000] \\
+\addlinespace
+\multicolumn{10}{l}{\textit{Ausgrid}} \\
+Global Ridge & 89.8 & 1.98 & 9.9 & 3.966 & 90.1 & 1.33 & 2.4 & 3.664 & 0.926 [0.920, 0.938] \\
+Global LightGBM & 89.8 & 2.12 & 8.7 & 3.933 & 90.1 & 1.36 & 1.6 & 3.582 & 0.916 [0.909, 0.922] \\
+Local LightGBM & 90.1 & 2.53 & 10.4 & 4.061 & 90.0 & 1.32 & 2.7 & 3.759 & 0.937 [0.930, 0.943] \\
+N-HiTS & 89.8 & 2.78 & 4.4 & 3.869 & 89.9 & 1.34 & 1.0 & 3.572 & 0.931 [0.923, 0.939] \\
+PatchTST & 89.9 & 2.60 & 6.9 & 3.957 & 90.0 & 1.52 & 1.0 & 3.656 & 0.928 [0.918, 0.938] \\
+Chronos-2 & 89.8 & 2.49 & 5.8 & 3.733 & 89.9 & 1.37 & 0.4 & 3.255 & 0.873 [0.861, 0.889] \\
+TimesFM-2.5 & 89.8 & 2.53 & 5.5 & 3.727 & 89.9 & 1.18 & 0.4 & 3.373 & 0.908 [0.898, 0.921] \\
+Chronos-2 (native) & 89.8 & 2.21 & 0.8 & 3.193 & 89.9 & 1.88 & 0.5 & 3.165 & 0.991 [0.986, 0.996] \\
+\addlinespace
+\multicolumn{10}{l}{\textit{SSEN}} \\
+Global Ridge & 90.1 & 2.07 & 5.0 & 2.567 & 90.0 & 1.29 & 1.4 & 2.465 & 0.961 [0.959, 0.961] \\
+Global LightGBM & 90.0 & 1.86 & 4.7 & 2.541 & 89.9 & 1.26 & 1.2 & 2.439 & 0.962 [0.960, 0.962] \\
+Local LightGBM & 90.3 & 2.13 & 5.4 & 2.608 & 90.2 & 1.45 & 1.8 & 2.450 & 0.949 [0.946, 0.950] \\
+N-HiTS & 89.9 & 1.76 & 1.5 & 2.433 & 89.9 & 1.26 & 0.6 & 2.369 & 0.977 [0.975, 0.977] \\
+PatchTST & 90.2 & 1.84 & 1.4 & 2.435 & 90.0 & 1.33 & 0.8 & 2.385 & 0.980 [0.979, 0.980] \\
+Chronos-2 & 90.3 & 1.91 & 1.1 & 2.336 & 90.1 & 1.25 & 0.7 & 2.235 & 0.958 [0.957, 0.959] \\
+TimesFM-2.5 & 90.3 & 1.90 & 1.2 & 2.341 & 90.0 & 1.25 & 0.6 & 2.266 & 0.969 [0.967, 0.970] \\
+Chronos-2 (native) & 89.9 & 1.56 & 0.5 & 2.217 & 89.8 & 1.48 & 0.3 & 2.217 & 1.000 [1.000, 1.000] \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

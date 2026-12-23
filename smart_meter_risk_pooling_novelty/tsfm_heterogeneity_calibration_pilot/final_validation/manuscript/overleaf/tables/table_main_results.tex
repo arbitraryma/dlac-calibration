@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Dual-layer calibration (M12) against global conformal with (M03) and without (M01) Layer B: primary backbone-groups, Interface I.}
+\label{tab:main}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+Contrast & Met & IS harm & RMSCE harm & IS ratio & IS range & $\Delta$RMSCE (pp) & $\Delta$SCE$_{\max}$ (pp) \\
+\midrule
+\multicolumn{8}{l}{\emph{Nominal level 90\%}} \\
+\quad vs M03, confirmatory & 14/14 & 0 & 0 & 0.939 & 0.873--0.967 & -0.32 & -5.60 \\
+\quad vs M03, N-HiTS held-out & 6/6 & 0 & 0 & 0.954 & 0.931--0.967 & -0.31 & -4.49 \\
+\quad vs M03, SSEN external & 8/8 & 0 & 0 & 0.966 & 0.949--0.983 & -0.28 & -1.87 \\
+\quad vs M01, confirmatory & 14/14 & 0 & 0 & 0.932 & 0.872--0.964 & -1.14 & -5.55 \\
+\quad vs M01, N-HiTS held-out & 6/6 & 0 & 0 & 0.948 & 0.923--0.964 & -1.40 & -4.04 \\
+\quad vs M01, SSEN external & 8/8 & 0 & 0 & 0.964 & 0.940--0.982 & -0.66 & -1.59 \\
+\multicolumn{8}{l}{\emph{Nominal level 80\%}} \\
+\quad vs M03, confirmatory & 14/14 & 0 & 3 & 0.949 & 0.894--0.980 & -0.20 & -6.71 \\
+\quad vs M03, N-HiTS held-out & 6/6 & 0 & 1 & 0.970 & 0.958--0.982 & -0.14 & -4.39 \\
+\quad vs M03, SSEN external & 8/8 & 0 & 0 & 0.977 & 0.959--0.989 & -0.21 & -2.79 \\
+\quad vs M01, confirmatory & 14/14 & 0 & 0 & 0.943 & 0.894--0.978 & -1.24 & -6.68 \\
+\quad vs M01, N-HiTS held-out & 6/6 & 0 & 0 & 0.966 & 0.952--0.980 & -1.23 & -4.04 \\
+\quad vs M01, SSEN external & 8/8 & 0 & 0 & 0.977 & 0.949--0.988 & -0.64 & -2.67 \\
+\multicolumn{8}{l}{\emph{Nominal level 60\%}} \\
+\quad vs M03, confirmatory & 10/10 & 0 & 3 & 0.962 & 0.930--0.988 & -0.25 & -5.86 \\
+\quad vs M01, confirmatory & 10/10 & 0 & 0 & 0.957 & 0.929--0.986 & -2.46 & -6.07 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize A backbone-group is one backbone in one dataset (London and Ausgrid: six test windows each; SSEN: five). ``Met'' counts groups meeting the preregistered rule: RMSCE reduction $\ge 0.5$ pp, SCE$_{\max}$ reduction $\ge 1$ pp or IS ratio $\le 0.99$, with the paired moving-block bootstrap CI ($L=7$, $B=2000$) excluding the null after Holm adjustment and with the guardrails (IS upper limit $<1.01$; coverage within $\pm1$ pp). ``Harm'' counts groups whose basic 95\% CI lies entirely on the unfavourable side. IS ratio: median over groups of the ratio of mean interval scores; $\Delta$: first minus second method, median over groups. Confirmatory: 7 primary backbones $\times$ 2 datasets (14 groups). N-HiTS held-out: 3 backbones $\times$ 2 datasets. SSEN: 8 primary backbones. The 60\% level was evaluated only for a subset of backbones in the confirmatory datasets (F01, F03, F07a, F08, AV-P6).\end{minipage}
+\end{table}

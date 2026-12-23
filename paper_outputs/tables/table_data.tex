@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Data sets and their role. Every window has 56 days: burn-in (days 0--7), calibration (8--27, with tuning on
+14--27) and test (28--55). FM overlap: whether the data are in the pretraining corpora of the foundation models.}
+\label{tab:data}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lllll}
+\toprule
+Data set & Units per window & Windows & Role & FM overlap \\
+\midrule
+London (Low Carbon London) & 200 households & 6 (2013) & confirmatory & documented \\
+Ausgrid (Solar Home) & 298--299 households & 6 (2012--13) & confirmatory & unknown \\
+SSEN & 300 LV feeders & 5 (2025--26) & external validation, frozen protocol & none (data postdate models) \\
+Full London & 3,957--3,965 households & 6 (2013) & scalability; includes the 200 & documented \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

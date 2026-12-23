@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{DSO flexibility case (post hoc): expected annual cost per feeder (\pounds) at 90\% nominal coverage, for
+flexibility bought at \pounds424/MWh (SSEN 2025/26 average utilisation plus availability payment) and an assumed
+penalty of \pounds6{,}000/MWh for unmitigated overload. Never alert: penalty on all overload energy. Last two columns:
+DLAC minus Global-CP~+~L2, with paired day-block bootstrap 95\% interval, and relative change (\%). Other penalties,
+prices and the 80\% level: Table~\ref{tab:s-flex}.}
+\label{tab:flex}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+$C$ & Backbone & Never alert & Global-CP & Global-CP + L2 & DLAC & DLAC $-$ (GCP + L2) & \% \\
+\midrule
+\multirow{7}{*}{q95} & Global Ridge & 6,301 & 4,462 & 4,458 & 4,486 & +29 [$-$21, +40] & +0.6 \\
+ & Global LightGBM & 6,301 & 4,381 & 4,369 & 4,400 & +31 [$-$10, +42] & +0.7 \\
+ & Local LightGBM & 6,301 & 4,933 & 4,723 & 4,543 & $-$179 [$-$221, $-$159] & $-$3.8 \\
+ & N-HiTS & 6,301 & 4,248 & 4,232 & 4,197 & $-$35 [$-$65, $-$24] & $-$0.8 \\
+ & PatchTST & 6,301 & 4,340 & 4,343 & 4,287 & $-$56 [$-$85, $-$42] & $-$1.3 \\
+ & Chronos-2 & 6,301 & 4,016 & 4,015 & 3,937 & $-$78 [$-$117, $-$62] & $-$1.9 \\
+ & TimesFM-2.5 & 6,301 & 4,044 & 4,044 & 3,950 & $-$94 [$-$133, $-$78] & $-$2.3 \\
+\midrule
+\multirow{7}{*}{q99} & Global Ridge & 1,840 & 1,254 & 1,259 & 1,286 & +27 [+8, +34] & +2.1 \\
+ & Global LightGBM & 1,840 & 1,227 & 1,229 & 1,263 & +34 [+15, +41] & +2.8 \\
+ & Local LightGBM & 1,840 & 1,521 & 1,430 & 1,340 & $-$90 [$-$109, $-$75] & $-$6.3 \\
+ & N-HiTS & 1,840 & 1,207 & 1,209 & 1,194 & $-$16 [$-$32, $-$7] & $-$1.3 \\
+ & PatchTST & 1,840 & 1,250 & 1,257 & 1,227 & $-$29 [$-$49, $-$18] & $-$2.3 \\
+ & Chronos-2 & 1,840 & 1,134 & 1,137 & 1,112 & $-$25 [$-$41, $-$15] & $-$2.2 \\
+ & TimesFM-2.5 & 1,840 & 1,141 & 1,147 & 1,113 & $-$34 [$-$53, $-$27] & $-$3.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

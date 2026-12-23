@@ -1,0 +1,24 @@
+{
+ "dataset": "ausgrid",
+ "window": 2,
+ "seed": 0,
+ "N_eval": 299,
+ "stages": {
+  "G": [
+   {
+    "stage": "G",
+    "dataset": "ausgrid",
+    "window": 2,
+    "seed": 0,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2080 Ti",
+    "n_eval": 299,
+    "steps": 1100,
+    "n_train": 299,
+    "seconds": 85.3,
+    "val_mse": 1.367064118385315,
+    "test_mse": 1.8627238273620605
+   }
+  ]
+ }
+}

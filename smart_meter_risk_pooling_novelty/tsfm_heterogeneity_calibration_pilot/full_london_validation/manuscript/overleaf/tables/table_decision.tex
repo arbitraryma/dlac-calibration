@@ -1,0 +1,52 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Asymmetric provisioning loss at $\tau=0.95$ (shortage-to-surplus cost ratio 19:1), relative to M12. Primary backbones, Interface I.}
+\label{tab:decision}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llccccc}
+\toprule
+Data & Arm & Backbones & Ratio to M12 & Range & Arm worse & Arm better \\
+\midrule
+London & Point forecast as quantity & 8 & 2.225 & 2.186--2.743 & 8 & 0 \\
+London & Global conformal & 8 & 1.029 & 1.007--1.064 & 7 & 0 \\
+London & Global conformal + Layer B & 8 & 1.025 & 0.994--1.063 & 7 & 1 \\
+London & ACI & 8 & 1.030 & 1.008--1.070 & 8 & 0 \\
+London & AgACI & 8 & 1.027 & 1.001--1.063 & 7 & 0 \\
+London & Conformal PID (P+I) & 8 & 1.026 & 0.997--1.062 & 7 & 0 \\
+London & Conformal PID + scorecaster & 8 & 1.128 & 1.048--1.152 & 8 & 0 \\
+London & CQR & 8 & 1.064 & 1.033--1.165 & 8 & 0 \\
+London & Conditional conformal + Layer B & 8 & 1.017 & 0.994--1.053 & 7 & 1 \\
+London & Layer A only & 8 & 1.004 & 1.000--1.017 & 6 & 0 \\
+London & Layer A + pooling + Layer B (M14) & 8 & 0.997 & 0.992--1.001 & 0 & 5 \\
+\addlinespace[1pt]
+Ausgrid & Point forecast as quantity & 8 & 2.191 & 2.162--2.659 & 8 & 0 \\
+Ausgrid & Global conformal & 8 & 1.038 & 1.023--1.078 & 8 & 0 \\
+Ausgrid & Global conformal + Layer B & 8 & 1.035 & 1.016--1.078 & 8 & 0 \\
+Ausgrid & ACI & 8 & 1.040 & 1.024--1.080 & 8 & 0 \\
+Ausgrid & AgACI & 8 & 1.041 & 1.023--1.087 & 8 & 0 \\
+Ausgrid & Conformal PID (P+I) & 8 & 1.044 & 1.011--1.100 & 8 & 0 \\
+Ausgrid & Conformal PID + scorecaster & 8 & 1.253 & 1.136--1.300 & 8 & 0 \\
+Ausgrid & CQR & 8 & 1.071 & 1.042--1.134 & 8 & 0 \\
+Ausgrid & Conditional conformal + Layer B & 8 & 1.031 & 1.014--1.079 & 8 & 0 \\
+Ausgrid & Layer A only & 8 & 1.003 & 1.000--1.006 & 6 & 0 \\
+Ausgrid & Layer A + pooling + Layer B (M14) & 8 & 1.018 & 1.000--1.039 & 6 & 0 \\
+\addlinespace[1pt]
+SSEN & Point forecast as quantity & 8 & 2.864 & 2.569--3.172 & 8 & 0 \\
+SSEN & Global conformal & 8 & 1.011 & 1.005--1.029 & 8 & 0 \\
+SSEN & Global conformal + Layer B & 8 & 1.008 & 1.004--1.014 & 8 & 0 \\
+SSEN & ACI & 8 & 1.012 & 1.005--1.028 & 8 & 0 \\
+SSEN & AgACI & 8 & 1.010 & 1.005--1.025 & 8 & 0 \\
+SSEN & Conformal PID (P+I) & 8 & 1.014 & 1.008--1.033 & 8 & 0 \\
+SSEN & Conformal PID + scorecaster & 8 & 1.067 & 1.048--1.081 & 8 & 0 \\
+SSEN & CQR & 8 & 1.153 & 1.099--1.203 & 8 & 0 \\
+SSEN & Conditional conformal + Layer B & 8 & 1.010 & 1.006--1.013 & 8 & 0 \\
+SSEN & Layer A only & 8 & 1.003 & 1.001--1.020 & 8 & 0 \\
+SSEN & Layer A + pooling + Layer B (M14) & 8 & 1.001 & 0.995--1.012 & 4 & 2 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Provisioning quantity $a$ = upper bound of the 90\% interval; loss $c_u(y-a)_+ + (a-y)_+$ with $c_u=\tau/(1-\tau)$, equal to the pinball loss at level $\tau$ divided by $1-\tau$. ``Worse/better'': paired block-bootstrap 95\% CI of the loss difference excludes zero. No monetary values are implied.\end{minipage}
+\end{table}

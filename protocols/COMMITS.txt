@@ -1,0 +1,5 @@
+Commits in the project repository (full hash, commit time, subject)
+
+2080e936b8e7e739953821d2aa605afaaa52bb3e  2026-12-09T18:05:36+03:00  TSFM heterogeneity calibration: Stage-0 audit and preregistered design
+8af727919cf104a766d076e64bdfe97c8f400f20  2026-12-10T00:09:03+03:00  final_validation: frozen external validation protocol (SSEN LV feeders, post-cutoff) + code
+4c286c4a5ed2a2f02647d3a4e9dcfd725096657f  2026-12-10T06:42:22+03:00  final_validation: external protocol amendment A1 (data-only, before any forecast); nhits/cold/ext scripts

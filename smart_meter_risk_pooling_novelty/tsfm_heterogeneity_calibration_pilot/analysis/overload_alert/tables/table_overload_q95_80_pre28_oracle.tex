@@ -1,0 +1,42 @@
+% POST-CONFIRMATORY (added after the frozen SSEN protocol)
+\begin{table}[!htbp]
+\centering
+\caption{Overload alerts on SSEN LV feeders (post-confirmatory analysis), 80\% intervals,
+threshold $C$ = 0.95 quantile of the feeder's total load over the 28 pre-test days of each window. Alert
+when the calibrated upper bound (0.90 quantile), converted to total kW
+with the last observed meter count, exceeds $C$. POD, FAR, CSI (\%) and alert rate (\% of half-hours): medians over
+backbones, pooled over windows and test days. $\Delta$cost: median relative change (\%) of the normalised cost-loss
+$A\cdot\text{alerts} + M\cdot\text{misses}$ against Global-CP + L2 at $M{:}A$ = 5:1, 10:1, 20:1; for DLAC, B/W/n
+counts backbones whose paired day-block bootstrap 95\% interval of the cost ratio lies entirely below / above one.}
+\label{tab:overload_q95_80}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccccccccc}
+\toprule
+ & & & & & \multicolumn{2}{c}{5:1} & \multicolumn{2}{c}{10:1} & \multicolumn{2}{c}{20:1} \\
+\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Method & POD & FAR & CSI & Alerts & $\Delta$cost & B/W/n & $\Delta$cost & B/W/n & $\Delta$cost & B/W/n \\
+\midrule
+\multicolumn{11}{l}{\emph{Interface I (7 backbones); events = 80998 of 2012100 half-hours}} \\
+Global-CP & 64.0 & 78.7 & 19.1 & 11.73 & +0.0 &  & -0.0 &  & +0.0 &  \\
+Global-CP + L1 & 65.5 & 78.6 & 19.3 & 12.37 & +0.6 &  & -0.8 &  & -2.1 &  \\
+Global-CP + L2 & 64.1 & 78.6 & 19.0 & 11.69 & ref. &  & ref. &  & ref. &  \\
+DLAC & 65.6 & 78.6 & 19.2 & 12.38 & +0.1 & 3/2/7 & -0.9 & 7/0/7 & -2.2 & 7/0/7 \\
+ACI & 63.8 & 78.7 & 19.1 & 11.70 & -0.0 &  & +0.1 &  & +0.3 &  \\
+AgACI & 63.8 & 78.7 & 19.0 & 11.74 & +0.1 &  & +0.1 &  & +0.3 &  \\
+Conformal PID & 65.8 & 80.0 & 18.3 & 12.73 & +2.9 &  & +0.5 &  & -1.8 &  \\
+PID with scorecaster & 68.6 & 82.5 & 16.2 & 15.74 & +12.1 &  & +5.4 &  & -0.7 &  \\
+CQR & 62.0 & 81.0 & 17.0 & 13.15 & +7.7 &  & +6.8 &  & +6.0 &  \\
+Conditional Conformal & 65.7 & 79.0 & 18.9 & 12.75 & +2.4 &  & +0.2 &  & -2.2 &  \\
+Conditional Conformal + L2 & 65.3 & 79.1 & 18.8 & 12.80 & +2.4 &  & +0.3 &  & -2.2 &  \\
+\addlinespace
+\multicolumn{11}{l}{\emph{Interface II (2 backbones); events = 80998 of 2012100 half-hours}} \\
+Native & 63.9 & 76.0 & 21.1 & 10.76 & -1.8 &  & +0.5 &  & +2.7 &  \\
+Native + L2 & 65.4 & 77.0 & 20.5 & 11.45 & +0.4 &  & +0.9 &  & +1.4 &  \\
+Global-CP & 66.1 & 76.8 & 20.8 & 11.45 & -0.4 &  & -0.2 &  & +0.0 &  \\
+Global-CP + L2 & 66.2 & 76.9 & 20.6 & 11.55 & ref. &  & ref. &  & ref. &  \\
+DLAC & 66.6 & 77.0 & 20.6 & 11.65 & +0.1 & 1/1/2 & -0.2 & 1/0/2 & -0.6 & 1/1/2 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

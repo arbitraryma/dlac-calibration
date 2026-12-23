@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Calibration methods. All methods share the base interval, the scale $\hat\sigma$ (historical, or fitted for localised methods), the window $W$ and the selection rule.}
+\label{tab:methods}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{p{1.1cm}p{3.6cm}p{7.6cm}p{2.3cm}}
+\toprule
+ID & Name & Definition & Role \\
+\midrule
+M00 & Native FM interval & Raw native quantile pair at the matched level (Interface II only) & baseline \\
+M01 & Global conformal & Pooled split conformal on one-sided scaled scores, recency window $W$, leave-one-household-out & baseline \\
+M02 & Individual conformal & Split conformal on the household's own scores only & baseline (supplement) \\
+M03 & Global conformal + Layer B & M01 followed by the per-household online correction & ablation arm \\
+M04 & Native FM + Layer B & M00 followed by the online correction & baseline (II) \\
+M09 & Layer A only & Kernel-localised weighted conformal quantile on the forecast-time state & ablation arm \\
+M12 & Dual-layer calibration & Global base + Layer A + Layer B (proposed; post-confirmatory) & proposed \\
+M14 & Layer A + pooling + Layer B & M12 with adaptive partial pooling of own and global distributions (preregistered) & ablation \\
+ACI & Adaptive conformal inference & Per household and tail, $\gamma$ selected on tuning days$^{\dagger}$ & re-impl. \\
+AgACI & Aggregated ACI & Bernstein online aggregation of 8 ACI experts$^{\dagger}$ & re-impl. \\
+PID & Conformal PID (P+I) & Quantile tracking with an integral term, no scorecaster$^{\dagger}$ & re-impl. \\
+PID-SC & Conformal PID + scorecaster & P+I with the household's trailing score quantile as scorecaster$^{\dagger}$ & approximation \\
+CQR & Conformalised quantile regression & LightGBM quantiles (I) or native quantiles (II) as base, global conformal & re-impl. \\
+CC & Conditional conformal (linear class) & Rolling linear quantile regression of scores on slot, $d$-tercile, $\hat y$ (and $\nu$) & approximation \\
+A1+B & Level-only localisation + Layer B & Layer A with $\hat y$ as the only state, then Layer B & ablation \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize $^{\dagger}$Grids: ACI $\gamma\in\{0.005,0.01,0.05\}$; AgACI experts $\gamma\in\{0.0005,0.001,0.002,0.005,0.01,0.02,0.05,0.1\}$; PID learning rate $\in\{0.01,0.05,0.1,0.5\}\times$ integral gain $\in\{0,0.5,1,2\}\times$score range. ``Re-implementation'': written for this study following the published algorithm, not the authors' code. ``Approximation'': deviates from the published method as stated (PID-SC uses a non-learned scorecaster; CC uses a sub-sampled linear function class without test-point augmentation, so it does not carry the finite-sample guarantee of \citet{gibbs2025conformal}).\end{minipage}
+\end{table}

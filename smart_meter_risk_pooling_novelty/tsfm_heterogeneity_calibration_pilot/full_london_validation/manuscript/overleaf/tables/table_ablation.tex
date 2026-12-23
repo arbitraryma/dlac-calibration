@@ -1,0 +1,40 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Four-arm factorial ablation of the two layers. Confirmatory: 9 Interface-I backbones $\times$ 2 datasets (18 groups); SSEN: 10 Interface-I backbones.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccccc}
+\toprule
+Contrast & Met & IS harm & RMSCE harm & IS ratio & IS range & $\Delta$RMSCE (pp) & $\Delta$SCE$_{\max}$ (pp) \\
+\midrule
+\multicolumn{8}{l}{\emph{Nominal level 90\%, Interface I}} \\
+\quad Layer A alone (M09 vs M01), conf. & 18/18 & 0 & 17 & 0.945 & 0.872--0.971 & +0.40 & -4.28 \\
+\quad Layer A alone (M09 vs M01), SSEN & 10/10 & 0 & 7 & 0.969 & 0.956--0.985 & +0.22 & -0.71 \\
+\quad Layer B alone (M03 vs M01), conf. & 16/18 & 0 & 0 & 0.996 & 0.987--0.999 & -0.79 & +0.03 \\
+\quad Layer B alone (M03 vs M01), SSEN & 1/10 & 0 & 0 & 0.998 & 0.990--0.999 & -0.35 & +0.17 \\
+\quad A given B (M12 vs M03), conf. & 18/18 & 0 & 0 & 0.939 & 0.869--0.969 & -0.32 & -4.82 \\
+\quad A given B (M12 vs M03), SSEN & 10/10 & 0 & 0 & 0.966 & 0.949--0.983 & -0.24 & -0.86 \\
+\quad B given A (M12 vs M09), conf. & 18/18 & 0 & 0 & 0.991 & 0.981--0.995 & -1.65 & -1.03 \\
+\quad B given A (M12 vs M09), SSEN & 9/10 & 0 & 0 & 0.995 & 0.982--0.998 & -0.78 & -0.09 \\
+\quad A + B (M12 vs M01), conf. & 18/18 & 0 & 0 & 0.932 & 0.864--0.966 & -1.18 & -4.80 \\
+\quad A + B (M12 vs M01), SSEN & 10/10 & 0 & 0 & 0.964 & 0.940--0.982 & -0.62 & -0.75 \\
+\addlinespace[2pt]
+\multicolumn{8}{l}{\emph{Nominal level 80\%, Interface I}} \\
+\quad Layer A alone (M09 vs M01), conf. & 17/18 & 0 & 18 & 0.953 & 0.896--0.982 & +1.20 & -4.64 \\
+\quad Layer A alone (M09 vs M01), SSEN & 10/10 & 0 & 9 & 0.978 & 0.964--0.990 & +0.44 & -1.32 \\
+\quad Layer B alone (M03 vs M01), conf. & 17/18 & 0 & 0 & 0.997 & 0.986--0.999 & -0.99 & +0.07 \\
+\quad Layer B alone (M03 vs M01), SSEN & 1/10 & 0 & 0 & 0.999 & 0.989--1.000 & -0.38 & -0.09 \\
+\quad A given B (M12 vs M03), conf. & 18/18 & 0 & 3 & 0.949 & 0.894--0.980 & -0.20 & -5.64 \\
+\quad A given B (M12 vs M03), SSEN & 10/10 & 0 & 0 & 0.977 & 0.959--0.989 & -0.21 & -1.41 \\
+\quad B given A (M12 vs M09), conf. & 18/18 & 0 & 0 & 0.993 & 0.981--0.998 & -2.60 & -1.26 \\
+\quad B given A (M12 vs M09), SSEN & 9/10 & 0 & 0 & 0.998 & 0.984--1.000 & -0.99 & -0.06 \\
+\quad A + B (M12 vs M01), conf. & 18/18 & 0 & 0 & 0.943 & 0.894--0.978 & -1.24 & -5.40 \\
+\quad A + B (M12 vs M01), SSEN & 10/10 & 0 & 0 & 0.977 & 0.949--0.988 & -0.64 & -1.44 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize A backbone-group is one backbone in one dataset (London and Ausgrid: six test windows each; SSEN: five). ``Met'' counts groups meeting the preregistered rule: RMSCE reduction $\ge 0.5$ pp, SCE$_{\max}$ reduction $\ge 1$ pp or IS ratio $\le 0.99$, with the paired moving-block bootstrap CI ($L=7$, $B=2000$) excluding the null after Holm adjustment and with the guardrails (IS upper limit $<1.01$; coverage within $\pm1$ pp). ``Harm'' counts groups whose basic 95\% CI lies entirely on the unfavourable side. IS ratio: median over groups of the ratio of mean interval scores; $\Delta$: first minus second method, median over groups.\end{minipage}
+\end{table}

@@ -1,0 +1,16 @@
+python scripts/run_cell.py --cell london_w2 --bb C2N --level 0.9 --set full
+python scripts/run_cell.py --cell london_w2 --bb C2N --level 0.8 --set full
+python scripts/run_cell.py --cell london_w2 --bb TFN --level 0.9 --set full
+python scripts/run_cell.py --cell london_w2 --bb TFN --level 0.8 --set full
+python scripts/run_cell.py --cell london_w6 --bb C2N --level 0.9 --set full
+python scripts/run_cell.py --cell london_w6 --bb C2N --level 0.8 --set full
+python scripts/run_cell.py --cell london_w6 --bb TFN --level 0.9 --set full
+python scripts/run_cell.py --cell london_w6 --bb TFN --level 0.8 --set full
+python scripts/run_cell.py --cell ausgrid_w3 --bb C2N --level 0.9 --set full
+python scripts/run_cell.py --cell ausgrid_w3 --bb C2N --level 0.8 --set full
+python scripts/run_cell.py --cell ausgrid_w3 --bb TFN --level 0.9 --set full
+python scripts/run_cell.py --cell ausgrid_w3 --bb TFN --level 0.8 --set full
+python scripts/run_cell.py --cell ausgrid_w6 --bb C2N --level 0.9 --set full
+python scripts/run_cell.py --cell ausgrid_w6 --bb C2N --level 0.8 --set full
+python scripts/run_cell.py --cell ausgrid_w6 --bb TFN --level 0.9 --set full
+python scripts/run_cell.py --cell ausgrid_w6 --bb TFN --level 0.8 --set full

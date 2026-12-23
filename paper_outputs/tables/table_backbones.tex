@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering
+\caption{Forecasting backbones. Interface I calibrates the point forecast, Interface II the native quantiles.}
+\label{tab:backbones}
+\small
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llllc}
+\toprule
+Family & Backbone & Strategy & Inputs & Interface \\
+\midrule
+Linear & Global Ridge & one model for all units & lags, calendar, temperature & I \\
+Trees & Global LightGBM \citep{ke2017lightgbm} & one model for all units & lags, calendar, temperature & I \\
+ & Local LightGBM & one model per unit & lags, calendar, temperature & I \\
+Deep network & N-HiTS \citep{challu2023nhits} & one global network & load, calendar (London: temperature) & I \\
+Supervised Transformer & PatchTST \citep{nie2023patchtst} & one global network & load & I \\
+Foundation model & Chronos-2 \citep{ansari2025chronos2} & zero-shot & load & I, II \\
+ & TimesFM-2.5 \citep{das2024decoder} & zero-shot & load & I, II \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

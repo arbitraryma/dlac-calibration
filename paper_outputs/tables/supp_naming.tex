@@ -1,0 +1,51 @@
+\begin{table}[!htbp]
+\centering
+\caption{Final names and legacy identifiers of the research records. The archived analysis code uses the legacy identifiers; identifiers not listed belong to variants not reported here.}
+\label{tab:s-naming}
+\scriptsize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lll}
+\toprule
+Legacy ID & Name in this paper & Kind \\
+\midrule
+M00 & Native & calibration \\
+M01 & Global-CP & calibration \\
+M03 & Global-CP + L2 & calibration \\
+M04 & Native + L2 & calibration \\
+M09 & Global-CP + L1 & calibration \\
+M12 & DLAC & calibration \\
+M14 & Original pre-specified primary method & calibration \\
+S-fitd & Conditional scale + global quantile & ablation \\
+S-fitd+B & Conditional scale + global quantile + L2 & ablation \\
+S-fitnu & Conditional scale (native width) + global quantile & ablation \\
+L-u / L-d / L-yu / L-yd / L-yud & Localisation on scale / disagreement / level+scale / level+disagreement / all (historical scale) & ablation \\
+L-nu / L-nud / L-yunu / L-yunud & Localisation incl. native width & ablation \\
+A1 & Level-only localisation & baseline \\
+A1+B & Level-only localisation + L2 & baseline \\
+M05 & ACI & baseline \\
+AgACI & AgACI & baseline \\
+M06 & Conformal PID & baseline \\
+PID-SC & PID with scorecaster & baseline \\
+M07 & CQR & baseline \\
+CC & Conditional Conformal Prediction & baseline \\
+CC+B & Conditional Conformal + L2 & baseline \\
+F01 & Global Ridge & backbone \\
+F02 & Local Ridge & backbone \\
+F03 & Global LightGBM & backbone \\
+F04 & Clustered LightGBM & backbone \\
+F05 & Local LightGBM & backbone \\
+F06 & N-HiTS & backbone \\
+F07a & Chronos-2 (quantile-mean point) & backbone \\
+F07m & Chronos-2 (median point) & backbone \\
+F08 & TimesFM-2.5 & backbone \\
+F09 & PatchTST & backbone \\
+C2N & Chronos-2 native interval & backbone (Interface II) \\
+TFN & TimesFM-2.5 native interval & backbone (Interface II) \\
+AV-P0 & Forecast combination (conventional) & backbone \\
+AV-P6 & Forecast combination (conventional + FMs) & backbone \\
+AV-P2 / AV-P3 / AV-P7 & Forecast combinations & backbone \\
+P6 (disagreement set) & Disagreement set & state variable \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

@@ -1,0 +1,12 @@
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w0 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w1 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w3 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w4 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w5 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w7 --bb C2N --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w0 --bb AV-P6 --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w1 --bb AV-P6 --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w3 --bb AV-P6 --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w4 --bb AV-P6 --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w5 --bb AV-P6 --level 0.9
+FLV_MODE=A FLV_N=all python full_london_validation/scripts/flv_run.py flv_cold --cell london_w7 --bb AV-P6 --level 0.9

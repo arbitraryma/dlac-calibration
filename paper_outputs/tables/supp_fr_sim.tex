@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Controlled simulation (Section~\ref{sec:s-ablation}): means over 20 replications, 300 units, 90\%. RMSCE and state error in pp; upper miss in \% (nominal 5\%).}
+\label{tab:s-sim}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+Scenario & Method & Coverage & RMSCE & State error & IS & upper miss, high state\\
+\midrule
+S1 state heteroscedasticity only & Global-CP & 90.0 & 0.64 & 28.23 & 6.64 & 19.1 \\
+ & Global-CP + L1 & 90.0 & 0.80 & 0.05 & 5.36 & 5.0 \\
+ & Global-CP + L2 & 90.0 & 0.64 & 28.23 & 6.64 & 19.1 \\
+ & DLAC & 90.0 & 0.79 & 0.05 & 5.36 & 5.0 \\
+\addlinespace
+S2 individual heterogeneity only & Global-CP & 90.0 & 0.85 & 0.06 & 4.89 & 5.0 \\
+ & Global-CP + L1 & 90.0 & 0.99 & 0.06 & 4.89 & 5.0 \\
+ & Global-CP + L2 & 90.0 & 0.81 & 0.07 & 4.89 & 5.0 \\
+ & DLAC & 90.0 & 0.83 & 0.08 & 4.89 & 5.0 \\
+\addlinespace
+S3 both, equal occupancy & Global-CP & 90.0 & 0.82 & 23.85 & 7.48 & 16.9 \\
+ & Global-CP + L1 & 90.0 & 1.07 & 0.06 & 6.36 & 5.0 \\
+ & Global-CP + L2 & 90.0 & 0.81 & 23.86 & 7.48 & 16.9 \\
+ & DLAC & 89.9 & 0.85 & 0.10 & 6.36 & 5.0 \\
+\addlinespace
+S4 both, unequal occupancy & Global-CP & 90.0 & 1.14 & 16.59 & 6.96 & 13.3 \\
+ & Global-CP + L1 & 90.0 & 3.77 & 0.05 & 6.39 & 5.0 \\
+ & Global-CP + L2 & 89.9 & 0.86 & 16.23 & 6.96 & 13.1 \\
+ & DLAC & 90.0 & 0.62 & 3.64 & 6.27 & 6.8 \\
+\addlinespace
+S5 both, unequal occupancy, drift & Global-CP & 89.9 & 2.01 & 16.37 & 8.23 & 13.2 \\
+ & Global-CP + L1 & 89.8 & 4.35 & 0.23 & 7.59 & 5.1 \\
+ & Global-CP + L2 & 90.0 & 1.64 & 15.91 & 8.23 & 13.0 \\
+ & DLAC & 90.2 & 1.07 & 3.18 & 7.41 & 6.6 \\
+\bottomrule
+\end{tabular}}
+\end{table}

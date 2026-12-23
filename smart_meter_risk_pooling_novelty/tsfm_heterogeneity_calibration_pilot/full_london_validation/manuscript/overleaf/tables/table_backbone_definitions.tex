@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Forecasting backbones and identifiers. Interface I calibrates a point forecast; Interface II post-processes native quantiles at a matched nominal level.}
+\label{tab:backbones}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llll}
+\toprule
+ID & Backbone & Interface & Type \\
+\midrule
+F01 & Ridge, global & I & point \\
+F02 & Ridge, per household & I & point \\
+F03 & LightGBM, global & I & point \\
+F04 & LightGBM, 4 clusters & I & point \\
+F05 & LightGBM, per household & I & point \\
+F06 & N-HiTS, global (seed 0) & I & point, held-out \\
+F07a & Chronos-2, mean of 9 native quantiles & I & point \\
+F07m & Chronos-2, native median & I & point \\
+F08 & TimesFM-2.5, native point & I & point \\
+C2N & Chronos-2 native quantiles (0.05/0.1/0.2, 0.8/0.9/0.95) & II & native interval \\
+TFN & TimesFM-2.5 native deciles (0.1--0.9) & II & native interval \\
+\midrule
+AV-P0 & AdaptV over P0 = \{Ridge G/L, LightGBM G/K4/L\} & I & combination \\
+AV-P2 & AdaptV over P0 + N-HiTS \{global, local fine-tuned\} & I & combination, held-out \\
+AV-P3 & AdaptV over \{Chronos-2, TimesFM-2.5\} & I & combination \\
+AV-P6 & AdaptV over P0 + \{Chronos-2, TimesFM-2.5\} & I & combination \\
+AV-P7 & AdaptV over P0 + N-HiTS (2) + \{Chronos-2, TimesFM-2.5\} & I & combination, held-out \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Checkpoints: Chronos-2 \texttt{amazon/chronos-2} (revision 29ec376); TimesFM-2.5 \texttt{google/timesfm-2.5-200m-pytorch} (revision 1d95242); both used zero-shot with an 84-day context. Ridge and LightGBM use realised temperature as an exogenous input (an oracle input; sensitivity in Section~\ref{sec:robustness}). AdaptV is a per-household adaptive-window regularised slot-wise combination from a companion study (Section~\ref{sec:fm}). TimesFM-2.5 has no native 0.05/0.95 quantiles, so its only native interval is 80\%. ``Held-out'': evaluated after the confirmatory analysis, with frozen settings.\end{minipage}
+\end{table}

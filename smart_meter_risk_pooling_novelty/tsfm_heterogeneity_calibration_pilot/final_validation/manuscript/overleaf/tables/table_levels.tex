@@ -1,0 +1,56 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Four-arm ablation: absolute calibration and sharpness, median over primary backbones (Interface I). Coverage, RMSCE and SCE$_{\max}$ in \%; IS and width on the per-series standardised scale.}
+\label{tab:levels}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllccccc}
+\toprule
+Level & Data & Method & Coverage & RMSCE & SCE$_{\max}$ & IS & Width \\
+\midrule
+90\% & London & Global conformal & 90.16 & 2.60 & 6.03 & 3.583 & 2.281 \\
+90\% & London & Layer A only & 90.62 & 2.98 & 2.94 & 3.464 & 2.286 \\
+90\% & London & Global conformal + Layer B & 89.86 & 1.53 & 6.34 & 3.570 & 2.296 \\
+90\% & London & Dual-layer (M12) & 89.98 & 1.28 & 1.54 & 3.433 & 2.263 \\
+\addlinespace[2pt]
+90\% & Ausgrid & Global conformal & 89.82 & 2.41 & 8.54 & 3.784 & 2.374 \\
+90\% & Ausgrid & Layer A only & 90.59 & 2.83 & 2.88 & 3.580 & 2.361 \\
+90\% & Ausgrid & Global conformal + Layer B & 89.82 & 1.71 & 8.75 & 3.770 & 2.382 \\
+90\% & Ausgrid & Dual-layer (M12) & 89.99 & 1.36 & 1.58 & 3.549 & 2.333 \\
+\addlinespace[2pt]
+90\% & SSEN & Global conformal & 90.16 & 1.91 & 2.35 & 2.439 & 1.855 \\
+90\% & SSEN & Layer A only & 90.19 & 2.19 & 1.15 & 2.385 & 1.824 \\
+90\% & SSEN & Global conformal + Layer B & 89.92 & 1.55 & 2.63 & 2.432 & 1.843 \\
+90\% & SSEN & Dual-layer (M12) & 89.96 & 1.28 & 0.83 & 2.372 & 1.810 \\
+\addlinespace[2pt]
+80\% & London & Global conformal & 80.13 & 3.21 & 8.55 & 2.691 & 1.515 \\
+80\% & London & Layer A only & 80.55 & 4.53 & 4.66 & 2.632 & 1.539 \\
+80\% & London & Global conformal + Layer B & 79.92 & 2.06 & 8.88 & 2.682 & 1.524 \\
+80\% & London & Dual-layer (M12) & 80.01 & 1.85 & 2.87 & 2.613 & 1.529 \\
+\addlinespace[2pt]
+80\% & Ausgrid & Global conformal & 79.86 & 2.95 & 11.14 & 2.810 & 1.562 \\
+80\% & Ausgrid & Layer A only & 80.77 & 4.50 & 4.34 & 2.709 & 1.600 \\
+80\% & Ausgrid & Global conformal + Layer B & 79.81 & 2.16 & 11.28 & 2.800 & 1.572 \\
+80\% & Ausgrid & Dual-layer (M12) & 80.03 & 1.86 & 2.70 & 2.688 & 1.583 \\
+\addlinespace[2pt]
+80\% & SSEN & Global conformal & 80.17 & 2.45 & 3.68 & 2.005 & 1.395 \\
+80\% & SSEN & Layer A only & 80.23 & 3.06 & 1.51 & 1.973 & 1.380 \\
+80\% & SSEN & Global conformal + Layer B & 80.02 & 2.14 & 3.79 & 2.001 & 1.388 \\
+80\% & SSEN & Dual-layer (M12) & 80.04 & 1.91 & 1.23 & 1.967 & 1.372 \\
+\addlinespace[2pt]
+60\% & London & Global conformal & 60.14 & 5.42 & 5.57 & 1.810 & 0.780 \\
+60\% & London & Layer A only & 60.56 & 7.00 & 4.09 & 1.772 & 0.802 \\
+60\% & London & Global conformal + Layer B & 59.95 & 3.02 & 5.64 & 1.805 & 0.786 \\
+60\% & London & Dual-layer (M12) & 59.99 & 2.91 & 3.07 & 1.766 & 0.795 \\
+\addlinespace[2pt]
+60\% & Ausgrid & Global conformal & 59.97 & 5.57 & 10.16 & 1.878 & 0.776 \\
+60\% & Ausgrid & Layer A only & 60.79 & 6.99 & 4.57 & 1.814 & 0.802 \\
+60\% & Ausgrid & Global conformal + Layer B & 59.82 & 3.81 & 10.28 & 1.874 & 0.782 \\
+60\% & Ausgrid & Dual-layer (M12) & 60.00 & 2.83 & 3.00 & 1.808 & 0.797 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Medians are taken over backbones of the per-backbone pooled metrics (London/Ausgrid: 7 primary backbones; SSEN: 8; the 60\% level: 5 backbones, confirmatory datasets only). Paired inference for these arms is in Tables~\ref{tab:main} and \ref{tab:ablation}.\end{minipage}
+\end{table}

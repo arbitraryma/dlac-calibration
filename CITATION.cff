@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Code and result data for: Dual-layer adaptive calibration of day-ahead probabilistic demand forecasts for households and low-voltage feeders"
+type: software
+authors:
+  - family-names: Ma
+    given-names: Ziling
+    affiliation: King Abdullah University of Science and Technology (KAUST)
+version: "1.0.0"

@@ -1,0 +1,41 @@
+legacy_id,final_name,kind,definition_verified_against_code,status_in_revision
+M00,Native,calibration,"native FM quantile pair at matched level (run_cell.py Track II, base interval)",reported (FM section)
+M01,Global-CP,calibration,"pooled split conformal, historical scale, leave-one-unit-out, window W (hcal/engine.py Calibrator, unlocalised)",core arm
+M02,Individual-CP,calibration,"per-household split conformal on own scores (phase-1 pilot only; not in final validation outputs)",supplement only (phase-1 table)
+M03,Global-CP + L2,calibration,"M01 + per-unit, per-tail online offset (hcal/online.py layer_b)",core arm
+M04,Native + L2,calibration,"M00 + layer_b",reported (FM section)
+M09,Global-CP + L1,calibration,"fitted scale (log|e| ~ log hist + log d+ [+ log nu]) + kernel-localised weighted quantile on K=256 centroids",core arm
+M12,DLAC,calibration,"M09 + layer_b on the fitted scale",proposed method
+M14,(not named; historical only),calibration,"M11 (L1 + adaptive partial pooling, kappa) + layer_b; preregistered primary method",removed from final framework; kept in research record
+M11,(historical only),calibration,"L1 + adaptive partial pooling",research record only
+M10/M15,(historical only),calibration,"partial pooling / heterogeneity-aware shrinkage (phase 1)",research record only
+S-fitd,Conditional scale + global quantile,ablation,"fitted scale [hist, d+] with unlocalised global quantile (fv_cell.py, --abl 1)",state-information analysis
+S-fitd+B,Conditional scale + global quantile + L2,ablation,"S-fitd + layer_b",state-information analysis
+S-fitnu,Conditional scale (native width) + global quantile,ablation,"fitted scale [hist, nu] (Track II only)",supplement
+L-u / L-d / L-yu / L-yd / L-yud,Localisation on scale / disagreement / level+scale / level+disagreement / all (historical scale),ablation,"kernel localisation with historical scale on the named state",supplement (state ablation)
+L-nu / L-nud / L-yunu / L-yunud,Localisation incl. native width,ablation,"Track II state ablation",supplement
+A1,Level-only localisation,baseline,"kernel localisation on forecast level only (historical scale)",supplement
+A1+B,Level-only localisation + L2,baseline,"A1 + layer_b",baseline table
+M05,ACI,baseline,"adaptive conformal inference per unit and tail (re-implementation of Gibbs & Candes 2021)",baseline
+AgACI,AgACI,baseline,"BOA aggregation of 8 ACI experts (re-implementation of Zaffran et al. 2022; own gamma grid)",baseline
+M06,Conformal PID,baseline,"quantile tracking + integral term, no scorecaster (re-implementation of Angelopoulos et al. 2023)",baseline
+PID-SC,PID with scorecaster,baseline,"conformal PID with the unit's own trailing score quantile as scorecaster (approximation; code fvlib.pid_sc / own_quantile; T02b's 'ridge scorecaster' wording is wrong)",baseline
+M07,CQR,baseline,"global conformalisation of LightGBM quantile regression (Interface I) or native quantiles (Interface II)",baseline
+CC,Conditional Conformal Prediction,baseline,"linear quantile regression of scores on forecast-time features, 20k subsample, no test-point augmentation (approximation of Gibbs, Cherian & Candes 2025)",baseline
+CC+B,Conditional Conformal + L2,baseline,"CC + layer_b",baseline
+F01,Global Ridge,backbone,"lin:Global = one linear model (ridge penalty 1e-3) on all households (pilots/ibex_run/common.py fit_linear)",backbone
+F02,Local Ridge,backbone,"lin:Local = per-household linear model (ridge 1e-3); in pools P0/P6 only",pool member / disagreement set
+F03,Global LightGBM,backbone,"lgbm:Global (fit_candidates.py)",backbone
+F04,Clustered LightGBM,backbone,"lgbm:K4 = one LightGBM per k-means cluster (K=4)",pool member / disagreement set
+F05,Local LightGBM,backbone,"lgbm:Local = one LightGBM per household (fit_candidates.py column 9, _fit_local). The full-London report and its T03 call F05 'Ridge Local'; this is incorrect (hcal/cell.py SINGLE['F05']='lgbm:Local')",backbone
+F06,N-HiTS,backbone,"nhits:Global#s0 (neuralforecast N-HiTS, global; calendar inputs, plus temperature in London only)",held-out backbone
+F07a,Chronos-2 (quantile-mean point),backbone,"Chronos-2 zero-shot, mean of the 19 inner quantiles as point forecast",backbone
+F07m,Chronos-2 (median point),backbone,"Chronos-2 zero-shot median",secondary
+F08,TimesFM-2.5,backbone,"TimesFM-2.5 zero-shot mean head",backbone
+F09,PatchTST,backbone,"neuralforecast PatchTST, global channel-independent, load history only (added in this revision; applied_energy_revision/scripts/fit_patchtst_ae.py)",added backbone (post-confirmatory)
+C2N,Chronos-2 native interval,backbone (Interface II),"Chronos-2 native quantile pair 0.05/0.95, 0.1/0.9, 0.2/0.8",Interface II
+TFN,TimesFM-2.5 native interval,backbone (Interface II),"TimesFM-2.5 native deciles: 0.1/0.9 = native 80 %; its '90 %' arm is non-native and is not reported",Interface II
+AV-P0,Forecast combination (conventional),backbone,"AdaptV over P0 = {Global Ridge, Local Ridge, Global/Clustered/Local LightGBM}",supplement
+AV-P6,Forecast combination (conventional + FMs),backbone,"AdaptV over P0 + Chronos-2 + TimesFM-2.5",supplement
+AV-P2 / AV-P3 / AV-P7,Forecast combinations,backbone,"AdaptV over P0+N-HiTS / {C2,TF} / P0+N-HiTS+FMs",supplement / research record
+P6 (disagreement set),Disagreement set,state variable,"SD of the 7 point forecasts {Global Ridge, Local Ridge, Global/Clustered/Local LightGBM, Chronos-2, TimesFM-2.5}",unchanged

@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Coverage and interval score in forecast-time risk strata (90\%, primary backbones, median).}
+\label{tab:risk}
+\setlength{\tabcolsep}{3.6pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{2}{c}{M01} & \multicolumn{2}{c}{M03} & \multicolumn{2}{c}{M12} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Data & Stratum & Cov. & IS & Cov. & IS & Cov. & IS \\
+\midrule
+Ausgrid & top decile disagreement & 81.5 & 8.11 & 81.2 & 8.08 & 91.6 & 7.70 \\
+Ausgrid & top decile forecast level (high demand) & 82.4 & 7.76 & 82.4 & 7.73 & 88.4 & 7.17 \\
+Ausgrid & top decile forecast ramp (rapid increase) & 81.9 & 5.79 & 81.3 & 5.79 & 86.7 & 5.52 \\
+Ausgrid & top decile REALISED demand (descriptive only) & 65.5 & 14.05 & 66.4 & 13.82 & 69.5 & 13.28 \\
+Ausgrid & morning 06-09 & 89.9 & 3.27 & 89.8 & 3.25 & 90.2 & 3.06 \\
+Ausgrid & evening peak 18-21 & 89.8 & 5.04 & 89.7 & 5.05 & 89.7 & 4.87 \\
+Ausgrid & top decile historical volatility & 93.1 & 8.63 & 93.1 & 8.66 & 93.4 & 8.11 \\
+Ausgrid & weekday & 90.8 & 3.65 & 90.7 & 3.64 & 90.5 & 3.42 \\
+Ausgrid & weekend & 87.7 & 4.12 & 87.4 & 4.10 & 88.7 & 3.88 \\
+London & top decile disagreement & 84.0 & 6.48 & 83.7 & 6.49 & 91.5 & 6.31 \\
+London & top decile forecast level (high demand) & 83.3 & 6.57 & 83.4 & 6.58 & 88.1 & 6.28 \\
+London & top decile forecast ramp (rapid increase) & 82.6 & 5.39 & 82.0 & 5.36 & 86.3 & 5.12 \\
+London & top decile REALISED demand (descriptive only) & 64.8 & 13.76 & 65.6 & 13.45 & 67.4 & 13.17 \\
+London & morning 06-09 & 90.2 & 3.54 & 89.9 & 3.53 & 90.1 & 3.34 \\
+London & evening peak 18-21 & 90.2 & 4.85 & 89.9 & 4.84 & 90.0 & 4.73 \\
+London & top decile historical volatility & 93.4 & 7.07 & 93.4 & 7.10 & 94.1 & 6.96 \\
+London & weekday & 90.9 & 3.46 & 90.7 & 3.45 & 90.6 & 3.32 \\
+London & weekend & 88.4 & 3.89 & 87.8 & 3.88 & 88.5 & 3.72 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\scriptsize Strata are defined from information available at issue time, except ``realised'' strata (top decile of realised demand), which are descriptive only.\end{minipage}
+\end{table}

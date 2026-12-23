@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering\tiny
+\caption{DSO flexibility case (post hoc), full grid. Median over the seven Interface-I backbones of the relative change
+in expected annual cost, DLAC vs comparator (\%), and in brackets the number of backbones for which DLAC is
+significantly cheaper / dearer (paired day-block bootstrap, 95\%). Columns: penalty $\pi$ for unmitigated overload
+(\pounds/MWh, assumed). Price: flexibility price per MWh delivered (\pounds424 utilisation plus availability, \pounds278
+utilisation only).}
+\label{tab:s-flex}
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lll*{5}{r}*{5}{r}}
+\toprule
+ & & & \multicolumn{5}{c}{vs Global-CP} & \multicolumn{5}{c}{vs Global-CP + L2}\\
+\cmidrule(lr){4-8}\cmidrule(lr){9-13}
+Price & Level & $C$ & 1k & 3k & 6k & 10k & 17k & 1k & 3k & 6k & 10k & 17k\\
+\midrule
+\pounds424 & 90\% & q95 & -1.3 (3/2) & -1.3 (4/2) & -1.2 (5/0) & -1.4 (7/0) & -3.1 (7/0) & -0.4 (3/2) & -0.9 (5/2) & -1.3 (5/0) & -1.5 (7/0) & -2.9 (7/0) \\
+\pounds424 & 90\% & q99 & -0.0 (1/2) & -0.8 (3/2) & -1.8 (5/2) & -1.8 (5/0) & -2.7 (7/0) & -1.2 (3/2) & -1.6 (5/2) & -2.2 (5/2) & -2.0 (5/0) & -2.1 (7/0) \\
+\pounds424 & 80\% & q95 & +2.3 (1/4) & -0.4 (4/2) & -1.6 (7/0) & -2.8 (7/0) & -3.4 (7/0) & +1.8 (2/4) & -0.6 (4/2) & -1.4 (7/0) & -2.5 (6/0) & -3.2 (6/0) \\
+\pounds424 & 80\% & q99 & +2.8 (1/6) & +0.1 (1/2) & -1.2 (5/0) & -2.0 (7/0) & -3.3 (7/0) & +2.2 (1/4) & -0.4 (3/2) & -1.0 (5/1) & -1.3 (7/0) & -2.1 (6/0) \\
+\pounds278 & 90\% & q95 & -1.3 (4/2) & -1.2 (5/2) & -1.2 (7/0) & -2.9 (7/0) & -3.3 (7/0) & -0.5 (3/2) & -1.3 (5/2) & -1.3 (7/0) & -2.7 (7/0) & -3.1 (6/0) \\
+\pounds278 & 90\% & q99 & -0.3 (1/2) & -1.5 (4/2) & -1.8 (5/0) & -2.2 (7/0) & -3.8 (7/0) & -1.2 (3/2) & -2.0 (5/2) & -2.0 (5/0) & -1.8 (7/0) & -2.4 (7/0) \\
+\pounds278 & 80\% & q95 & +1.3 (1/4) & -0.9 (6/0) & -2.7 (7/0) & -3.3 (7/0) & -3.8 (7/0) & +0.9 (3/3) & -1.0 (6/0) & -2.3 (7/0) & -3.1 (6/0) & -3.5 (6/0) \\
+\pounds278 & 80\% & q99 & +1.8 (1/6) & -0.7 (5/2) & -1.7 (7/0) & -3.0 (7/0) & -3.8 (7/0) & +1.2 (1/3) & -0.8 (5/1) & -1.5 (7/0) & -1.8 (6/0) & -2.4 (6/0) \\
+\bottomrule
+\end{tabular}}
+\end{table}
